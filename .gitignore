@@ -68,3 +68,8 @@ ml_backend/models/*.tflite
 
 # Environment variables and secrets
 .env
+# Additional AgroCare ML exclusions
+ml_backend/data/external/
+*.keras
+*.h5
+*.tflite

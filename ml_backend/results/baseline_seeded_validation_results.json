@@ -1,0 +1,180 @@
+{
+  "model_file": "ml_backend\\models\\baseline_seeded.keras",
+  "split": "validation",
+  "images": 1424,
+  "accuracy": 0.8764045238494873,
+  "loss": 0.31507328152656555,
+  "macro_precision": 0.8759153269771172,
+  "macro_recall": 0.9084482436494822,
+  "macro_f1": 0.8840807414164981,
+  "sick_predicted_as_healthy": 9,
+  "sick_total": 990,
+  "per_class": {
+    "Tomato___Early_blight": {
+      "precision": 0.6210045662100456,
+      "recall": 0.9066666666666666,
+      "f1": 0.7371273712737128,
+      "images": 150
+    },
+    "Tomato___Late_blight": {
+      "precision": 0.9095744680851063,
+      "recall": 0.5979020979020979,
+      "f1": 0.7215189873417721,
+      "images": 286
+    },
+    "Tomato___healthy": {
+      "precision": 0.9746835443037974,
+      "recall": 0.9705882352941176,
+      "f1": 0.9726315789473684,
+      "images": 238
+    },
+    "Corn_(maize)___Common_rust_": {
+      "precision": 0.994413407821229,
+      "recall": 1.0,
+      "f1": 0.9971988795518207,
+      "images": 178
+    },
+    "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot": {
+      "precision": 0.9342105263157895,
+      "recall": 0.9342105263157895,
+      "f1": 0.9342105263157895,
+      "images": 76
+    },
+    "Corn_(maize)___healthy": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "images": 174
+    },
+    "Potato___Early_blight": {
+      "precision": 0.8265895953757225,
+      "recall": 0.9533333333333334,
+      "f1": 0.8854489164086687,
+      "images": 150
+    },
+    "Potato___Late_blight": {
+      "precision": 0.8079470198675497,
+      "recall": 0.8133333333333334,
+      "f1": 0.8106312292358804,
+      "images": 150
+    },
+    "Potato___healthy": {
+      "precision": 0.8148148148148148,
+      "recall": 1.0,
+      "f1": 0.8979591836734694,
+      "images": 22
+    }
+  },
+  "class_order": [
+    "Tomato___Early_blight",
+    "Tomato___Late_blight",
+    "Tomato___healthy",
+    "Corn_(maize)___Common_rust_",
+    "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+    "Corn_(maize)___healthy",
+    "Potato___Early_blight",
+    "Potato___Late_blight",
+    "Potato___healthy"
+  ],
+  "confusion_matrix": [
+    [
+      136,
+      4,
+      0,
+      0,
+      1,
+      0,
+      4,
+      5,
+      0
+    ],
+    [
+      75,
+      171,
+      4,
+      0,
+      3,
+      0,
+      16,
+      17,
+      0
+    ],
+    [
+      0,
+      2,
+      231,
+      0,
+      0,
+      0,
+      2,
+      1,
+      2
+    ],
+    [
+      0,
+      0,
+      0,
+      178,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      2,
+      0,
+      1,
+      71,
+      0,
+      0,
+      2,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      174,
+      0,
+      0,
+      0
+    ],
+    [
+      2,
+      1,
+      0,
+      0,
+      0,
+      0,
+      143,
+      4,
+      0
+    ],
+    [
+      6,
+      8,
+      2,
+      0,
+      1,
+      0,
+      8,
+      122,
+      3
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      22
+    ]
+  ]
+}

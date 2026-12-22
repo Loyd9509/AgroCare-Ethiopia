@@ -1,0 +1,208 @@
+{
+  "model_file": "ml_backend\\models\\baseline_seeded.keras",
+  "dataset": "PlantDoc (7 matching classes)",
+  "images": 668,
+  "accuracy": 0.14221556886227546,
+  "sick_predicted_as_healthy": 119,
+  "sick_total": 605,
+  "per_class": {
+    "Tomato___Early_blight": {
+      "precision": 0.18840579710144928,
+      "recall": 0.14772727272727273,
+      "f1": 0.16560509554140126,
+      "images": 88
+    },
+    "Tomato___Late_blight": {
+      "precision": 0.15476190476190477,
+      "recall": 0.11711711711711711,
+      "f1": 0.13333333333333333,
+      "images": 111
+    },
+    "Tomato___healthy": {
+      "precision": 0.23529411764705882,
+      "recall": 0.06349206349206349,
+      "f1": 0.1,
+      "images": 63
+    },
+    "Corn_(maize)___Common_rust_": {
+      "precision": 0.1559633027522936,
+      "recall": 0.14655172413793102,
+      "f1": 0.1511111111111111,
+      "images": 116
+    },
+    "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot": {
+      "precision": 0.16666666666666666,
+      "recall": 0.35294117647058826,
+      "f1": 0.22641509433962265,
+      "images": 68
+    },
+    "Potato___Early_blight": {
+      "precision": 0.19166666666666668,
+      "recall": 0.19658119658119658,
+      "f1": 0.1940928270042194,
+      "images": 117
+    },
+    "Potato___Late_blight": {
+      "precision": 0.16666666666666666,
+      "recall": 0.009523809523809525,
+      "f1": 0.018018018018018018,
+      "images": 105
+    }
+  },
+  "class_order": [
+    "Tomato___Early_blight",
+    "Tomato___Late_blight",
+    "Tomato___healthy",
+    "Corn_(maize)___Common_rust_",
+    "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+    "Corn_(maize)___healthy",
+    "Potato___Early_blight",
+    "Potato___Late_blight",
+    "Potato___healthy"
+  ],
+  "confusion_matrix": [
+    [
+      13,
+      6,
+      2,
+      16,
+      16,
+      12,
+      21,
+      2,
+      0
+    ],
+    [
+      12,
+      13,
+      4,
+      18,
+      19,
+      30,
+      15,
+      0,
+      0
+    ],
+    [
+      8,
+      20,
+      4,
+      4,
+      1,
+      13,
+      13,
+      0,
+      0
+    ],
+    [
+      10,
+      8,
+      0,
+      17,
+      44,
+      21,
+      15,
+      1,
+      0
+    ],
+    [
+      14,
+      5,
+      2,
+      6,
+      24,
+      6,
+      9,
+      2,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      6,
+      13,
+      4,
+      30,
+      25,
+      15,
+      23,
+      0,
+      1
+    ],
+    [
+      6,
+      19,
+      1,
+      18,
+      15,
+      21,
+      24,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "confidence_thresholds": [
+    {
+      "threshold": 0.0,
+      "plantdoc_answered": 1.0,
+      "plantdoc_correct": 0.14221556886227546,
+      "plantvillage_answered": 1.0,
+      "plantvillage_correct": 0.8764044943820225
+    },
+    {
+      "threshold": 0.5,
+      "plantdoc_answered": 0.9026946107784432,
+      "plantdoc_correct": 0.14096185737976782,
+      "plantvillage_answered": 0.910814606741573,
+      "plantvillage_correct": 0.9175019275250579
+    },
+    {
+      "threshold": 0.7,
+      "plantdoc_answered": 0.6916167664670658,
+      "plantdoc_correct": 0.13636363636363635,
+      "plantvillage_answered": 0.7654494382022472,
+      "plantvillage_correct": 0.9697247706422019
+    },
+    {
+      "threshold": 0.8,
+      "plantdoc_answered": 0.5958083832335329,
+      "plantdoc_correct": 0.13819095477386933,
+      "plantvillage_answered": 0.6875,
+      "plantvillage_correct": 0.9887640449438202
+    },
+    {
+      "threshold": 0.9,
+      "plantdoc_answered": 0.4595808383233533,
+      "plantdoc_correct": 0.13680781758957655,
+      "plantvillage_answered": 0.5941011235955056,
+      "plantvillage_correct": 0.9976359338061466
+    },
+    {
+      "threshold": 0.95,
+      "plantdoc_answered": 0.38772455089820357,
+      "plantdoc_correct": 0.1274131274131274,
+      "plantvillage_answered": 0.49929775280898875,
+      "plantvillage_correct": 1.0
+    }
+  ]
+}
