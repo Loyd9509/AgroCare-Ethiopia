@@ -75,3 +75,4 @@ ml_backend/data/external/
 *.tflite
 # Allow the model that ships inside the Flutter app
 !assets/models/*.tflite
+android/build/
