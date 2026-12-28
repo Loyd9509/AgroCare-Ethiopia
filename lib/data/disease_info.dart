@@ -107,4 +107,50 @@ const Map<String, DiseaseInfo> diseaseInfoEnglish = {
       'If you see unusual signs, ask an agriculture extension worker',
     ],
   ),
+
+  // ---------------- Tomato ----------------
+  'Tomato___Early_blight': DiseaseInfo(
+    name: 'Tomato Early Blight',
+    description:
+        'A fungal disease (Alternaria) of leaves, stems and fruit. It is '
+        'favoured by warm, humid weather and wet leaves.',
+    symptoms: [
+      'Brown spots with rings inside, like a target',
+      'Usually starts on the older, lower leaves and moves upward',
+      'Badly infected leaves turn dry and die',
+    ],
+    management: [
+      'Remove badly infected lower leaves and destroy them',
+      'Water at the base of the plant and keep the leaves dry',
+      'Remove old plant remains after harvest and rotate crops',
+      'If the disease is spreading, ask an agriculture extension worker '
+          'about fungicides',
+    ],
+  ),
+  'Tomato___Late_blight': DiseaseInfo(
+    name: 'Tomato Late Blight',
+    description:
+        'A very fast and destructive disease (Phytophthora infestans). It '
+        'also attacks potato. Act immediately.',
+    symptoms: [
+      'Large olive-green to brown spots on the leaves',
+      'White growth under the leaf in humid weather',
+      'Brown spots on stems and firm brown spots on fruit',
+    ],
+    management: [
+      'Contact an agriculture extension worker immediately about treatment',
+      'Remove and destroy badly infected plants',
+      'Check nearby tomato and potato fields and tell your neighbours',
+      'Use resistant varieties next season',
+    ],
+  ),
+  'Tomato___healthy': DiseaseInfo(
+    name: 'Healthy Tomato',
+    description: 'No sign of the diseases this app knows was found.',
+    symptoms: [],
+    management: [
+      'Keep checking your plants regularly',
+      'If you see unusual signs, ask an agriculture extension worker',
+    ],
+  ),
 };
