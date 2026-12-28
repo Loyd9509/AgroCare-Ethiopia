@@ -15,6 +15,7 @@ class DiseaseInfo {
 }
 
 const Map<String, DiseaseInfo> diseaseInfoEnglish = {
+  // ---------------- Maize ----------------
   'Corn_(maize)___Common_rust_': DiseaseInfo(
     name: 'Maize Common Rust',
     description:
@@ -56,6 +57,53 @@ const Map<String, DiseaseInfo> diseaseInfoEnglish = {
     symptoms: [],
     management: [
       'Keep checking your field regularly',
+      'If you see unusual signs, ask an agriculture extension worker',
+    ],
+  ),
+
+  // ---------------- Potato ----------------
+  'Potato___Early_blight': DiseaseInfo(
+    name: 'Potato Early Blight',
+    description:
+        'A fungal disease (Alternaria solani) of leaves, stems and tubers. '
+        'It often attacks older or stressed plants.',
+    symptoms: [
+      'Small dark brown to black spots, first on the older, lower leaves',
+      'Rings inside the spots, like a target',
+      'Badly infected leaves dry and die',
+    ],
+    management: [
+      'Keep plants strong with proper fertilizer, water and pest control',
+      'Remove old potato plant remains after harvest',
+      'Do not plant potato or tomato in the same place next season',
+      'If the disease is spreading, ask an agriculture extension worker '
+          'about fungicides',
+    ],
+  ),
+  'Potato___Late_blight': DiseaseInfo(
+    name: 'Potato Late Blight',
+    description:
+        'A very fast and destructive disease (Phytophthora infestans). It '
+        'spreads quickly in cool, wet weather. Act immediately.',
+    symptoms: [
+      'Wet-looking green spots, often at the leaf tips or edges',
+      'Spots quickly become large and dark brown or black',
+      'White growth under the leaf in humid weather',
+    ],
+    management: [
+      'Contact an agriculture extension worker immediately about treatment',
+      'Tell nearby farmers, because the disease spreads between fields',
+      'Use healthy seed potatoes and resistant varieties',
+      'Remove infected tubers and leftover plants; do not leave them in '
+          'piles',
+    ],
+  ),
+  'Potato___healthy': DiseaseInfo(
+    name: 'Healthy Potato',
+    description: 'No sign of the diseases this app knows was found.',
+    symptoms: [],
+    management: [
+      'Keep checking your field, especially in cool and wet weather',
       'If you see unusual signs, ask an agriculture extension worker',
     ],
   ),
