@@ -1,28 +1,71 @@
-
 import 'dart:io';
+
 import 'package:flutter/material.dart';
 import 'package:image_picker/image_picker.dart';
+
+import '../services/disease_classifier.dart';
+import '../services/recommendation_service.dart';
 import 'result_screen.dart';
 
 class DiseaseDetectionScreen extends StatefulWidget {
   final String cropName;
 
-  const DiseaseDetectionScreen({
-    super.key,
-    required this.cropName,
-  });
+  const DiseaseDetectionScreen({super.key, required this.cropName});
 
   @override
-  State<DiseaseDetectionScreen> createState() =>
-      _DiseaseDetectionScreenState();
+  State<DiseaseDetectionScreen> createState() => _DiseaseDetectionScreenState();
 }
 
-class _DiseaseDetectionScreenState
-    extends State<DiseaseDetectionScreen> {
-
+class _DiseaseDetectionScreenState extends State<DiseaseDetectionScreen> {
   final ImagePicker picker = ImagePicker();
+  final DiseaseClassifier classifier = DiseaseClassifier();
 
   File? selectedImage;
+  bool modelReady = false;
+  bool analysing = false;
+
+  @override
+  void initState() {
+    super.initState();
+    loadModel();
+  }
+
+  @override
+  void dispose() {
+    classifier.close();
+    super.dispose();
+  }
+
+  // Load the TFLite model once, when this screen opens
+  Future<void> loadModel() async {
+    try {
+      await classifier.load();
+      if (mounted) {
+        setState(() {
+          modelReady = true;
+        });
+      }
+    } catch (e) {
+      if (!mounted) return;
+      ScaffoldMessenger.of(context).showSnackBar(
+        SnackBar(content: Text('Could not load the disease model: $e')),
+      );
+    }
+  }
+
+  // Turns the crop name from the crop screen into the model's crop
+  Crop get selectedCrop {
+    switch (widget.cropName) {
+      case 'Potato':
+        return Crop.potato;
+      case 'Tomato':
+        return Crop.tomato;
+      case 'Maize':
+        return Crop.maize;
+      default:
+        throw StateError('Unknown crop: ${widget.cropName}');
+    }
+  }
 
   // Select an image from camera or gallery
   Future<void> pickImage(ImageSource source) async {
@@ -40,29 +83,123 @@ class _DiseaseDetectionScreenState
     } catch (e) {
       if (!mounted) return;
 
-      ScaffoldMessenger.of(context).showSnackBar(
-        SnackBar(
-          content: Text('Could not select image: $e'),
-        ),
-      );
+      ScaffoldMessenger.of(context)
+          .showSnackBar(SnackBar(content: Text('Could not select image: $e')));
     }
   }
 
-  // Analyse button
-  void analyseImage() {
-    if (selectedImage == null) {
+  // Analyse button: run the model, then show the result
+  Future<void> analyseImage() async {
+    final image = selectedImage;
+
+    if (image == null) {
       ScaffoldMessenger.of(context).showSnackBar(
-        const SnackBar(
-          content: Text('Please select a crop image first.'),
-        ),
+        const SnackBar(content: Text('Please select a crop image first.')),
       );
-    } else {
-      ScaffoldMessenger.of(context).showSnackBar(
-        const SnackBar(
-          content: Text('Image ready for AI analysis.'),
-        ),
-      );
+      return;
     }
+
+    if (!modelReady) {
+      ScaffoldMessenger.of(context).showSnackBar(
+        const SnackBar(
+          content: Text('The disease model is still loading. Please wait.'),
+        ),
+      );
+      return;
+    }
+
+    if (analysing) return;
+
+    setState(() {
+      analysing = true;
+    });
+    // Give the screen a moment to show "Analysing..." before the work starts
+    await Future.delayed(const Duration(milliseconds: 50));
+
+    try {
+      final bytes = await image.readAsBytes();
+      final diagnosis = classifier.classify(bytes, selectedCrop);
+      final advice = RecommendationService().advise(diagnosis);
+
+      if (!mounted) return;
+
+      final info = advice.info;
+
+      if (info == null) {
+        // The model is not sure: do not name a disease
+        await showNotSureDialog(advice.messages);
+      } else {
+        final description = StringBuffer(info.description);
+        if (info.symptoms.isNotEmpty) {
+          description.write('\n\nSigns to look for:');
+          for (final sign in info.symptoms) {
+            description.write('\n• $sign');
+          }
+        }
+
+        final recommendation = StringBuffer(advice.messages.join('\n\n'));
+        if (info.management.isNotEmpty) {
+          recommendation.write('\n\nWhat you can do:');
+          for (final step in info.management) {
+            recommendation.write('\n• $step');
+          }
+        }
+
+        final confidence =
+            '${(diagnosis.confidence * 100).toStringAsFixed(0)}%';
+
+        await Navigator.push(
+          context,
+          MaterialPageRoute(
+            builder: (context) => ResultScreen(
+              cropName: widget.cropName,
+              diseaseName: info.name,
+              confidence: confidence,
+              description: description.toString(),
+              recommendation: recommendation.toString(),
+            ),
+          ),
+        );
+      }
+    } catch (e) {
+      if (!mounted) return;
+      ScaffoldMessenger.of(context).showSnackBar(
+        SnackBar(content: Text('Could not analyse the image: $e')),
+      );
+    } finally {
+      if (mounted) {
+        setState(() {
+          analysing = false;
+        });
+      }
+    }
+  }
+
+  // Shown when the model is not confident enough
+  Future<void> showNotSureDialog(List<String> messages) {
+    return showDialog<void>(
+      context: context,
+      builder: (context) => AlertDialog(
+        title: const Text('We are not sure'),
+        content: Column(
+          mainAxisSize: MainAxisSize.min,
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            for (final message in messages)
+              Padding(
+                padding: const EdgeInsets.only(bottom: 10),
+                child: Text(message),
+              ),
+          ],
+        ),
+        actions: [
+          TextButton(
+            onPressed: () => Navigator.pop(context),
+            child: const Text('OK'),
+          ),
+        ],
+      ),
+    );
   }
 
   @override
@@ -73,10 +210,7 @@ class _DiseaseDetectionScreenState
       appBar: AppBar(
         title: const Text(
           'Disease Detection',
-          style: TextStyle(
-            color: Colors.white,
-            fontWeight: FontWeight.bold,
-          ),
+          style: TextStyle(color: Colors.white, fontWeight: FontWeight.bold),
         ),
         backgroundColor: const Color(0xFF287A3D),
         iconTheme: const IconThemeData(color: Colors.white),
@@ -88,13 +222,9 @@ class _DiseaseDetectionScreenState
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-
             const Text(
               'Check Your Crop Health',
-              style: TextStyle(
-                fontSize: 23,
-                fontWeight: FontWeight.bold,
-              ),
+              style: TextStyle(fontSize: 23, fontWeight: FontWeight.bold),
             ),
 
             const SizedBox(height: 10),
@@ -112,10 +242,7 @@ class _DiseaseDetectionScreenState
 
             const Text(
               'Upload a crop image',
-              style: TextStyle(
-                fontSize: 18,
-                fontWeight: FontWeight.bold,
-              ),
+              style: TextStyle(fontSize: 18, fontWeight: FontWeight.bold),
             ),
 
             const SizedBox(height: 15),
@@ -152,7 +279,8 @@ class _DiseaseDetectionScreenState
                           ),
                           SizedBox(height: 8),
                           Text(
-                            'Take a clear picture of the affected leaves.',
+                            'Take a clear picture of one leaf, close up, '
+                            'on a plain background in good light.',
                             textAlign: TextAlign.center,
                             style: TextStyle(
                               color: Colors.black54,
@@ -205,9 +333,7 @@ class _DiseaseDetectionScreenState
                 label: const Text('Choose from Gallery'),
                 style: OutlinedButton.styleFrom(
                   foregroundColor: const Color(0xFF287A3D),
-                  side: const BorderSide(
-                    color: Color(0xFF287A3D),
-                  ),
+                  side: const BorderSide(color: Color(0xFF287A3D)),
                 ),
               ),
             ),
@@ -219,9 +345,15 @@ class _DiseaseDetectionScreenState
               width: double.infinity,
               height: 52,
               child: ElevatedButton.icon(
-                onPressed: analyseImage,
-                icon: const Icon(Icons.analytics),
-                label: const Text('Analyse Image'),
+                onPressed: analysing ? null : analyseImage,
+                icon: analysing
+                    ? const SizedBox(
+                        width: 20,
+                        height: 20,
+                        child: CircularProgressIndicator(strokeWidth: 2),
+                      )
+                    : const Icon(Icons.analytics),
+                label: Text(analysing ? 'Analysing...' : 'Analyse Image'),
                 style: ElevatedButton.styleFrom(
                   backgroundColor: const Color(0xFF287A3D),
                   foregroundColor: Colors.white,
@@ -231,40 +363,10 @@ class _DiseaseDetectionScreenState
 
             const SizedBox(height: 12),
 
-            // Temporary result preview button
-            SizedBox(
-              width: double.infinity,
-              height: 50,
-              child: OutlinedButton(
-                onPressed: () {
-                  Navigator.push(
-                    context,
-                    MaterialPageRoute(
-                      builder: (context) => ResultScreen(
-                        cropName: widget.cropName,
-                        diseaseName: 'Early Blight',
-                        confidence: '95%',
-                        description:
-                            'Early blight is a common crop disease that can affect plant leaves.',
-                        recommendation:
-                            'Remove affected leaves and seek locally appropriate disease management advice.',
-                      ),
-                    ),
-                  );
-                },
-                child: const Text('Preview Result Screen'),
-              ),
-            ),
-
-            const SizedBox(height: 12),
-
             const Center(
               child: Text(
                 'AgroCare supports offline disease diagnosis.',
-                style: TextStyle(
-                  color: Colors.black54,
-                  fontSize: 12,
-                ),
+                style: TextStyle(color: Colors.black54, fontSize: 12),
               ),
             ),
           ],
@@ -273,4 +375,3 @@ class _DiseaseDetectionScreenState
     );
   }
 }
-
