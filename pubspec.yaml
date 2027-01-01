@@ -27,5 +27,6 @@ dev_dependencies:
 flutter:
   uses-material-design: true
   assets:
+    - assets/images/
     - assets/models/mobilenet_frozen_float16.tflite
     - assets/models/labels.txt
