@@ -48,5 +48,88 @@
   "maintainHealthyCrops": "ሰብሎችን ጤናማ ማቆየት ይማሩ።",
   "reportNewIssue": "አዲስ ችግር ያሳውቁ",
   "reportUnfamiliarCropProblem": "ያልታወቀ የሰብል በሽታ ወይም ችግር ያሳውቁ።",
-  "viewSubmittedReports": "ያስገቡትን የሰብል ችግር ሪፖርቶች ይመልከቱ።"
+  "viewSubmittedReports": "ያስገቡትን የሰብል ችግር ሪፖርቶች ይመልከቱ።",
+  
+"selectedCrop": "የተመረጠው ሰብል፦ {cropName}",
+"cropPhotoPlaceholder": "የሰብልዎ ፎቶ እዚህ ይታያል",
+"analyzeImage": "ምስሉን ይመርምሩ",
+"analyzingImage": "ምስሉ በመመርመር ላይ ነው...",
+"imageGuidance": "ለተሻለ ውጤት የሰብሉን ቅጠል በቂ ብርሃን ባለበት ቦታ በግልጽ ሁኔታ ፎቶ ያንሱ።",
+"selectImageFirst": "እባክዎ መጀመሪያ ፎቶ ይምረጡ ወይም ያንሱ።",
+"couldNotSelectImage": "ፎቶውን መምረጥ አልተቻለም።",
+"cropMismatch": "የሰብል አለመዛመድ",
+"cropMismatchMessage": "የመረጡት {selectedCrop} ነው፣ ነገር ግን AI ይህ ፎቶ {predictedCrop} ሊሆን እንደሚችል ይገምታል። እባክዎ ፎቶውን ያረጋግጡና ትክክለኛውን ሰብል ይምረጡ።",
+"ok": "እሺ",
+"unableIdentifyDisease": "በሽታውን መለየት አልተቻለም",
+"analysisFailed": "ምስሉን መመርመር አልተሳካም፦ {error}",
+"@selectedCrop": {
+  "placeholders": {
+    "cropName": {}
+  }
+},
+"@cropMismatchMessage": {
+  "placeholders": {
+    "selectedCrop": {},
+    "predictedCrop": {}
+  }
+},
+"@analysisFailed": {
+  "placeholders": {
+    "error": {}
+  }
+},
+"diagnosisResult": "የምርመራ ውጤት",
+"analysisComplete": "ትንተናው ተጠናቋል",
+"selectedCropLabel": "የተመረጠው ሰብል",
+"detectedCondition": "የተለየው የሰብል በሽታ",
+"modelConfidence": "የሞዴሉ የእርግጠኝነት ደረጃ",
+"aboutCondition": "ስለ በሽታው",
+"recommendedAction": "የሚመከር እርምጃ",
+"backToHome": "ወደ መነሻ ገጽ ተመለስ",
+"adminManageReports": "አስተዳዳሪ - ሪፖርቶችን ያስተዳድሩ",
+"noReportsSubmitted": "እስካሁን ምንም ሪፖርት አልቀረበም።",
+"dateLabel": "ቀን",
+"reportStatus": "የሪፖርት ሁኔታ",
+"pending": "በመጠባበቅ ላይ",
+"underReview": "በግምገማ ላይ",
+"reviewed": "ተገምግሟል",
+"statusUpdatedTo": "የሪፖርቱ ሁኔታ ወደ {status} ተቀይሯል",
+"@statusUpdatedTo": {
+  "placeholders": {
+    "status": {}
+  }
+},
+"adminDashboardTitle": "የአስተዳዳሪ ዳሽቦርድ",
+"welcomeAdministrator": "እንኳን ደህና መጡ፣ አስተዳዳሪ!",
+"reportsOverview": "የሰብል ችግር ሪፖርቶች አጠቃላይ እይታ ይኸውና።",
+"reportStatistics": "የሪፖርቶች ስታቲስቲክስ",
+"totalReports": "ጠቅላላ ሪፖርቶች",
+"couldNotLoadStatistics": "የሪፖርቶችን ስታቲስቲክስ መጫን አልተቻለም።",
+"manageCropReports": "የሰብል ሪፖርቶችን ያስተዳድሩ",
+"reportIssueIntroTitle": "የማታውቁት የሰብል ችግር አጋጥሞዎታል?",
+"reportIssueIntroDescription": "ፎቶ ይላኩልን እና ችግሩን ይግለጹ። ሪፖርትዎ በስልክዎ ውስጥ ይቀመጣል።",
+"selectCropLabel": "ሰብሉን ይምረጡ",
+"chooseCropHint": "ሰብል ይምረጡ",
+"selectCropValidation": "እባክዎ ሰብል ይምረጡ።",
+"uploadCropImage": "የሰብሉን ፎቶ ይጫኑ",
+"noImageSelected": "ምንም ፎቶ አልተመረጠም",
+"camera": "ካሜራ",
+"gallery": "ጋለሪ",
+"describeProblem": "ችግሩን ይግለጹ",
+"describeProblemHint": "ያስተዋሉትን ምልክቶች ይግለጹ...",
+"describeProblemValidation": "እባክዎ ችግሩን ይግለጹ።",
+"pleaseSelectImage": "እባክዎ ፎቶ ይምረጡ።",
+"reportSavedSuccess": "ሪፖርትዎ በተሳካ ሁኔታ ተቀምጧል!",
+"couldNotSaveReport": "ሪፖርቱን ማስቀመጥ አልተቻለም፦ {error}",
+"@couldNotSaveReport": {
+  "placeholders": {
+    "error": {}
+  }
+},
+"saving": "በማስቀመጥ ላይ...",
+"submitReport": "ሪፖርት ያስገቡ",
+"myReportsLoadError": "ሪፖርቶችዎን መጫን አልተቻለም።",
+"noReportsYet": "እስካሁን ምንም ሪፖርት የለም",
+"submittedReportsAppear": "ያስገቡዋቸው ሪፖርቶች እዚህ ይታያሉ።",
+"submittedLabel": "የቀረበበት ቀን፦"
 }

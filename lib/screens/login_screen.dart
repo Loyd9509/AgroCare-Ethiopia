@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import '../l10n/app_localizations.dart';
 import 'home_screen.dart';
-import 'admin_reports_screen.dart';
+import 'admin_dashboard_screen.dart';
 
 class LoginScreen extends StatefulWidget {
   const LoginScreen({super.key});
@@ -38,15 +38,15 @@ class _LoginScreenState extends State<LoginScreen> {
     }
 
     // Temporary demonstration credentials.
-    if (email == 'admin@agrocare.com' &&
-        password == 'Admin123') {
-      Navigator.pushReplacement(
-        context,
-        MaterialPageRoute(
-          builder: (context) => const AdminReportsScreen(),
-        ),
-      );
-    } else {
+   if (email == 'admin@agrocare.com' &&
+    password == 'Admin123') {
+  Navigator.pushReplacement(
+    context,
+    MaterialPageRoute(
+      builder: (context) => const AdminDashboardScreen(),
+    ),
+  );
+} else {
       Navigator.pushReplacement(
         context,
         MaterialPageRoute(

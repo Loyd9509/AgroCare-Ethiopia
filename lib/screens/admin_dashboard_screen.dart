@@ -1,5 +1,6 @@
-import 'package:flutter/material.dart';
 
+import 'package:flutter/material.dart';
+import '../l10n/app_localizations.dart';
 import '../services/issue_report_service.dart';
 import 'admin_reports_screen.dart';
 
@@ -68,13 +69,15 @@ class _AdminDashboardScreenState
   Widget build(BuildContext context) {
     const green = Color(0xFF287A3D);
 
+    final l10n = AppLocalizations.of(context)!;
+
     return Scaffold(
       backgroundColor: const Color(0xFFF5F8F2),
 
       appBar: AppBar(
-        title: const Text(
-          'Admin Dashboard',
-          style: TextStyle(
+        title: Text(
+          l10n.adminDashboardTitle,
+          style: const TextStyle(
             color: Colors.white,
             fontWeight: FontWeight.bold,
           ),
@@ -93,8 +96,8 @@ class _AdminDashboardScreenState
           }
 
           if (snapshot.hasError) {
-            return const Center(
-              child: Text('Could not load report statistics.'),
+            return Center(
+              child: Text(l10n.couldNotLoadStatistics),
             );
           }
 
@@ -119,9 +122,9 @@ class _AdminDashboardScreenState
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                const Text(
-                  'Welcome, Administrator!',
-                  style: TextStyle(
+                Text(
+                  l10n.welcomeAdministrator,
+                  style: const TextStyle(
                     fontSize: 23,
                     fontWeight: FontWeight.bold,
                   ),
@@ -129,9 +132,9 @@ class _AdminDashboardScreenState
 
                 const SizedBox(height: 8),
 
-                const Text(
-                  'Here is an overview of crop issue reports.',
-                  style: TextStyle(
+                Text(
+                  l10n.reportsOverview,
+                  style: const TextStyle(
                     fontSize: 15,
                     color: Colors.black54,
                   ),
@@ -139,9 +142,9 @@ class _AdminDashboardScreenState
 
                 const SizedBox(height: 25),
 
-                const Text(
-                  'Report Statistics',
-                  style: TextStyle(
+                Text(
+                  l10n.reportStatistics,
+                  style: const TextStyle(
                     fontSize: 20,
                     fontWeight: FontWeight.bold,
                   ),
@@ -155,28 +158,28 @@ class _AdminDashboardScreenState
                   physics: const NeverScrollableScrollPhysics(),
                   crossAxisSpacing: 12,
                   mainAxisSpacing: 12,
-                  childAspectRatio: 1.2,
+                  childAspectRatio: 1.0,
                   children: [
                     _statCard(
-                      'Total Reports',
+                      l10n.totalReports,
                       total,
                       Icons.assignment,
                       green,
                     ),
                     _statCard(
-                      'Pending',
+                      l10n.pending,
                       pending,
                       Icons.pending_actions,
                       Colors.orange,
                     ),
                     _statCard(
-                      'Under Review',
+                      l10n.underReview,
                       underReview,
                       Icons.manage_search,
                       Colors.blue,
                     ),
                     _statCard(
-                      'Reviewed',
+                      l10n.reviewed,
                       reviewed,
                       Icons.check_circle_outline,
                       Colors.teal,
@@ -204,9 +207,9 @@ class _AdminDashboardScreenState
                       }
                     },
                     icon: const Icon(Icons.assignment_outlined),
-                    label: const Text(
-                      'Manage Crop Reports',
-                      style: TextStyle(fontSize: 16),
+                    label: Text(
+                      l10n.manageCropReports,
+                      style: const TextStyle(fontSize: 16),
                     ),
                     style: ElevatedButton.styleFrom(
                       backgroundColor: green,

@@ -118,10 +118,18 @@ class HomeScreen extends StatelessWidget {
             ),
 
             _featureCard(
-              Icons.camera_alt,
-              l10n.detectCropDisease,
-              l10n.takeUploadCropImage,
-            ),
+  Icons.camera_alt,
+  l10n.detectCropDisease,
+  l10n.takeUploadCropImage,
+  onTap: () {
+    Navigator.push(
+      context,
+      MaterialPageRoute(
+        builder: (context) => const CropSelectionScreen(),
+      ),
+    );
+  },
+),
 
             _featureCard(
               Icons.health_and_safety,

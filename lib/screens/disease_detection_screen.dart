@@ -1,9 +1,9 @@
-
 import 'dart:io';
 
 import 'package:flutter/material.dart';
 import 'package:image_picker/image_picker.dart';
 
+import '../l10n/app_localizations.dart';
 import '../services/disease_classifier.dart';
 import '../services/recommendation_service.dart';
 import 'result_screen.dart';
@@ -32,6 +32,8 @@ class _DiseaseDetectionScreenState
   bool _modelLoaded = false;
 
   Future<void> pickImage(ImageSource source) async {
+    final l10n = AppLocalizations.of(context)!;
+
     try {
       final XFile? image = await picker.pickImage(
         source: source,
@@ -47,7 +49,9 @@ class _DiseaseDetectionScreenState
       if (!mounted) return;
 
       ScaffoldMessenger.of(context).showSnackBar(
-        SnackBar(content: Text('Could not select image: $e')),
+        SnackBar(
+          content: Text('${l10n.couldNotSelectImage} $e'),
+        ),
       );
     }
   }
@@ -56,25 +60,35 @@ class _DiseaseDetectionScreenState
     switch (widget.cropName.toLowerCase().trim()) {
       case 'tomato':
         return Crop.tomato;
-
       case 'maize':
         return Crop.maize;
-
       case 'potato':
         return Crop.potato;
-
       default:
-        throw StateError(
-          'Unsupported crop: ${widget.cropName}',
-        );
+        throw StateError('Unsupported crop: ${widget.cropName}');
+    }
+  }
+
+  String _localizedCropName(AppLocalizations l10n) {
+    switch (widget.cropName.toLowerCase().trim()) {
+      case 'tomato':
+        return l10n.tomato;
+      case 'potato':
+        return l10n.potato;
+      case 'maize':
+        return l10n.maize;
+      default:
+        return widget.cropName;
     }
   }
 
   Future<void> analyseImage() async {
+    final l10n = AppLocalizations.of(context)!;
+
     if (selectedImage == null) {
       ScaffoldMessenger.of(context).showSnackBar(
-        const SnackBar(
-          content: Text('Please select or take a photo first.'),
+        SnackBar(
+          content: Text(l10n.selectImageFirst),
         ),
       );
       return;
@@ -85,60 +99,65 @@ class _DiseaseDetectionScreenState
     });
 
     try {
-      // Load the AI model once.
       if (!_modelLoaded) {
         await _classifier.load();
         _modelLoaded = true;
       }
 
-      // Read the selected photo.
       final imageBytes = await selectedImage!.readAsBytes();
-
-      // Identify the selected crop.
       final crop = _getSelectedCrop();
 
-      // Run the AI model.
       final diagnosis = _classifier.classify(
         imageBytes,
         crop,
       );
+
       if (diagnosis.isCropMismatch) {
-  if (!mounted) return;
+        if (!mounted) return;
 
-  await showDialog(
-    context: context,
-    builder: (dialogContext) => AlertDialog(
-      title: const Text('Crop Mismatch'),
-      content: Text(
-        'You selected ${widget.cropName}, but the AI predicts '
-        'that this photo may be ${diagnosis.predictedCrop}.\n\n'
-        'Please check the photo and select the correct crop.',
-      ),
-      actions: [
-        TextButton(
-          onPressed: () => Navigator.pop(dialogContext),
-          child: const Text('OK'),
-        ),
-      ],
-    ),
-  );
+        final selectedCrop = _localizedCropName(l10n);
 
-  return;
-}
+        final predictedCrop = switch (
+            diagnosis.predictedCrop.toLowerCase().trim()) {
+          'tomato' => l10n.tomato,
+          'potato' => l10n.potato,
+          'maize' => l10n.maize,
+          _ => diagnosis.predictedCrop,
+        };
 
-      // Get disease information and recommendations.
+        await showDialog(
+          context: context,
+          builder: (dialogContext) => AlertDialog(
+            title: Text(l10n.cropMismatch),
+            content: Text(
+              l10n.cropMismatchMessage(
+                selectedCrop,
+                predictedCrop,
+              ),
+            ),
+            actions: [
+              TextButton(
+                onPressed: () => Navigator.pop(dialogContext),
+                child: Text(l10n.ok),
+              ),
+            ],
+          ),
+        );
+
+        return;
+      }
+
       final advice = RecommendationService().advise(diagnosis);
 
       if (!mounted) return;
 
-      // Open the result screen.
       Navigator.push(
         context,
         MaterialPageRoute(
           builder: (context) => ResultScreen(
             cropName: widget.cropName,
             diseaseName: advice.info?.name ??
-                'Unable to identify disease',
+                l10n.unableIdentifyDisease,
             confidence:
                 '${(diagnosis.confidence * 100).toStringAsFixed(1)}%',
             description: advice.info?.description ??
@@ -156,7 +175,7 @@ class _DiseaseDetectionScreenState
 
       ScaffoldMessenger.of(context).showSnackBar(
         SnackBar(
-          content: Text('Analysis failed: $e'),
+          content: Text(l10n.analysisFailed(e.toString())),
           duration: const Duration(seconds: 5),
         ),
       );
@@ -177,12 +196,15 @@ class _DiseaseDetectionScreenState
 
   @override
   Widget build(BuildContext context) {
+    final l10n = AppLocalizations.of(context)!;
+    final localizedCrop = _localizedCropName(l10n);
+
     return Scaffold(
       backgroundColor: const Color(0xFFF5F8F2),
       appBar: AppBar(
-        title: const Text(
-          'Disease Detection',
-          style: TextStyle(
+        title: Text(
+          l10n.diseaseDetection,
+          style: const TextStyle(
             color: Colors.white,
             fontWeight: FontWeight.bold,
           ),
@@ -196,7 +218,7 @@ class _DiseaseDetectionScreenState
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
             Text(
-              'Selected Crop: ${widget.cropName}',
+              l10n.selectedCrop(localizedCrop),
               textAlign: TextAlign.center,
               style: const TextStyle(
                 fontSize: 20,
@@ -204,9 +226,7 @@ class _DiseaseDetectionScreenState
                 color: Color(0xFF287A3D),
               ),
             ),
-
             const SizedBox(height: 20),
-
             Container(
               height: 250,
               width: double.infinity,
@@ -225,54 +245,48 @@ class _DiseaseDetectionScreenState
                         fit: BoxFit.cover,
                       ),
                     )
-                  : const Column(
+                  : Column(
                       mainAxisAlignment: MainAxisAlignment.center,
                       children: [
-                        Icon(
+                        const Icon(
                           Icons.add_a_photo_outlined,
                           size: 65,
                           color: Color(0xFF287A3D),
                         ),
-                        SizedBox(height: 12),
+                        const SizedBox(height: 12),
                         Text(
-                          'Your crop photo will appear here',
-                          style: TextStyle(fontSize: 15),
+                          l10n.cropPhotoPlaceholder,
+                          style: const TextStyle(fontSize: 15),
                         ),
                       ],
                     ),
             ),
-
             const SizedBox(height: 25),
-
             ElevatedButton.icon(
               onPressed: _isLoading
                   ? null
                   : () => pickImage(ImageSource.camera),
               icon: const Icon(Icons.camera_alt),
-              label: const Text('Take a Photo'),
+              label: Text(l10n.takePhoto),
               style: ElevatedButton.styleFrom(
                 backgroundColor: const Color(0xFF287A3D),
                 foregroundColor: Colors.white,
                 padding: const EdgeInsets.all(15),
               ),
             ),
-
             const SizedBox(height: 12),
-
             OutlinedButton.icon(
               onPressed: _isLoading
                   ? null
                   : () => pickImage(ImageSource.gallery),
               icon: const Icon(Icons.photo_library),
-              label: const Text('Choose from Gallery'),
+              label: Text(l10n.chooseGallery),
               style: OutlinedButton.styleFrom(
                 foregroundColor: const Color(0xFF287A3D),
                 padding: const EdgeInsets.all(15),
               ),
             ),
-
             const SizedBox(height: 25),
-
             ElevatedButton(
               onPressed: _isLoading ? null : analyseImage,
               style: ElevatedButton.styleFrom(
@@ -281,10 +295,10 @@ class _DiseaseDetectionScreenState
                 padding: const EdgeInsets.all(16),
               ),
               child: _isLoading
-                  ? const Row(
+                  ? Row(
                       mainAxisAlignment: MainAxisAlignment.center,
                       children: [
-                        SizedBox(
+                        const SizedBox(
                           height: 20,
                           width: 20,
                           child: CircularProgressIndicator(
@@ -292,22 +306,20 @@ class _DiseaseDetectionScreenState
                             strokeWidth: 2,
                           ),
                         ),
-                        SizedBox(width: 12),
-                        Text('Analyzing Image...'),
+                        const SizedBox(width: 12),
+                        Text(l10n.analyzingImage),
                       ],
                     )
-                  : const Text(
-                      'Analyse Image',
-                      style: TextStyle(fontSize: 16),
+                  : Text(
+                      l10n.analyzeImage,
+                      style: const TextStyle(fontSize: 16),
                     ),
             ),
-
             const SizedBox(height: 15),
-
-            const Text(
-              'For better results, take a clear photo of the crop leaf in good lighting.',
+            Text(
+              l10n.imageGuidance,
               textAlign: TextAlign.center,
-              style: TextStyle(
+              style: const TextStyle(
                 color: Colors.black54,
                 fontSize: 13,
               ),

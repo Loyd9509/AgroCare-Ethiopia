@@ -2,6 +2,7 @@ import 'dart:io';
 
 import 'package:flutter/material.dart';
 
+import '../l10n/app_localizations.dart';
 import '../services/issue_report_service.dart';
 
 class AdminReportsScreen extends StatefulWidget {
@@ -34,6 +35,32 @@ class _AdminReportsScreenState extends State<AdminReportsScreen> {
     });
   }
 
+  String _localizedStatus(AppLocalizations l10n, String status) {
+    switch (status) {
+      case 'Pending':
+        return l10n.pending;
+      case 'Under Review':
+        return l10n.underReview;
+      case 'Reviewed':
+        return l10n.reviewed;
+      default:
+        return status;
+    }
+  }
+
+  String _localizedCrop(AppLocalizations l10n, String crop) {
+    switch (crop.toLowerCase()) {
+      case 'tomato':
+        return l10n.tomato;
+      case 'potato':
+        return l10n.potato;
+      case 'maize':
+        return l10n.maize;
+      default:
+        return crop;
+    }
+  }
+
   Future<void> _updateStatus(
     String reportId,
     String status,
@@ -47,32 +74,41 @@ class _AdminReportsScreenState extends State<AdminReportsScreen> {
 
     if (!mounted) return;
 
+    final l10n = AppLocalizations.of(context)!;
+
     ScaffoldMessenger.of(context).showSnackBar(
-      SnackBar(content: Text('Report status updated to $status')),
+      SnackBar(
+        content: Text(
+          l10n.statusUpdatedTo(_localizedStatus(l10n, status)),
+        ),
+      ),
     );
   }
 
   @override
   Widget build(BuildContext context) {
     const green = Color(0xFF287A3D);
+    final l10n = AppLocalizations.of(context)!;
 
     return Scaffold(
       backgroundColor: const Color(0xFFF5F8F2),
+
       appBar: AppBar(
-        title: const Text(
-          'Admin - Manage Reports',
-          style: TextStyle(color: Colors.white),
+        title: Text(
+          l10n.adminManageReports,
+          style: const TextStyle(color: Colors.white),
         ),
         backgroundColor: green,
         iconTheme: const IconThemeData(color: Colors.white),
       ),
+
       body: _isLoading
           ? const Center(child: CircularProgressIndicator())
           : _reports.isEmpty
-              ? const Center(
+              ? Center(
                   child: Text(
-                    'No reports have been submitted yet.',
-                    style: TextStyle(fontSize: 16),
+                    l10n.noReportsSubmitted,
+                    style: const TextStyle(fontSize: 16),
                   ),
                 )
               : ListView.builder(
@@ -103,7 +139,7 @@ class _AdminReportsScreenState extends State<AdminReportsScreen> {
                             const SizedBox(height: 12),
 
                             Text(
-                              report.crop,
+                              _localizedCrop(l10n, report.crop),
                               style: const TextStyle(
                                 fontSize: 20,
                                 fontWeight: FontWeight.bold,
@@ -118,7 +154,7 @@ class _AdminReportsScreenState extends State<AdminReportsScreen> {
                             const SizedBox(height: 8),
 
                             Text(
-                              'Date: ${report.createdAt.substring(0, 10)}',
+                              '${l10n.dateLabel}: ${report.createdAt.substring(0, 10)}',
                               style: const TextStyle(
                                 color: Colors.black54,
                               ),
@@ -128,9 +164,9 @@ class _AdminReportsScreenState extends State<AdminReportsScreen> {
 
                             DropdownButtonFormField<String>(
                               initialValue: report.status,
-                              decoration: const InputDecoration(
-                                labelText: 'Report Status',
-                                border: OutlineInputBorder(),
+                              decoration: InputDecoration(
+                                labelText: l10n.reportStatus,
+                                border: const OutlineInputBorder(),
                               ),
                               items: [
                                 'Pending',
@@ -139,7 +175,9 @@ class _AdminReportsScreenState extends State<AdminReportsScreen> {
                               ].map((status) {
                                 return DropdownMenuItem(
                                   value: status,
-                                  child: Text(status),
+                                  child: Text(
+                                    _localizedStatus(l10n, status),
+                                  ),
                                 );
                               }).toList(),
                               onChanged: (value) {

@@ -156,4 +156,184 @@ class AppLocalizationsAm extends AppLocalizations {
 
   @override
   String get viewSubmittedReports => 'ያስገቡትን የሰብል ችግር ሪፖርቶች ይመልከቱ።';
+
+  @override
+  String selectedCrop(Object cropName) {
+    return 'የተመረጠው ሰብል፦ $cropName';
+  }
+
+  @override
+  String get cropPhotoPlaceholder => 'የሰብልዎ ፎቶ እዚህ ይታያል';
+
+  @override
+  String get analyzeImage => 'ምስሉን ይመርምሩ';
+
+  @override
+  String get analyzingImage => 'ምስሉ በመመርመር ላይ ነው...';
+
+  @override
+  String get imageGuidance =>
+      'ለተሻለ ውጤት የሰብሉን ቅጠል በቂ ብርሃን ባለበት ቦታ በግልጽ ሁኔታ ፎቶ ያንሱ።';
+
+  @override
+  String get selectImageFirst => 'እባክዎ መጀመሪያ ፎቶ ይምረጡ ወይም ያንሱ።';
+
+  @override
+  String get couldNotSelectImage => 'ፎቶውን መምረጥ አልተቻለም።';
+
+  @override
+  String get cropMismatch => 'የሰብል አለመዛመድ';
+
+  @override
+  String cropMismatchMessage(Object selectedCrop, Object predictedCrop) {
+    return 'የመረጡት $selectedCrop ነው፣ ነገር ግን AI ይህ ፎቶ $predictedCrop ሊሆን እንደሚችል ይገምታል። እባክዎ ፎቶውን ያረጋግጡና ትክክለኛውን ሰብል ይምረጡ።';
+  }
+
+  @override
+  String get ok => 'እሺ';
+
+  @override
+  String get unableIdentifyDisease => 'በሽታውን መለየት አልተቻለም';
+
+  @override
+  String analysisFailed(Object error) {
+    return 'ምስሉን መመርመር አልተሳካም፦ $error';
+  }
+
+  @override
+  String get diagnosisResult => 'የምርመራ ውጤት';
+
+  @override
+  String get analysisComplete => 'ትንተናው ተጠናቋል';
+
+  @override
+  String get selectedCropLabel => 'የተመረጠው ሰብል';
+
+  @override
+  String get detectedCondition => 'የተለየው የሰብል በሽታ';
+
+  @override
+  String get modelConfidence => 'የሞዴሉ የእርግጠኝነት ደረጃ';
+
+  @override
+  String get aboutCondition => 'ስለ በሽታው';
+
+  @override
+  String get recommendedAction => 'የሚመከር እርምጃ';
+
+  @override
+  String get backToHome => 'ወደ መነሻ ገጽ ተመለስ';
+
+  @override
+  String get adminManageReports => 'አስተዳዳሪ - ሪፖርቶችን ያስተዳድሩ';
+
+  @override
+  String get noReportsSubmitted => 'እስካሁን ምንም ሪፖርት አልቀረበም።';
+
+  @override
+  String get dateLabel => 'ቀን';
+
+  @override
+  String get reportStatus => 'የሪፖርት ሁኔታ';
+
+  @override
+  String get pending => 'በመጠባበቅ ላይ';
+
+  @override
+  String get underReview => 'በግምገማ ላይ';
+
+  @override
+  String get reviewed => 'ተገምግሟል';
+
+  @override
+  String statusUpdatedTo(Object status) {
+    return 'የሪፖርቱ ሁኔታ ወደ $status ተቀይሯል';
+  }
+
+  @override
+  String get adminDashboardTitle => 'የአስተዳዳሪ ዳሽቦርድ';
+
+  @override
+  String get welcomeAdministrator => 'እንኳን ደህና መጡ፣ አስተዳዳሪ!';
+
+  @override
+  String get reportsOverview => 'የሰብል ችግር ሪፖርቶች አጠቃላይ እይታ ይኸውና።';
+
+  @override
+  String get reportStatistics => 'የሪፖርቶች ስታቲስቲክስ';
+
+  @override
+  String get totalReports => 'ጠቅላላ ሪፖርቶች';
+
+  @override
+  String get couldNotLoadStatistics => 'የሪፖርቶችን ስታቲስቲክስ መጫን አልተቻለም።';
+
+  @override
+  String get manageCropReports => 'የሰብል ሪፖርቶችን ያስተዳድሩ';
+
+  @override
+  String get reportIssueIntroTitle => 'የማታውቁት የሰብል ችግር አጋጥሞዎታል?';
+
+  @override
+  String get reportIssueIntroDescription =>
+      'ፎቶ ይላኩልን እና ችግሩን ይግለጹ። ሪፖርትዎ በስልክዎ ውስጥ ይቀመጣል።';
+
+  @override
+  String get selectCropLabel => 'ሰብሉን ይምረጡ';
+
+  @override
+  String get chooseCropHint => 'ሰብል ይምረጡ';
+
+  @override
+  String get selectCropValidation => 'እባክዎ ሰብል ይምረጡ።';
+
+  @override
+  String get uploadCropImage => 'የሰብሉን ፎቶ ይጫኑ';
+
+  @override
+  String get noImageSelected => 'ምንም ፎቶ አልተመረጠም';
+
+  @override
+  String get camera => 'ካሜራ';
+
+  @override
+  String get gallery => 'ጋለሪ';
+
+  @override
+  String get describeProblem => 'ችግሩን ይግለጹ';
+
+  @override
+  String get describeProblemHint => 'ያስተዋሉትን ምልክቶች ይግለጹ...';
+
+  @override
+  String get describeProblemValidation => 'እባክዎ ችግሩን ይግለጹ።';
+
+  @override
+  String get pleaseSelectImage => 'እባክዎ ፎቶ ይምረጡ።';
+
+  @override
+  String get reportSavedSuccess => 'ሪፖርትዎ በተሳካ ሁኔታ ተቀምጧል!';
+
+  @override
+  String couldNotSaveReport(Object error) {
+    return 'ሪፖርቱን ማስቀመጥ አልተቻለም፦ $error';
+  }
+
+  @override
+  String get saving => 'በማስቀመጥ ላይ...';
+
+  @override
+  String get submitReport => 'ሪፖርት ያስገቡ';
+
+  @override
+  String get myReportsLoadError => 'ሪፖርቶችዎን መጫን አልተቻለም።';
+
+  @override
+  String get noReportsYet => 'እስካሁን ምንም ሪፖርት የለም';
+
+  @override
+  String get submittedReportsAppear => 'ያስገቡዋቸው ሪፖርቶች እዚህ ይታያሉ።';
+
+  @override
+  String get submittedLabel => 'የቀረበበት ቀን፦';
 }

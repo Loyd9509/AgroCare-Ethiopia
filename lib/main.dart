@@ -52,6 +52,11 @@ class _AgroCareAppState extends State<AgroCareApp> {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
+      builder: (context, child) {
+  return ScaffoldMessenger(
+    child: child!,
+  );
+},
       debugShowCheckedModeBanner: false,
       title: 'AgroCare',
       locale: _locale,

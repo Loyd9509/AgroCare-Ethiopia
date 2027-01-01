@@ -1,5 +1,5 @@
-
 import 'package:flutter/material.dart';
+import '../l10n/app_localizations.dart';
 
 class ResultScreen extends StatelessWidget {
   final String cropName;
@@ -17,14 +17,29 @@ class ResultScreen extends StatelessWidget {
     required this.recommendation,
   });
 
+  String localizedCropName(AppLocalizations l10n) {
+    switch (cropName.toLowerCase()) {
+      case 'potato':
+        return l10n.potato;
+      case 'tomato':
+        return l10n.tomato;
+      case 'maize':
+        return l10n.maize;
+      default:
+        return cropName;
+    }
+  }
+
   @override
   Widget build(BuildContext context) {
+    final l10n = AppLocalizations.of(context)!;
+
     return Scaffold(
       backgroundColor: const Color(0xFFF5F8F2),
       appBar: AppBar(
-        title: const Text(
-          'Diagnosis Result',
-          style: TextStyle(
+        title: Text(
+          l10n.diagnosisResult,
+          style: const TextStyle(
             color: Colors.white,
             fontWeight: FontWeight.bold,
           ),
@@ -45,56 +60,66 @@ class ResultScreen extends StatelessWidget {
               ),
             ),
             const SizedBox(height: 15),
-            const Center(
+
+            Center(
               child: Text(
-                'Analysis Complete',
-                style: TextStyle(
+                l10n.analysisComplete,
+                style: const TextStyle(
                   fontSize: 23,
                   fontWeight: FontWeight.bold,
                 ),
               ),
             ),
+
             const SizedBox(height: 25),
 
             _resultCard(
-              title: 'Selected Crop',
-              content: cropName,
+              title: l10n.selectedCropLabel,
+              content: localizedCropName(l10n),
               icon: Icons.grass,
             ),
+
             _resultCard(
-              title: 'Detected Condition',
+              title: l10n.detectedCondition,
               content: diseaseName,
               icon: Icons.health_and_safety_outlined,
             ),
+
             _resultCard(
-              title: 'Model Confidence',
+              title: l10n.modelConfidence,
               content: confidence,
               icon: Icons.analytics_outlined,
             ),
 
             const SizedBox(height: 20),
-            const Text(
-              'About the Condition',
-              style: TextStyle(
+
+            Text(
+              l10n.aboutCondition,
+              style: const TextStyle(
                 fontSize: 19,
                 fontWeight: FontWeight.bold,
               ),
             ),
+
             const SizedBox(height: 8),
+
             Text(
               description,
               style: const TextStyle(fontSize: 15),
             ),
 
             const SizedBox(height: 20),
-            const Text(
-              'Recommended Action',
-              style: TextStyle(
+
+            Text(
+              l10n.recommendedAction,
+              style: const TextStyle(
                 fontSize: 19,
                 fontWeight: FontWeight.bold,
               ),
             ),
+
             const SizedBox(height: 8),
+
             Container(
               width: double.infinity,
               padding: const EdgeInsets.all(16),
@@ -112,18 +137,22 @@ class ResultScreen extends StatelessWidget {
             ),
 
             const SizedBox(height: 25),
+
             SizedBox(
               width: double.infinity,
               height: 50,
               child: ElevatedButton(
                 onPressed: () {
-                  Navigator.popUntil(context, (route) => route.isFirst);
+                  Navigator.popUntil(
+                    context,
+                    (route) => route.isFirst,
+                  );
                 },
                 style: ElevatedButton.styleFrom(
                   backgroundColor: const Color(0xFF287A3D),
                   foregroundColor: Colors.white,
                 ),
-                child: const Text('Back to Home'),
+                child: Text(l10n.backToHome),
               ),
             ),
           ],
@@ -147,7 +176,9 @@ class ResultScreen extends StatelessWidget {
         ),
         title: Text(
           title,
-          style: const TextStyle(fontWeight: FontWeight.bold),
+          style: const TextStyle(
+            fontWeight: FontWeight.bold,
+          ),
         ),
         subtitle: Text(content),
       ),
