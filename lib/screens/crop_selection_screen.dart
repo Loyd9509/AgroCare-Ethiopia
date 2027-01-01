@@ -1,33 +1,31 @@
 import 'package:flutter/material.dart';
 import 'disease_detection_screen.dart';
+
 class CropSelectionScreen extends StatelessWidget {
   const CropSelectionScreen({super.key});
 
-  final List<Map<String, dynamic>> crops = const [
-   
-  {
-    'name': 'Potato',
-    'icon': Icons.spa,
-    'description': 'Check potato crop health.',
-  },
-  {
-    'name': 'Tomato',
-    'icon': Icons.eco,
-    'description': 'Check tomato crop health.',
-  },
-  {
-    'name': 'Maize',
-    'icon': Icons.grass,
-    'description': 'Check maize crop health.',
-  },
-];
-  
+  static const List<Map<String, dynamic>> crops = [
+    {
+      'name': 'Potato',
+      'image': 'assets/images/potato.png',
+      'description': 'Check potato crop health.',
+    },
+    {
+      'name': 'Tomato',
+      'image': 'assets/images/tomato.png',
+      'description': 'Check tomato crop health.',
+    },
+    {
+      'name': 'Maize',
+      'image': 'assets/images/maize.png',
+      'description': 'Check maize crop health.',
+    },
+  ];
 
   @override
   Widget build(BuildContext context) {
     return Scaffold(
       backgroundColor: const Color(0xFFF5F8F2),
-
       appBar: AppBar(
         title: const Text(
           'Select Your Crop',
@@ -39,14 +37,11 @@ class CropSelectionScreen extends StatelessWidget {
         backgroundColor: const Color(0xFF287A3D),
         iconTheme: const IconThemeData(color: Colors.white),
       ),
-
       body: Padding(
         padding: const EdgeInsets.all(20),
-
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-
             const Text(
               'Which crop do you want to examine?',
               style: TextStyle(
@@ -54,9 +49,7 @@ class CropSelectionScreen extends StatelessWidget {
                 fontWeight: FontWeight.bold,
               ),
             ),
-
             const SizedBox(height: 8),
-
             const Text(
               'Choose a crop to continue with disease detection.',
               style: TextStyle(
@@ -64,9 +57,7 @@ class CropSelectionScreen extends StatelessWidget {
                 color: Colors.black54,
               ),
             ),
-
             const SizedBox(height: 25),
-
             Expanded(
               child: GridView.builder(
                 itemCount: crops.length,
@@ -77,44 +68,46 @@ class CropSelectionScreen extends StatelessWidget {
                   mainAxisSpacing: 15,
                   childAspectRatio: 1,
                 ),
-
                 itemBuilder: (context, index) {
                   final crop = crops[index];
 
                   return GestureDetector(
                     onTap: () {
-  Navigator.push(
-    context,
-    MaterialPageRoute(
-      builder: (context) => DiseaseDetectionScreen(
-        cropName: crop['name'],
-      ),
-    ),
-  );
-},
-
+                      Navigator.push(
+                        context,
+                        MaterialPageRoute(
+                          builder: (context) => DiseaseDetectionScreen(
+                            cropName: crop['name'],
+                          ),
+                        ),
+                      );
+                    },
                     child: Container(
                       decoration: BoxDecoration(
                         color: Colors.white,
                         borderRadius: BorderRadius.circular(16),
                         border: Border.all(
-                          color: const Color(0xFF287A3D),
+                          color: const Color(0xFFE0E8DD),
                           width: 1,
                         ),
+                        boxShadow: [
+                          BoxShadow(
+                            color: Colors.black.withOpacity(0.06),
+                            blurRadius: 10,
+                            offset: const Offset(0, 4),
+                          ),
+                        ],
                       ),
-
                       child: Column(
                         mainAxisAlignment: MainAxisAlignment.center,
                         children: [
-
-                          Icon(
-                            crop['icon'],
-                            size: 55,
-                            color: const Color(0xFF287A3D),
+                          Image.asset(
+                            crop['image'],
+                            height: 85,
+                            width: 85,
+                            fit: BoxFit.contain,
                           ),
-
                           const SizedBox(height: 12),
-
                           Text(
                             crop['name'],
                             style: const TextStyle(
@@ -122,13 +115,12 @@ class CropSelectionScreen extends StatelessWidget {
                               fontWeight: FontWeight.bold,
                             ),
                           ),
-
                           const SizedBox(height: 6),
-
-                          const Text(
-                            'Tap to select',
-                            style: TextStyle(
-                              fontSize: 13,
+                          Text(
+                            crop['description'],
+                            textAlign: TextAlign.center,
+                            style: const TextStyle(
+                              fontSize: 12,
                               color: Colors.black54,
                             ),
                           ),
