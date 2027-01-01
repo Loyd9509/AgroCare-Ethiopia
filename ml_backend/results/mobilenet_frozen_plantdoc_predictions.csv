@@ -1,0 +1,669 @@
+file,true_class,predicted_class,confidence,correct
+ml_backend\data\external\plantdoc_selected\Tomato Early blight leaf\test__039b47d574bc4bb8a14259a1cd96a741_702c52c8.jpg,Tomato___Early_blight,Tomato___Late_blight,0.7143,0
+ml_backend\data\external\plantdoc_selected\Tomato Early blight leaf\test__100983448_6145a378.jpg,Tomato___Early_blight,Tomato___Late_blight,0.7179,0
+ml_backend\data\external\plantdoc_selected\Tomato Early blight leaf\test__1234080-Early-Blight_ae29b331.jpg,Tomato___Early_blight,Tomato___Early_blight,0.7606,1
+ml_backend\data\external\plantdoc_selected\Tomato Early blight leaf\test__bugs-and-blight-061_3ac54bb5.jpg,Tomato___Early_blight,Tomato___Late_blight,0.4279,0
+ml_backend\data\external\plantdoc_selected\Tomato Early blight leaf\test__dscn3175_df5b4536.jpg,Tomato___Early_blight,Tomato___Early_blight,0.9976,1
+ml_backend\data\external\plantdoc_selected\Tomato Early blight leaf\test__early_blight1-150x150_0254c79d.jpg,Tomato___Early_blight,Tomato___Early_blight,0.9992,1
+ml_backend\data\external\plantdoc_selected\Tomato Early blight leaf\test__earlyblight21_1eb4ef8e.jpg,Tomato___Early_blight,Tomato___Early_blight,0.9397,1
+ml_backend\data\external\plantdoc_selected\Tomato Early blight leaf\test__Shoemaker_7068.JPG_8a7dc4ce.jpg,Tomato___Early_blight,Tomato___Late_blight,0.7087,0
+ml_backend\data\external\plantdoc_selected\Tomato Early blight leaf\test__tomato_early-blight_01_zoom_6f907f51.jpg,Tomato___Early_blight,Tomato___Early_blight,0.8099,1
+ml_backend\data\external\plantdoc_selected\Tomato Early blight leaf\train__100_46341_acffe179.jpg,Tomato___Early_blight,Tomato___Late_blight,0.7180,0
+ml_backend\data\external\plantdoc_selected\Tomato Early blight leaf\train__1058_0.jpeg_itok=OQkdtxgv_25882f3f.jpg,Tomato___Early_blight,Tomato___Early_blight,0.8701,1
+ml_backend\data\external\plantdoc_selected\Tomato Early blight leaf\train__126689-004-D622CD2F_a6dbed74.jpg,Tomato___Early_blight,Potato___Early_blight,0.7375,0
+ml_backend\data\external\plantdoc_selected\Tomato Early blight leaf\train__12July_mwnews_3-C_40218de2.jpg,Tomato___Early_blight,Tomato___Early_blight,0.9939,1
+ml_backend\data\external\plantdoc_selected\Tomato Early blight leaf\train__1576389-early_20blight_20symptoms_09cb4f21.jpg,Tomato___Early_blight,Tomato___Late_blight,0.9132,0
+ml_backend\data\external\plantdoc_selected\Tomato Early blight leaf\train__20020531-early_20blight_20_20starts_20on_20lower_20leaves_b1991e26.jpg,Tomato___Early_blight,Tomato___Early_blight,0.9975,1
+ml_backend\data\external\plantdoc_selected\Tomato Early blight leaf\train__20080526-_DSC4211_4625c13c.jpg,Tomato___Early_blight,Tomato___Early_blight,0.8974,1
+ml_backend\data\external\plantdoc_selected\Tomato Early blight leaf\train__2373320_81e7cf0e.jpg,Tomato___Early_blight,Tomato___Early_blight,0.6147,1
+ml_backend\data\external\plantdoc_selected\Tomato Early blight leaf\train__30053_original_8fbaf239.jpg,Tomato___Early_blight,Tomato___Late_blight,0.6328,0
+ml_backend\data\external\plantdoc_selected\Tomato Early blight leaf\train__3606630_35559509.jpg,Tomato___Early_blight,Tomato___Late_blight,0.7578,0
+ml_backend\data\external\plantdoc_selected\Tomato Early blight leaf\train__5086-early_8a86db7c.jpg,Tomato___Early_blight,Tomato___Early_blight,0.9983,1
+ml_backend\data\external\plantdoc_selected\Tomato Early blight leaf\train__8950022d45978228d5e44a35183efdb9--tomatoes-dyi_dc0010ef.jpg,Tomato___Early_blight,Tomato___Late_blight,0.8844,0
+ml_backend\data\external\plantdoc_selected\Tomato Early blight leaf\train__8_20mistakes_204_7b16b8d8.jpg,Tomato___Early_blight,Tomato___Late_blight,0.8365,0
+ml_backend\data\external\plantdoc_selected\Tomato Early blight leaf\train__august-11-early-leaf-blight-single-leaf_bf92a4e4.jpg,Tomato___Early_blight,Tomato___Early_blight,0.9997,1
+ml_backend\data\external\plantdoc_selected\Tomato Early blight leaf\train__b54d0e40027ff5e90e8ba7e1e9abf9bd--garden-guide-garden-ideas_7dc400b9.jpg,Tomato___Early_blight,Potato___Early_blight,0.7183,0
+ml_backend\data\external\plantdoc_selected\Tomato Early blight leaf\train__BCH_20medium_20thumbnail_20for_20upload_20_2836_29_9cf435f1.jpg,Tomato___Early_blight,Tomato___Early_blight,0.9935,1
+ml_backend\data\external\plantdoc_selected\Tomato Early blight leaf\train__blog_early_blight_628_62ed15bc.jpg,Tomato___Early_blight,Tomato___Early_blight,0.9974,1
+ml_backend\data\external\plantdoc_selected\Tomato Early blight leaf\train__confused-bacterial-canker-early-blight-zoom.JPG_7049f054.jpg,Tomato___Early_blight,Tomato___Early_blight,0.6788,1
+ml_backend\data\external\plantdoc_selected\Tomato Early blight leaf\train__Diseased-Tomato-Plant_b2a0c7b8.jpg,Tomato___Early_blight,Tomato___Late_blight,0.9980,0
+ml_backend\data\external\plantdoc_selected\Tomato Early blight leaf\train__droppedImage_3-1_e9809109.jpg,Tomato___Early_blight,Tomato___Early_blight,0.5977,1
+ml_backend\data\external\plantdoc_selected\Tomato Early blight leaf\train__dscn3168_5e980105.jpg,Tomato___Early_blight,Tomato___Early_blight,0.9775,1
+ml_backend\data\external\plantdoc_selected\Tomato Early blight leaf\train__ealryblight_1d7e291d.jpg,Tomato___Early_blight,Tomato___Early_blight,0.9824,1
+ml_backend\data\external\plantdoc_selected\Tomato Early blight leaf\train__Early+Blight+-+Tomatoes_a655e235.jpg,Tomato___Early_blight,Tomato___Late_blight,0.6766,0
+ml_backend\data\external\plantdoc_selected\Tomato Early blight leaf\train__Early-bligh_t_422b85ed.jpg,Tomato___Early_blight,Tomato___Early_blight,0.7449,1
+ml_backend\data\external\plantdoc_selected\Tomato Early blight leaf\train__early-blight-2x_71f47e3b.jpg,Tomato___Early_blight,Tomato___Late_blight,0.8831,0
+ml_backend\data\external\plantdoc_selected\Tomato Early blight leaf\train__Early-blight-660x440_8cd55bad.jpg,Tomato___Early_blight,Tomato___Early_blight,0.9960,1
+ml_backend\data\external\plantdoc_selected\Tomato Early blight leaf\train__early-blight-closeup-sm_21def9f4.jpg,Tomato___Early_blight,Tomato___Early_blight,0.9987,1
+ml_backend\data\external\plantdoc_selected\Tomato Early blight leaf\train__early-blight-in-high-tunnel-tomatoes-19tm74h_5f87d185.jpg,Tomato___Early_blight,Tomato___Late_blight,0.5186,0
+ml_backend\data\external\plantdoc_selected\Tomato Early blight leaf\train__early-blight-in-tomatoes_51c5c7e9.jpg,Tomato___Early_blight,Tomato___Late_blight,0.6609,0
+ml_backend\data\external\plantdoc_selected\Tomato Early blight leaf\train__early-blight-of-tomato-tomato-1_b7083b5a.jpg,Tomato___Early_blight,Tomato___Early_blight,0.9935,1
+ml_backend\data\external\plantdoc_selected\Tomato Early blight leaf\train__early-blight-or-target-spot-alternaria-solani-lesions-on-a-t_06377950.jpg,Tomato___Early_blight,Tomato___Early_blight,0.9689,1
+ml_backend\data\external\plantdoc_selected\Tomato Early blight leaf\train__early-blight-or-target-spot-alternaria-solani-lesions-on-a-t_a732e104.jpg,Tomato___Early_blight,Tomato___Late_blight,0.6788,0
+ml_backend\data\external\plantdoc_selected\Tomato Early blight leaf\train__early-blight-pp-labeled_orig_c2b950dc.jpg,Tomato___Early_blight,Tomato___Late_blight,0.9856,0
+ml_backend\data\external\plantdoc_selected\Tomato Early blight leaf\train__early-blight1_984c9ead.jpg,Tomato___Early_blight,Tomato___Late_blight,0.7868,0
+ml_backend\data\external\plantdoc_selected\Tomato Early blight leaf\train__Early-blight_e744cdb9.jpg,Tomato___Early_blight,Tomato___Late_blight,0.8600,0
+ml_backend\data\external\plantdoc_selected\Tomato Early blight leaf\train__early-tomato-blight_5a7b8056.jpg,Tomato___Early_blight,Tomato___Early_blight,0.8160,1
+ml_backend\data\external\plantdoc_selected\Tomato Early blight leaf\train__early_20blight_20_283_29.jpg_itok=UMYWI0xr_cdb60ba7.jpg,Tomato___Early_blight,Tomato___Late_blight,0.7549,0
+ml_backend\data\external\plantdoc_selected\Tomato Early blight leaf\train__early_20blight_20_284_29.jpg_itok=gfK5C193_945f6be2.jpg,Tomato___Early_blight,Tomato___Late_blight,0.7496,0
+ml_backend\data\external\plantdoc_selected\Tomato Early blight leaf\train__Early_blight_1.jpg_1376579808_11eea300.jpg,Tomato___Early_blight,Tomato___Early_blight,0.9602,1
+ml_backend\data\external\plantdoc_selected\Tomato Early blight leaf\train__Early_Blight_of_Tomato1687_42d1c67c.jpg,Tomato___Early_blight,Tomato___Late_blight,0.8508,0
+ml_backend\data\external\plantdoc_selected\Tomato Early blight leaf\train__early_blight_spots_l_2fb47c2b.jpg,Tomato___Early_blight,Tomato___Early_blight,0.8733,1
+ml_backend\data\external\plantdoc_selected\Tomato Early blight leaf\train__early_blight_tomato_c3a755f3.jpg,Tomato___Early_blight,Tomato___Early_blight,0.9966,1
+ml_backend\data\external\plantdoc_selected\Tomato Early blight leaf\train__earlyblight_111e91c7.jpg,Tomato___Early_blight,Tomato___Early_blight,0.5135,1
+ml_backend\data\external\plantdoc_selected\Tomato Early blight leaf\train__earlyblightpotato_9f4f596e.jpg,Tomato___Early_blight,Potato___Late_blight,0.7330,0
+ml_backend\data\external\plantdoc_selected\Tomato Early blight leaf\train__earlyblightresize_57fefe0d.jpg,Tomato___Early_blight,Tomato___Early_blight,0.9851,1
+ml_backend\data\external\plantdoc_selected\Tomato Early blight leaf\train__earlyblighttomato_b71a1b75.jpg,Tomato___Early_blight,Tomato___Late_blight,0.5148,0
+ml_backend\data\external\plantdoc_selected\Tomato Early blight leaf\train__ebleafb_a0e302ac.jpg,Tomato___Early_blight,Potato___Early_blight,0.6547,0
+ml_backend\data\external\plantdoc_selected\Tomato Early blight leaf\train__eblight5_6c495f40.jpg,Tomato___Early_blight,Tomato___Late_blight,0.4687,0
+ml_backend\data\external\plantdoc_selected\Tomato Early blight leaf\train__EBTomato_88d7214d.jpg,Tomato___Early_blight,Tomato___Late_blight,0.5011,0
+ml_backend\data\external\plantdoc_selected\Tomato Early blight leaf\train__FS547-2-big_2000bed1.jpg,Tomato___Early_blight,Potato___Late_blight,0.5742,0
+ml_backend\data\external\plantdoc_selected\Tomato Early blight leaf\train__gn201410308259997ar-jpg_5e63660f.jpg,Tomato___Early_blight,Tomato___Early_blight,0.9765,1
+ml_backend\data\external\plantdoc_selected\Tomato Early blight leaf\train__halleck_tomato_earlyblight__inline-half_5cb34d43.jpg,Tomato___Early_blight,Tomato___Early_blight,0.9302,1
+ml_backend\data\external\plantdoc_selected\Tomato Early blight leaf\train__IMG_0591_07012254.jpg,Tomato___Early_blight,Tomato___Early_blight,0.9848,1
+ml_backend\data\external\plantdoc_selected\Tomato Early blight leaf\train__IMG_2436w_198dd270.jpg,Tomato___Early_blight,Tomato___Early_blight,0.9325,1
+ml_backend\data\external\plantdoc_selected\Tomato Early blight leaf\train__MPC105550.jpg.rendition.largest.ss_87593ab7.jpg,Tomato___Early_blight,Tomato___Late_blight,0.6161,0
+ml_backend\data\external\plantdoc_selected\Tomato Early blight leaf\train__Original_e-blight.JPG.rend.hgtvcom.966.725.jpeg_e28af398.jpg,Tomato___Early_blight,Tomato___Early_blight,0.9765,1
+ml_backend\data\external\plantdoc_selected\Tomato Early blight leaf\train__p1020083cs_98e63b21.jpg,Tomato___Early_blight,Tomato___Early_blight,0.7085,1
+ml_backend\data\external\plantdoc_selected\Tomato Early blight leaf\train__p1020084s_139e2a7c.jpg,Tomato___Early_blight,Tomato___Late_blight,0.7812,0
+ml_backend\data\external\plantdoc_selected\Tomato Early blight leaf\train__spotonleaf1_323575b5.jpg,Tomato___Early_blight,Tomato___Early_blight,0.7711,1
+ml_backend\data\external\plantdoc_selected\Tomato Early blight leaf\train__Tomato-Alternaria-Early-Blight_3ae89518.jpg,Tomato___Early_blight,Tomato___Late_blight,0.7889,0
+ml_backend\data\external\plantdoc_selected\Tomato Early blight leaf\train__Tomato-blight-large_ed45cd4d.jpg,Tomato___Early_blight,Potato___Early_blight,0.7700,0
+ml_backend\data\external\plantdoc_selected\Tomato Early blight leaf\train__tomato-blight-phytophthora-infestans-early-stages-on-tomato-_f2600181.jpg,Tomato___Early_blight,Tomato___Early_blight,0.9493,1
+ml_backend\data\external\plantdoc_selected\Tomato Early blight leaf\train__tomato-blight-soil-treatment-early-tomato-blight-in-a-microc_9aabc006.jpg,Tomato___Early_blight,Tomato___Late_blight,0.8783,0
+ml_backend\data\external\plantdoc_selected\Tomato Early blight leaf\train__Tomato-diseases-prevention-treatment.-Early-blight_87fb8267.jpg,Tomato___Early_blight,Tomato___Late_blight,0.7724,0
+ml_backend\data\external\plantdoc_selected\Tomato Early blight leaf\train__tomato-early-blight-1_cd9a812c.jpg,Tomato___Early_blight,Tomato___Early_blight,0.9761,1
+ml_backend\data\external\plantdoc_selected\Tomato Early blight leaf\train__Tomato-Early-Blight-e1513806873934_ac9fe2f6.jpg,Tomato___Early_blight,Tomato___Early_blight,0.9918,1
+ml_backend\data\external\plantdoc_selected\Tomato Early blight leaf\train__Tomato-Early-Blight-Leaf-Examples-Cornell-University_450d96b1.jpg,Tomato___Early_blight,Tomato___healthy,0.5865,0
+ml_backend\data\external\plantdoc_selected\Tomato Early blight leaf\train__Tomato-Early-Blight-Leaves-Cornell-University_0966bfa8.jpg,Tomato___Early_blight,Tomato___Early_blight,0.9890,1
+ml_backend\data\external\plantdoc_selected\Tomato Early blight leaf\train__Tomato-early-blight_1_1-12wmver_f8496ecd.jpg,Tomato___Early_blight,Tomato___Early_blight,0.9369,1
+ml_backend\data\external\plantdoc_selected\Tomato Early blight leaf\train__Tomato-Early-Blight_63d59fba.jpg,Tomato___Early_blight,Tomato___Late_blight,0.8182,0
+ml_backend\data\external\plantdoc_selected\Tomato Early blight leaf\train__Tomato_20early_20blight_20target_20like_20leaf_20spot_86e6f854.jpg,Tomato___Early_blight,Tomato___Early_blight,0.8842,1
+ml_backend\data\external\plantdoc_selected\Tomato Early blight leaf\train__tomato_blight_early_fee5de95.jpg,Tomato___Early_blight,Tomato___Early_blight,0.8025,1
+ml_backend\data\external\plantdoc_selected\Tomato Early blight leaf\train__tomato_D2b-Early-blight---RPitblado_zoom_59dba2ee.jpg,Tomato___Early_blight,Tomato___Early_blight,0.8974,1
+ml_backend\data\external\plantdoc_selected\Tomato Early blight leaf\train__tomato_early-blight_02_zoom_f77c4602.jpg,Tomato___Early_blight,Tomato___Late_blight,0.9573,0
+ml_backend\data\external\plantdoc_selected\Tomato Early blight leaf\train__tomato_early-blight_03_zoom_8918233c.jpg,Tomato___Early_blight,Tomato___Early_blight,0.9438,1
+ml_backend\data\external\plantdoc_selected\Tomato Early blight leaf\train__tomato_q1hq-early-blight-5052_zoom_40623af6.jpg,Tomato___Early_blight,Tomato___Early_blight,0.9804,1
+ml_backend\data\external\plantdoc_selected\Tomato Early blight leaf\train__tomatoblight_35ea7ba5.jpg,Tomato___Early_blight,Tomato___Early_blight,0.8935,1
+ml_backend\data\external\plantdoc_selected\Tomato Early blight leaf\train__tomatoearlyblight_9253c381.jpg,Tomato___Early_blight,Tomato___Early_blight,0.9439,1
+ml_backend\data\external\plantdoc_selected\Tomato Early blight leaf\train__web1_copy_early-blight-6-_0_b20661f5.jpg,Tomato___Early_blight,Tomato___Early_blight,0.9946,1
+ml_backend\data\external\plantdoc_selected\Tomato leaf late blight\test__110822-206-Tomato-blight_6c88bc89.jpg,Tomato___Late_blight,Tomato___Late_blight,0.6838,1
+ml_backend\data\external\plantdoc_selected\Tomato leaf late blight\test__18c_9e63a457.jpg,Tomato___Late_blight,Tomato___Late_blight,0.5558,1
+ml_backend\data\external\plantdoc_selected\Tomato leaf late blight\test__636368370164094909-late-blight-15-_7c9103f4.jpg,Tomato___Late_blight,Tomato___Late_blight,0.9803,1
+ml_backend\data\external\plantdoc_selected\Tomato leaf late blight\test__70_d482805c.jpg,Tomato___Late_blight,Tomato___Early_blight,0.9163,0
+ml_backend\data\external\plantdoc_selected\Tomato leaf late blight\test__dsc_8148cs_f9169b7c.jpg,Tomato___Late_blight,Potato___Late_blight,0.5866,0
+ml_backend\data\external\plantdoc_selected\Tomato leaf late blight\test__E_29Tomato-late-blight-foliar_312e1e4f.jpg,Tomato___Late_blight,Tomato___Late_blight,0.7665,1
+ml_backend\data\external\plantdoc_selected\Tomato leaf late blight\test__image_15107a68.jpg,Tomato___Late_blight,Tomato___Late_blight,0.7939,1
+ml_backend\data\external\plantdoc_selected\Tomato leaf late blight\test__IMG_5808_cd332306.jpg,Tomato___Late_blight,Tomato___Early_blight,0.5601,0
+ml_backend\data\external\plantdoc_selected\Tomato leaf late blight\test__late_blight_tomato_leaf_spore1x1200_2350dd35.jpg,Tomato___Late_blight,Tomato___Late_blight,0.9935,1
+ml_backend\data\external\plantdoc_selected\Tomato leaf late blight\test__LateBlt09_06_a83468a2.jpg,Tomato___Late_blight,Tomato___Late_blight,0.9648,1
+ml_backend\data\external\plantdoc_selected\Tomato leaf late blight\train__118A_Tom_Late_78be0e7d.jpg,Tomato___Late_blight,Tomato___Late_blight,0.9386,1
+ml_backend\data\external\plantdoc_selected\Tomato leaf late blight\train__20150619d_1aaecdc2.jpg,Tomato___Late_blight,Tomato___Early_blight,0.9149,0
+ml_backend\data\external\plantdoc_selected\Tomato leaf late blight\train__2017-08-27_2B-_2BLate_2BBlight_2Bon_2BGypsy_2B1_ca49e745.jpg,Tomato___Late_blight,Tomato___Late_blight,0.9168,1
+ml_backend\data\external\plantdoc_selected\Tomato leaf late blight\train__5816170621_e1cce08736_z_8ee42927.jpg,Tomato___Late_blight,Tomato___Late_blight,0.9332,1
+ml_backend\data\external\plantdoc_selected\Tomato leaf late blight\train__600_a30ae956.jpg,Tomato___Late_blight,Tomato___Late_blight,0.9448,1
+ml_backend\data\external\plantdoc_selected\Tomato leaf late blight\train__7262-drought_9a272536.jpg,Tomato___Late_blight,Tomato___Late_blight,0.8817,1
+ml_backend\data\external\plantdoc_selected\Tomato leaf late blight\train__924977LateBlightLeaf_153c2afb.jpg,Tomato___Late_blight,Tomato___Late_blight,0.8221,1
+ml_backend\data\external\plantdoc_selected\Tomato leaf late blight\train__a7710b5901ba1f8e9759ef7576cd9f09_eb3c5fb1.jpg,Tomato___Late_blight,Tomato___Early_blight,0.8601,0
+ml_backend\data\external\plantdoc_selected\Tomato leaf late blight\train__August-17-2012-Supplemental-6_a0338139.jpg,Tomato___Late_blight,Tomato___Late_blight,0.9228,1
+ml_backend\data\external\plantdoc_selected\Tomato leaf late blight\train__dsc_4621c_e3c19ef6.jpg,Tomato___Late_blight,Tomato___Early_blight,0.7169,0
+ml_backend\data\external\plantdoc_selected\Tomato leaf late blight\train__dsc_4624s_b7d3b137.jpg,Tomato___Late_blight,Tomato___Late_blight,0.9041,1
+ml_backend\data\external\plantdoc_selected\Tomato leaf late blight\train__dsc_8140cs_35610528.jpg,Tomato___Late_blight,Tomato___Late_blight,0.9710,1
+ml_backend\data\external\plantdoc_selected\Tomato leaf late blight\train__F_294_cb86ba7c.jpg,Tomato___Late_blight,Tomato___Late_blight,0.6557,1
+ml_backend\data\external\plantdoc_selected\Tomato leaf late blight\train__Fig._2014_opta_a6cdc6e2.jpg,Tomato___Late_blight,Tomato___Late_blight,0.9919,1
+ml_backend\data\external\plantdoc_selected\Tomato leaf late blight\train__FS547-6-big_01fc244f.jpg,Tomato___Late_blight,Tomato___Late_blight,0.5727,1
+ml_backend\data\external\plantdoc_selected\Tomato leaf late blight\train__gardening-moisture-lateblight-tomato-leaf_a1d8895d.jpg,Tomato___Late_blight,Tomato___Early_blight,0.6898,0
+ml_backend\data\external\plantdoc_selected\Tomato leaf late blight\train__IMG_1526_41ffbde0.jpg,Tomato___Late_blight,Tomato___Early_blight,0.7545,0
+ml_backend\data\external\plantdoc_selected\Tomato leaf late blight\train__IMG_2254.JPG_df23e06c.jpg,Tomato___Late_blight,Tomato___Early_blight,0.9939,0
+ml_backend\data\external\plantdoc_selected\Tomato leaf late blight\train__IMG_4182.JPG_83b06e4c.jpg,Tomato___Late_blight,Tomato___Early_blight,0.9603,0
+ml_backend\data\external\plantdoc_selected\Tomato leaf late blight\train__IMG_5360_ea910583.jpg,Tomato___Late_blight,Tomato___Early_blight,0.9149,0
+ml_backend\data\external\plantdoc_selected\Tomato leaf late blight\train__IMG_5368_108c5c4c.jpg,Tomato___Late_blight,Tomato___Late_blight,0.6889,1
+ml_backend\data\external\plantdoc_selected\Tomato leaf late blight\train__IMG_5813_361dcf31.jpg,Tomato___Late_blight,Tomato___Late_blight,0.9876,1
+ml_backend\data\external\plantdoc_selected\Tomato leaf late blight\train__Late-Blight-A_d2c54678.jpg,Tomato___Late_blight,Tomato___Late_blight,0.7652,1
+ml_backend\data\external\plantdoc_selected\Tomato leaf late blight\train__Late-blight-foliar-leasion-on-tomato_4c59453e.jpg,Tomato___Late_blight,Tomato___Late_blight,0.5136,1
+ml_backend\data\external\plantdoc_selected\Tomato leaf late blight\train__late-blight-fungicides_ca65cb2e.jpg,Tomato___Late_blight,Tomato___Late_blight,0.9429,1
+ml_backend\data\external\plantdoc_selected\Tomato leaf late blight\train__Late-blight-on-a-tomato-leaf_2c297284.jpg,Tomato___Late_blight,Tomato___Late_blight,0.9904,1
+ml_backend\data\external\plantdoc_selected\Tomato leaf late blight\train__Late-Blight-on-Tomato-4JDill_62dbe39a.jpg,Tomato___Late_blight,Tomato___Late_blight,0.9324,1
+ml_backend\data\external\plantdoc_selected\Tomato leaf late blight\train__late-blight-phytophthora-infestans-damage-to-tomato-leaves-a_84e3bdfc.jpg,Tomato___Late_blight,Tomato___Late_blight,0.6176,1
+ml_backend\data\external\plantdoc_selected\Tomato leaf late blight\train__Late-blight-symptoms-on-tomato-leaves-1r3uhy2_ee913a18.jpg,Tomato___Late_blight,Tomato___Late_blight,0.9383,1
+ml_backend\data\external\plantdoc_selected\Tomato leaf late blight\train__late-blight-tom-leaf_d99cd37d.jpg,Tomato___Late_blight,Tomato___Late_blight,0.8088,1
+ml_backend\data\external\plantdoc_selected\Tomato leaf late blight\train__Late-blight-tomato-leaf-VikramBisht-MBag_26e4aa5f.jpg,Tomato___Late_blight,Tomato___Late_blight,0.9943,1
+ml_backend\data\external\plantdoc_selected\Tomato leaf late blight\train__late-blight-tomato-leaf_543609d4.jpg,Tomato___Late_blight,Tomato___Late_blight,0.9976,1
+ml_backend\data\external\plantdoc_selected\Tomato leaf late blight\train__late-blight-tomato_30f389fb.jpg,Tomato___Late_blight,Tomato___Early_blight,0.5327,0
+ml_backend\data\external\plantdoc_selected\Tomato leaf late blight\train__late-blight-TomC2-10_7e0ac4ed.jpg,Tomato___Late_blight,Tomato___Early_blight,0.9855,0
+ml_backend\data\external\plantdoc_selected\Tomato leaf late blight\train__Late_20blight_20tomato1_7a74499f.jpg,Tomato___Late_blight,Tomato___Late_blight,0.9959,1
+ml_backend\data\external\plantdoc_selected\Tomato leaf late blight\train__late_blight1_3e71f700.jpg,Tomato___Late_blight,Tomato___Late_blight,0.9964,1
+ml_backend\data\external\plantdoc_selected\Tomato leaf late blight\train__late_blight_2013_longisland1x1200_da86ebac.jpg,Tomato___Late_blight,Tomato___Early_blight,0.9700,0
+ml_backend\data\external\plantdoc_selected\Tomato leaf late blight\train__late_blight_2013_longisland2x1200_93ab37fc.jpg,Tomato___Late_blight,Tomato___Early_blight,0.8273,0
+ml_backend\data\external\plantdoc_selected\Tomato leaf late blight\train__Late_Blight_2_1ae5882d.jpg,Tomato___Late_blight,Tomato___Early_blight,0.7001,0
+ml_backend\data\external\plantdoc_selected\Tomato leaf late blight\train__late_blight_drought_leaves1x1200_b8aa1da4.jpg,Tomato___Late_blight,Tomato___Late_blight,0.7030,1
+ml_backend\data\external\plantdoc_selected\Tomato leaf late blight\train__late_blight_drought_leavescuux1200_e7c885b6.jpg,Tomato___Late_blight,Tomato___Early_blight,0.8303,0
+ml_backend\data\external\plantdoc_selected\Tomato leaf late blight\train__Late_blight_on_tomato_leaf__287871756748_29_daad3e81.jpg,Tomato___Late_blight,Tomato___Late_blight,0.7390,1
+ml_backend\data\external\plantdoc_selected\Tomato leaf late blight\train__late_blight_tomato_leaf1x1200_e74e281e.jpg,Tomato___Late_blight,Tomato___Late_blight,0.7068,1
+ml_backend\data\external\plantdoc_selected\Tomato leaf late blight\train__late_blight_tomato_leaf5x12001-650x305_31ae1cb0.jpg,Tomato___Late_blight,Tomato___Late_blight,0.9991,1
+ml_backend\data\external\plantdoc_selected\Tomato leaf late blight\train__late_blight_tomato_leaf5x12001_52ee162f.jpg,Tomato___Late_blight,Tomato___Late_blight,0.9909,1
+ml_backend\data\external\plantdoc_selected\Tomato leaf late blight\train__late_blight_tomato_leaf_aa77c660.jpg,Tomato___Late_blight,Corn_(maize)___Common_rust_,0.6417,0
+ml_backend\data\external\plantdoc_selected\Tomato leaf late blight\train__late_blight_tomato_leaf_c6f4c41b.jpg,Tomato___Late_blight,Tomato___Early_blight,0.8979,0
+ml_backend\data\external\plantdoc_selected\Tomato leaf late blight\train__late_blight_tomato_leaf_sporex1200_76f9becd.jpg,Tomato___Late_blight,Corn_(maize)___Common_rust_,0.8841,0
+ml_backend\data\external\plantdoc_selected\Tomato leaf late blight\train__late_blight_tomato_leavesx500_c766b9ab.jpg,Tomato___Late_blight,Tomato___healthy,0.5456,0
+ml_backend\data\external\plantdoc_selected\Tomato leaf late blight\train__late_blight_tomato_transplant2x1200_c4efceff.jpg,Tomato___Late_blight,Tomato___Early_blight,0.4500,0
+ml_backend\data\external\plantdoc_selected\Tomato leaf late blight\train__late_blight_tomato_unusual-symptomsx1200_b5072204.jpg,Tomato___Late_blight,Tomato___Late_blight,0.9187,1
+ml_backend\data\external\plantdoc_selected\Tomato leaf late blight\train__LateBlight-Leaflet-Large-Spot_9005-ROTATED-sbzntn_2e97d4e6.jpg,Tomato___Late_blight,Tomato___Late_blight,0.9523,1
+ml_backend\data\external\plantdoc_selected\Tomato leaf late blight\train__LateBlight-Tomato-JJ-2009-17nxg4q_fc62fa11.jpg,Tomato___Late_blight,Tomato___Late_blight,0.9505,1
+ml_backend\data\external\plantdoc_selected\Tomato leaf late blight\train__lateblight2_65298139.jpg,Tomato___Late_blight,Tomato___Late_blight,0.9552,1
+ml_backend\data\external\plantdoc_selected\Tomato leaf late blight\train__LateBlightLeaf_638847d8.jpg,Tomato___Late_blight,Tomato___Late_blight,0.8016,1
+ml_backend\data\external\plantdoc_selected\Tomato leaf late blight\train__lateblightTom_lesion3_f5801d51.jpg,Tomato___Late_blight,Tomato___Late_blight,0.4173,1
+ml_backend\data\external\plantdoc_selected\Tomato leaf late blight\train__lateblightTom_lesion_363aa4a6.jpg,Tomato___Late_blight,Tomato___Late_blight,0.9733,1
+ml_backend\data\external\plantdoc_selected\Tomato leaf late blight\train__LateBlt09_05_0485e6c2.jpg,Tomato___Late_blight,Tomato___Late_blight,0.9845,1
+ml_backend\data\external\plantdoc_selected\Tomato leaf late blight\train__LateBlt_FromRusinek_d832aefa.jpg,Tomato___Late_blight,Tomato___Early_blight,0.8563,0
+ml_backend\data\external\plantdoc_selected\Tomato leaf late blight\train__LB-2-225x300_b2d8bd4f.jpg,Tomato___Late_blight,Tomato___Late_blight,0.9429,1
+ml_backend\data\external\plantdoc_selected\Tomato leaf late blight\train__lb2_b100e676.jpg,Tomato___Late_blight,Tomato___Late_blight,0.9703,1
+ml_backend\data\external\plantdoc_selected\Tomato leaf late blight\train__lb_leaf_lesions2x1200_459aee63.jpg,Tomato___Late_blight,Tomato___Late_blight,0.6101,1
+ml_backend\data\external\plantdoc_selected\Tomato leaf late blight\train__lb_leaf_lesions3x1200_ee1516e2.jpg,Tomato___Late_blight,Tomato___Late_blight,0.8423,1
+ml_backend\data\external\plantdoc_selected\Tomato leaf late blight\train__lb_leaf_lesions4x1200_870866ed.jpg,Tomato___Late_blight,Corn_(maize)___Common_rust_,0.5264,0
+ml_backend\data\external\plantdoc_selected\Tomato leaf late blight\train__LBleaf2INIA_0_30991ef8.jpg,Tomato___Late_blight,Tomato___Late_blight,0.4953,1
+ml_backend\data\external\plantdoc_selected\Tomato leaf late blight\train__lbleaf_c26584b9.jpg,Tomato___Late_blight,Tomato___Late_blight,0.9633,1
+ml_backend\data\external\plantdoc_selected\Tomato leaf late blight\train__p1020076cs_f26daae0.jpg,Tomato___Late_blight,Tomato___Late_blight,0.8305,1
+ml_backend\data\external\plantdoc_selected\Tomato leaf late blight\train__Pest2369_92a5f0b1.jpg,Tomato___Late_blight,Tomato___Late_blight,0.9580,1
+ml_backend\data\external\plantdoc_selected\Tomato leaf late blight\train__photo-2_d16550fc.jpg,Tomato___Late_blight,Tomato___Early_blight,0.5714,0
+ml_backend\data\external\plantdoc_selected\Tomato leaf late blight\train__photo-9_b6723a2f.jpg,Tomato___Late_blight,Tomato___Early_blight,0.9003,0
+ml_backend\data\external\plantdoc_selected\Tomato leaf late blight\train__stock-photo-tomato-plants-infected-by-the-late-blight-plant-_d63c14d1.jpg,Tomato___Late_blight,Tomato___Late_blight,0.8899,1
+ml_backend\data\external\plantdoc_selected\Tomato leaf late blight\train__symptoms_of_late_blight.jpg2__0_058f96c0.jpg,Tomato___Late_blight,Tomato___Late_blight,0.4426,1
+ml_backend\data\external\plantdoc_selected\Tomato leaf late blight\train__symptoms_of_late_blight_0_468fe98f.jpg,Tomato___Late_blight,Tomato___Early_blight,0.5291,0
+ml_backend\data\external\plantdoc_selected\Tomato leaf late blight\train__ToamtoLateBlight3-Version-3-oohvze_60dc0beb.jpg,Tomato___Late_blight,Corn_(maize)___Common_rust_,0.8549,0
+ml_backend\data\external\plantdoc_selected\Tomato leaf late blight\train__tomato+blight_11409629.jpg,Tomato___Late_blight,Tomato___Early_blight,0.5031,0
+ml_backend\data\external\plantdoc_selected\Tomato leaf late blight\train__tomato-blight-phytophthora-infestans-close-up-of-infected-le_82cc86f1.jpg,Tomato___Late_blight,Tomato___Late_blight,0.8972,1
+ml_backend\data\external\plantdoc_selected\Tomato leaf late blight\train__tomato-late-blight-conn-2015-137c_e91f2b05.jpg,Tomato___Late_blight,Tomato___Late_blight,0.9906,1
+ml_backend\data\external\plantdoc_selected\Tomato leaf late blight\train__tomato-late-blight-conn-2015-139rcs_f14aa5b3.jpg,Tomato___Late_blight,Tomato___Late_blight,0.8556,1
+ml_backend\data\external\plantdoc_selected\Tomato leaf late blight\train__tomato-late-blight-foliar-lesions_Scot-Nelson_CC-BY-SA-2.0_4e51eac5.jpg,Tomato___Late_blight,Tomato___Late_blight,0.9830,1
+ml_backend\data\external\plantdoc_selected\Tomato leaf late blight\train__tomato-late-blight-leaf-61-3x32_5849c2ec.jpg,Tomato___Late_blight,Tomato___Late_blight,0.9893,1
+ml_backend\data\external\plantdoc_selected\Tomato leaf late blight\train__Tomato-late-blight-leaf-Margaret-McGrath-Cornell-Bugwood_2f3b623e.jpg,Tomato___Late_blight,Tomato___Late_blight,0.9994,1
+ml_backend\data\external\plantdoc_selected\Tomato leaf late blight\train__tomato-late-blight-phytophthora-infestans-lesions-and-damage_ee2aecfe.jpg,Tomato___Late_blight,Tomato___Early_blight,0.8324,0
+ml_backend\data\external\plantdoc_selected\Tomato leaf late blight\train__tomato-late-blight-phytophthora-infestans-lesions-on-greenho_a2c72351.jpg,Tomato___Late_blight,Tomato___Late_blight,0.9864,1
+ml_backend\data\external\plantdoc_selected\Tomato leaf late blight\train__tomato-late-blight-phytophthora-infestans-mycelium-and-lesio_17132c64.jpg,Tomato___Late_blight,Tomato___Late_blight,0.8038,1
+ml_backend\data\external\plantdoc_selected\Tomato leaf late blight\train__tomato-late-blight-phytophthora-infestans-necrosis-sporulati_34c9f8ca.jpg,Tomato___Late_blight,Tomato___Late_blight,0.8786,1
+ml_backend\data\external\plantdoc_selected\Tomato leaf late blight\train__tomato-late-blight-phytophthora-infestans-necrosis-sporulati_466c1b6d.jpg,Tomato___Late_blight,Tomato___Late_blight,0.8218,1
+ml_backend\data\external\plantdoc_selected\Tomato leaf late blight\train__tomato-late-blight-phytophthora-infestans-on-tomato-leaves-a_c9def227.jpg,Tomato___Late_blight,Tomato___Late_blight,0.6505,1
+ml_backend\data\external\plantdoc_selected\Tomato leaf late blight\train__tomato-late-blight-sporulation-on-a-tomato-leaflet-picture-i_86971ee1.jpg,Tomato___Late_blight,Tomato___Late_blight,0.9927,1
+ml_backend\data\external\plantdoc_selected\Tomato leaf late blight\train__Tomato-Late-BlightBM_6ca89987.jpg,Tomato___Late_blight,Tomato___Late_blight,0.8309,1
+ml_backend\data\external\plantdoc_selected\Tomato leaf late blight\train__tomato.early.blightH_f88de0d6.jpg,Tomato___Late_blight,Tomato___Early_blight,0.6804,0
+ml_backend\data\external\plantdoc_selected\Tomato leaf late blight\train__Tomato_20late_20blight_20lesion_20closeup_2013F.JPG_7b0812cb.jpg,Tomato___Late_blight,Tomato___Late_blight,0.9876,1
+ml_backend\data\external\plantdoc_selected\Tomato leaf late blight\train__TOMATO_20LATE_20BLIGHT_20ON_20LEAF_b3382d66.jpg,Tomato___Late_blight,Tomato___Late_blight,0.5561,1
+ml_backend\data\external\plantdoc_selected\Tomato leaf late blight\train__Tomato_Blight_Leaves.JPG_28bb61ec.jpg,Tomato___Late_blight,Tomato___Late_blight,0.7343,1
+ml_backend\data\external\plantdoc_selected\Tomato leaf late blight\train__tomato_D33a-Late-blight-015-OMAFHRT_zoom_8723de36.jpg,Tomato___Late_blight,Tomato___Late_blight,0.9737,1
+ml_backend\data\external\plantdoc_selected\Tomato leaf late blight\train__tomato_late-blight_01_zoom_4cfcf571.jpg,Tomato___Late_blight,Tomato___Early_blight,0.9838,0
+ml_backend\data\external\plantdoc_selected\Tomato leaf late blight\train__tomato_late-blight_03_zoom_53b16b9d.jpg,Tomato___Late_blight,Tomato___healthy,0.7138,0
+ml_backend\data\external\plantdoc_selected\Tomato leaf late blight\train__tomato_late-blight_04_zoom_be66bdb4.jpg,Tomato___Late_blight,Tomato___Late_blight,0.5115,1
+ml_backend\data\external\plantdoc_selected\Tomato leaf late blight\train__tomato_late-blight_05_zoom_6db5e328.jpg,Tomato___Late_blight,Tomato___Late_blight,0.5169,1
+ml_backend\data\external\plantdoc_selected\Tomato leaf late blight\train__TomatoBlight.JPG_06c1e2b7.jpg,Tomato___Late_blight,Tomato___Late_blight,0.6988,1
+ml_backend\data\external\plantdoc_selected\Tomato leaf late blight\train__TomatoLateBlight-3-Underside-2ebj05b-300x225_ec55603f.jpg,Tomato___Late_blight,Tomato___Late_blight,0.9704,1
+ml_backend\data\external\plantdoc_selected\Tomato leaf late blight\train__TomatoLateBlightTop_6f4ea742.jpg,Tomato___Late_blight,Tomato___Late_blight,0.7160,1
+ml_backend\data\external\plantdoc_selected\Tomato leaf\test__1684_950743c6.jpg,Tomato___healthy,Tomato___Late_blight,0.9984,0
+ml_backend\data\external\plantdoc_selected\Tomato leaf\test__2013-08-20-06_a9d0a02b.jpg,Tomato___healthy,Tomato___Early_blight,0.9746,0
+ml_backend\data\external\plantdoc_selected\Tomato leaf\test__90e2c0_e37ad344.jpg,Tomato___healthy,Tomato___Early_blight,0.9577,0
+ml_backend\data\external\plantdoc_selected\Tomato leaf\test__DSCN1015.JPG_7f3f7ca3.jpg,Tomato___healthy,Tomato___healthy,0.7732,1
+ml_backend\data\external\plantdoc_selected\Tomato leaf\test__IMG_1246_07f025b2.jpg,Tomato___healthy,Tomato___Late_blight,0.6027,0
+ml_backend\data\external\plantdoc_selected\Tomato leaf\test__main-qimg-d9c2a93f60568485c989670d9bbf703b_a2feb318.jpg,Tomato___healthy,Tomato___Late_blight,0.9128,0
+ml_backend\data\external\plantdoc_selected\Tomato leaf\test__Tomato59.JPG_fb72d443.jpg,Tomato___healthy,Tomato___Late_blight,0.8564,0
+ml_backend\data\external\plantdoc_selected\Tomato leaf\test__Tomato_leaf_52c8536d.jpg,Tomato___healthy,Tomato___Late_blight,0.7375,0
+ml_backend\data\external\plantdoc_selected\Tomato leaf\train__003.JPG_fc34b866.jpg,Tomato___healthy,Tomato___Early_blight,0.7463,0
+ml_backend\data\external\plantdoc_selected\Tomato leaf\train__009-e1373768789869_58093f51.jpg,Tomato___healthy,Tomato___Early_blight,0.8306,0
+ml_backend\data\external\plantdoc_selected\Tomato leaf\train__100_8283_b9440d2d.jpg,Tomato___healthy,Tomato___Early_blight,0.9313,0
+ml_backend\data\external\plantdoc_selected\Tomato leaf\train__15481477375_9a598b4a.jpg,Tomato___healthy,Tomato___Early_blight,0.6041,0
+ml_backend\data\external\plantdoc_selected\Tomato leaf\train__1686_3c5a5910.jpg,Tomato___healthy,Tomato___healthy,0.8433,1
+ml_backend\data\external\plantdoc_selected\Tomato leaf\train__1688_6c6c365b.jpg,Tomato___healthy,Tomato___Late_blight,0.9559,0
+ml_backend\data\external\plantdoc_selected\Tomato leaf\train__17371378-tomato-leaf_20d4c896.jpg,Tomato___healthy,Tomato___Late_blight,0.6487,0
+ml_backend\data\external\plantdoc_selected\Tomato leaf\train__2013-08-20-03_ba3c9543.jpg,Tomato___healthy,Tomato___Late_blight,0.8981,0
+ml_backend\data\external\plantdoc_selected\Tomato leaf\train__2013-08-20-04_5524f0be.jpg,Tomato___healthy,Tomato___Late_blight,0.8981,0
+ml_backend\data\external\plantdoc_selected\Tomato leaf\train__20130609_151253_zpsc7d93f62_f4d6dcc5.jpg,Tomato___healthy,Tomato___Late_blight,0.9757,0
+ml_backend\data\external\plantdoc_selected\Tomato leaf\train__20140818-tomato-sauce-vicky-wasik-1_9e4a0e0a.jpg,Tomato___healthy,Tomato___Early_blight,0.7840,0
+ml_backend\data\external\plantdoc_selected\Tomato leaf\train__2015-09-17-01_abc03132.jpg,Tomato___healthy,Tomato___Late_blight,0.6707,0
+ml_backend\data\external\plantdoc_selected\Tomato leaf\train__20160428_080421_fa77a0d1.jpg,Tomato___healthy,Tomato___Late_blight,0.8503,0
+ml_backend\data\external\plantdoc_selected\Tomato leaf\train__9bfac1dea7f401e3b379dab33f535bb4_e54864e2.jpg,Tomato___healthy,Tomato___Early_blight,0.8043,0
+ml_backend\data\external\plantdoc_selected\Tomato leaf\train__Bacterial-leaf-spot-transplants1_30a8a366.jpg,Tomato___healthy,Tomato___Early_blight,0.4647,0
+ml_backend\data\external\plantdoc_selected\Tomato leaf\train__Basil_2Binfected_2Bby_2BTomato_2BSpotted_2BWilt_2BVirus_fe3d68f4.jpg,Tomato___healthy,Tomato___Late_blight,0.9743,0
+ml_backend\data\external\plantdoc_selected\Tomato leaf\train__CTG514794_45f0cd3b.jpg,Tomato___healthy,Tomato___Early_blight,0.6353,0
+ml_backend\data\external\plantdoc_selected\Tomato leaf\train__curling-issues_80fbb03d.jpg,Tomato___healthy,Tomato___Late_blight,0.9130,0
+ml_backend\data\external\plantdoc_selected\Tomato leaf\train__depositphotos_120361722-stock-photo-tomato-leaf-closeup_621c19c5.jpg,Tomato___healthy,Tomato___Late_blight,0.8793,0
+ml_backend\data\external\plantdoc_selected\Tomato leaf\train__depositphotos_143371585-stock-photo-tomato-leaf-closeup-isol_594e082d.jpg,Tomato___healthy,Tomato___Late_blight,0.8478,0
+ml_backend\data\external\plantdoc_selected\Tomato leaf\train__depositphotos_7182856-stock-photo-tomato-leaf_829394c8.jpg,Tomato___healthy,Tomato___Late_blight,0.9911,0
+ml_backend\data\external\plantdoc_selected\Tomato leaf\train__DSCN1016.JPG_32910a45.jpg,Tomato___healthy,Tomato___healthy,0.5459,1
+ml_backend\data\external\plantdoc_selected\Tomato leaf\train__Fig-2_c777d318.jpg,Tomato___healthy,Tomato___Late_blight,0.6978,0
+ml_backend\data\external\plantdoc_selected\Tomato leaf\train__flies_a80307a6.jpg,Tomato___healthy,Tomato___Late_blight,0.4789,0
+ml_backend\data\external\plantdoc_selected\Tomato leaf\train__fpls-08-01602-g001_63c346ae.jpg,Tomato___healthy,Tomato___Late_blight,0.9280,0
+ml_backend\data\external\plantdoc_selected\Tomato leaf\train__happier-inside_12f51f62.jpg,Tomato___healthy,Tomato___healthy,0.6935,1
+ml_backend\data\external\plantdoc_selected\Tomato leaf\train__img_1028_dae5d1f4.jpg,Tomato___healthy,Tomato___Late_blight,0.9992,0
+ml_backend\data\external\plantdoc_selected\Tomato leaf\train__IMG_2061.JPG_a5b26997.jpg,Tomato___healthy,Tomato___Late_blight,0.4570,0
+ml_backend\data\external\plantdoc_selected\Tomato leaf\train__IMG_3011_ebccca87.jpg,Tomato___healthy,Tomato___Late_blight,0.7462,0
+ml_backend\data\external\plantdoc_selected\Tomato leaf\train__IMG_3192.JPG_4d01ba7e.jpg,Tomato___healthy,Tomato___Early_blight,0.6813,0
+ml_backend\data\external\plantdoc_selected\Tomato leaf\train__img_6635_f8cb62df.jpg,Tomato___healthy,Tomato___Late_blight,0.8971,0
+ml_backend\data\external\plantdoc_selected\Tomato leaf\train__L.peruv-assort_9934e6ec.jpg,Tomato___healthy,Tomato___Late_blight,0.8010,0
+ml_backend\data\external\plantdoc_selected\Tomato leaf\train__late_blight_tomato_leaf4x1200_e5409841.jpg,Tomato___healthy,Potato___Early_blight,0.7848,0
+ml_backend\data\external\plantdoc_selected\Tomato leaf\train__Leaves-of-Tomato_5c0969e4.jpg,Tomato___healthy,Tomato___Late_blight,0.8816,0
+ml_backend\data\external\plantdoc_selected\Tomato leaf\train__mortgage-lifter-yellow-leaves-2_63d6342a.jpg,Tomato___healthy,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.8137,0
+ml_backend\data\external\plantdoc_selected\Tomato leaf\train__p1011399_9d621814.jpg,Tomato___healthy,Tomato___Early_blight,0.8946,0
+ml_backend\data\external\plantdoc_selected\Tomato leaf\train__PxWBE_069d0394.jpg,Tomato___healthy,Tomato___Early_blight,0.5303,0
+ml_backend\data\external\plantdoc_selected\Tomato leaf\train__russian-2-319-dt-2010-leaves-high-tunnel-9-29-2014-c_b680ff95.jpg,Tomato___healthy,Tomato___Early_blight,0.8896,0
+ml_backend\data\external\plantdoc_selected\Tomato leaf\train__single-a-green-leaf-of-tomato-picture-id496662675_k=6&m=4966_8de52618.jpg,Tomato___healthy,Tomato___Late_blight,0.9608,0
+ml_backend\data\external\plantdoc_selected\Tomato leaf\train__stock-photo-leaves-of-tomato-plant-isolated-on-white-1208528_11c80b1f.jpg,Tomato___healthy,Tomato___Late_blight,0.9869,0
+ml_backend\data\external\plantdoc_selected\Tomato leaf\train__stock-photo-tomato-leaf-isolated-on-white-background-5802813_0b6d6be6.jpg,Tomato___healthy,Tomato___Late_blight,0.9357,0
+ml_backend\data\external\plantdoc_selected\Tomato leaf\train__stock-photo-tomato-leaves-close-up-macro-shot-isolated-on-wh_4d52dd02.jpg,Tomato___healthy,Tomato___Late_blight,0.9942,0
+ml_backend\data\external\plantdoc_selected\Tomato leaf\train__stock-vector-set-of-vector-elements-for-your-design-red-ripe_ecbb7ab9.jpg,Tomato___healthy,Tomato___Late_blight,0.9564,0
+ml_backend\data\external\plantdoc_selected\Tomato leaf\train__tomato-leaf-20728368_b5fa682f.jpg,Tomato___healthy,Tomato___Early_blight,0.5333,0
+ml_backend\data\external\plantdoc_selected\Tomato leaf\train__tomato-leaf-26180166_5ec45dab.jpg,Tomato___healthy,Tomato___Late_blight,0.9595,0
+ml_backend\data\external\plantdoc_selected\Tomato leaf\train__tomato-leaf-6291945_1a6122b6.jpg,Tomato___healthy,Tomato___healthy,0.9881,1
+ml_backend\data\external\plantdoc_selected\Tomato leaf\train__tomato-leaf-6424287_9c557a49.jpg,Tomato___healthy,Tomato___Early_blight,0.9926,0
+ml_backend\data\external\plantdoc_selected\Tomato leaf\train__tomato-leaf-close-up_709b953b.jpg,Tomato___healthy,Tomato___Late_blight,0.7973,0
+ml_backend\data\external\plantdoc_selected\Tomato leaf\train__tomato-leaf-isolated-white-34309524_60f267f1.jpg,Tomato___healthy,Tomato___Early_blight,0.5934,0
+ml_backend\data\external\plantdoc_selected\Tomato leaf\train__tomato-leaf_dd6c684f.jpg,Tomato___healthy,Tomato___Late_blight,0.9175,0
+ml_backend\data\external\plantdoc_selected\Tomato leaf\train__tomato-leaves-17427786_5661d487.jpg,Tomato___healthy,Tomato___Early_blight,0.7759,0
+ml_backend\data\external\plantdoc_selected\Tomato leaf\train__tomato-leaves-9025906_a357e945.jpg,Tomato___healthy,Tomato___Late_blight,0.8741,0
+ml_backend\data\external\plantdoc_selected\Tomato leaf\train__tomato-leaves_c21fcde6.jpg,Tomato___healthy,Tomato___Late_blight,0.8933,0
+ml_backend\data\external\plantdoc_selected\Tomato leaf\train__tomato-vine-ripe-leaves-isolated-against-white-34863029_958283cc.jpg,Tomato___healthy,Tomato___Early_blight,0.7268,0
+ml_backend\data\external\plantdoc_selected\Tomato leaf\train__Tomato_2Bleaf_72661878.jpg,Tomato___healthy,Tomato___Late_blight,0.5698,0
+ml_backend\data\external\plantdoc_selected\Corn rust leaf\test__0796.39maizerust_6e2e5acb.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Common_rust_,0.6399,1
+ml_backend\data\external\plantdoc_selected\Corn rust leaf\test__0796.40comrust_2ab83536.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.8103,0
+ml_backend\data\external\plantdoc_selected\Corn rust leaf\test__0796.47southrust_8d0f6af4.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Common_rust_,0.9634,1
+ml_backend\data\external\plantdoc_selected\Corn rust leaf\test__0796.52srusttelia_2c162ecb.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.6544,0
+ml_backend\data\external\plantdoc_selected\Corn rust leaf\test__12-19striprustJIM_f2f861fe.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9984,0
+ml_backend\data\external\plantdoc_selected\Corn rust leaf\test__1355.50commonrust_ec2a4a80.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Common_rust_,0.6323,1
+ml_backend\data\external\plantdoc_selected\Corn rust leaf\test__2256-body-1501555581-1_84c565d0.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.8684,0
+ml_backend\data\external\plantdoc_selected\Corn rust leaf\test__393_650c73a2.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.8974,0
+ml_backend\data\external\plantdoc_selected\Corn rust leaf\test__5496239405_d95bdb97d1_z_2778d707.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9401,0
+ml_backend\data\external\plantdoc_selected\Corn rust leaf\test__80104747_ef2a1fc2.jpg,Corn_(maize)___Common_rust_,Tomato___Early_blight,0.5447,0
+ml_backend\data\external\plantdoc_selected\Corn rust leaf\train__36687400253_a227c2ca28_b_067f4fd7.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.8449,0
+ml_backend\data\external\plantdoc_selected\Corn rust leaf\train__37310253326_7f32b316d1_b_b824b188.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9934,0
+ml_backend\data\external\plantdoc_selected\Corn rust leaf\train__37310253806_04fee91918_b_6255fd93.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9209,0
+ml_backend\data\external\plantdoc_selected\Corn rust leaf\train__37356969601_4208f8bb7f_b_94078b20.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,1.0000,0
+ml_backend\data\external\plantdoc_selected\Corn rust leaf\train__5833328024_724f1df3f2_b_a9c49f83.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9976,0
+ml_backend\data\external\plantdoc_selected\Corn rust leaf\train__Common-rust-east-central-Indiana_10a61824.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___healthy,0.5779,0
+ml_backend\data\external\plantdoc_selected\Corn rust leaf\train__common-rust-in-field-300x200_0c33199a.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9972,0
+ml_backend\data\external\plantdoc_selected\Corn rust leaf\train__common-rust-lower-leaf-side_daa0b17f.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___healthy,0.9796,0
+ml_backend\data\external\plantdoc_selected\Corn rust leaf\train__Common-rust-of-corn-Tedford_0078d5d4.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Common_rust_,0.6270,1
+ml_backend\data\external\plantdoc_selected\Corn rust leaf\train__common-rust-upper-leaf-side_ba5f750b.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___healthy,0.4450,0
+ml_backend\data\external\plantdoc_selected\Corn rust leaf\train__common-rust3_125eaf8c.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9423,0
+ml_backend\data\external\plantdoc_selected\Corn rust leaf\train__commonrust-2016-a-shirley_7bd7a8d0.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9782,0
+ml_backend\data\external\plantdoc_selected\Corn rust leaf\train__commonrust2-1024x768_34b3d8c9.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9059,0
+ml_backend\data\external\plantdoc_selected\Corn rust leaf\train__Corn-Common-Rust-300x225_a1fd6b62.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9978,0
+ml_backend\data\external\plantdoc_selected\Corn rust leaf\train__corn-common-rust-f5-R_2c1c5bd2.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9935,0
+ml_backend\data\external\plantdoc_selected\Corn rust leaf\train__Corn-Common-Rust_6b9659e6.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9882,0
+ml_backend\data\external\plantdoc_selected\Corn rust leaf\train__corn-diseases-fig-1-so-rust_35a0f586.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.8240,0
+ml_backend\data\external\plantdoc_selected\Corn rust leaf\train__corn-diseases-fig-2-tar-spot_fa7e5594.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9983,0
+ml_backend\data\external\plantdoc_selected\Corn rust leaf\train__corn-leaf-rust_bd43012a.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.4352,0
+ml_backend\data\external\plantdoc_selected\Corn rust leaf\train__corn-rust-2_7a69a20c.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Common_rust_,0.9999,1
+ml_backend\data\external\plantdoc_selected\Corn rust leaf\train__corn-rust-3_025965c6.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9995,0
+ml_backend\data\external\plantdoc_selected\Corn rust leaf\train__corn-rust-4_9c2a646e.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.7579,0
+ml_backend\data\external\plantdoc_selected\Corn rust leaf\train__corn-rust-5_8bd79ce3.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9999,0
+ml_backend\data\external\plantdoc_selected\Corn rust leaf\train__corn-rust-6_19_17-image_43336644.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.5396,0
+ml_backend\data\external\plantdoc_selected\Corn rust leaf\train__corn-rust-disease-pests-leaf-260nw-1038062233_62d26d6e.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9114,0
+ml_backend\data\external\plantdoc_selected\Corn rust leaf\train__corn-rust_3764786b.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9639,0
+ml_backend\data\external\plantdoc_selected\Corn rust leaf\train__Corn-Rusts-wKBishop-story-622x467_776f41ab.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9994,0
+ml_backend\data\external\plantdoc_selected\Corn rust leaf\train__corn-southern-rust-2_7acc6fc5.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9812,0
+ml_backend\data\external\plantdoc_selected\Corn rust leaf\train__Corn-Southern-Rust-7-17-F1_d44ca9c6.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9874,0
+ml_backend\data\external\plantdoc_selected\Corn rust leaf\train__Corn-southern-rust-advanced-F1b-8-7-15_b73333e1.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Common_rust_,0.9870,1
+ml_backend\data\external\plantdoc_selected\Corn rust leaf\train__Corn-southern-rust-C-Schleicher-7-31-F1_52753c77.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.6830,0
+ml_backend\data\external\plantdoc_selected\Corn rust leaf\train__Corn-southern-rust-early-F1a-8-7-15_fff3e740.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9990,0
+ml_backend\data\external\plantdoc_selected\Corn rust leaf\train__Corn-southern-rust-F1_20_281_29_29007412.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Common_rust_,0.9608,1
+ml_backend\data\external\plantdoc_selected\Corn rust leaf\train__corn-southern-rust-pustules.JPG_itok=VXIzyv8m_751b4bec.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9616,0
+ml_backend\data\external\plantdoc_selected\Corn rust leaf\train__corn-southern-rust-spores_fc12d1b9.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Common_rust_,0.9892,1
+ml_backend\data\external\plantdoc_selected\Corn rust leaf\train__Corn_20Common_20Rust.png_2eda4073.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Common_rust_,0.4071,1
+ml_backend\data\external\plantdoc_selected\Corn rust leaf\train__corn_20rust_648f5ae5.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___healthy,0.7956,0
+ml_backend\data\external\plantdoc_selected\Corn rust leaf\train__corn_rust1_l_901abcf3.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9966,0
+ml_backend\data\external\plantdoc_selected\Corn rust leaf\train__corn_rust_164dfee6.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Common_rust_,0.9192,1
+ml_backend\data\external\plantdoc_selected\Corn rust leaf\train__CornRust1_7c8f0978.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9996,0
+ml_backend\data\external\plantdoc_selected\Corn rust leaf\train__CornRustFS1_d1791d5f.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9524,0
+ml_backend\data\external\plantdoc_selected\Corn rust leaf\train__CornRustFS3_31a9faa0.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9982,0
+ml_backend\data\external\plantdoc_selected\Corn rust leaf\train__COURTESY_southernrust-greyleaf_39ab6801.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9999,0
+ml_backend\data\external\plantdoc_selected\Corn rust leaf\train__disease.JPG_b2188b16.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9311,0
+ml_backend\data\external\plantdoc_selected\Corn rust leaf\train__disease1_8e1f32fb.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___healthy,0.6790,0
+ml_backend\data\external\plantdoc_selected\Corn rust leaf\train__disease2_6df1574c.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9674,0
+ml_backend\data\external\plantdoc_selected\Corn rust leaf\train__Faske_20Southern_20rust_20of_20corn_0c7dda71.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9630,0
+ml_backend\data\external\plantdoc_selected\Corn rust leaf\train__Fig3_Common_rust.JPG_c2b65fd6.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9332,0
+ml_backend\data\external\plantdoc_selected\Corn rust leaf\train__Figure-12_dd8f17f4.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9033,0
+ml_backend\data\external\plantdoc_selected\Corn rust leaf\train__Figure-4-stripe-rust_44398db7.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9834,0
+ml_backend\data\external\plantdoc_selected\Corn rust leaf\train__Figure_201_20Common_20rust_20on_20a_20corn_26ae72a4.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.7211,0
+ml_backend\data\external\plantdoc_selected\Corn rust leaf\train__Figure_201_20common_20rust_20on_20corn_249e9270.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9546,0
+ml_backend\data\external\plantdoc_selected\Corn rust leaf\train__Figure_201_20early_20southern_20rust.JPG_24e253ce.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9910,0
+ml_backend\data\external\plantdoc_selected\Corn rust leaf\train__Figure_201a_20_20early_20symptoms_20S_20rust_ee44f828.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Common_rust_,0.5248,1
+ml_backend\data\external\plantdoc_selected\Corn rust leaf\train__Figure_202a_20older_20S_20rust_20pustules_c589e309.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9383,0
+ml_backend\data\external\plantdoc_selected\Corn rust leaf\train__g14-1680-1_0d692f3d.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.8648,0
+ml_backend\data\external\plantdoc_selected\Corn rust leaf\train__g14-1680-6_76f07186.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Common_rust_,0.9860,1
+ml_backend\data\external\plantdoc_selected\Corn rust leaf\train__ga-2015-06-01-crust-02_baa26ef6.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.4067,0
+ml_backend\data\external\plantdoc_selected\Corn rust leaf\train__GetStoredImage_symbolicName=originalX19261YsiteXDTNYcatalogX_99e50d2f.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,1.0000,0
+ml_backend\data\external\plantdoc_selected\Corn rust leaf\train__imag4090_95fd8a89.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Common_rust_,0.6157,1
+ml_backend\data\external\plantdoc_selected\Corn rust leaf\train__image1_683385b2.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.7226,0
+ml_backend\data\external\plantdoc_selected\Corn rust leaf\train__IMG_1360-1_c26bc0e3.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9350,0
+ml_backend\data\external\plantdoc_selected\Corn rust leaf\train__IMG_1376-300x300_84fcd2df.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9998,0
+ml_backend\data\external\plantdoc_selected\Corn rust leaf\train__IMG_1762_b09dcaca.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Common_rust_,0.9487,1
+ml_backend\data\external\plantdoc_selected\Corn rust leaf\train__IMG_1841_9d74d47c.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9746,0
+ml_backend\data\external\plantdoc_selected\Corn rust leaf\train__IMG_20130620_190316_99b0b904.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9637,0
+ml_backend\data\external\plantdoc_selected\Corn rust leaf\train__IMG_5011-15vruqb_cc4b7add.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9870,0
+ml_backend\data\external\plantdoc_selected\Corn rust leaf\train__imgF_437039b6.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.8397,0
+ml_backend\data\external\plantdoc_selected\Corn rust leaf\train__markjones-corn-001_2a05a5c9.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,1.0000,0
+ml_backend\data\external\plantdoc_selected\Corn rust leaf\train__Ontario-Field-Crop-Report_July_27_2017_f2-1024x768_f96dffc0.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9300,0
+ml_backend\data\external\plantdoc_selected\Corn rust leaf\train__plant-rust-southern-rust-on-corn-leaf-plant-diseases-rust-of_97802a47.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9993,0
+ml_backend\data\external\plantdoc_selected\Corn rust leaf\train__ppth-friskop-1-corn-rust.png_b7ba14b6.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.8329,0
+ml_backend\data\external\plantdoc_selected\Corn rust leaf\train__pu_polysora_abcdfd6b.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9958,0
+ml_backend\data\external\plantdoc_selected\Corn rust leaf\train__Resized_DSC_0191_Rust-Closeup_9eaa11c2.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9748,0
+ml_backend\data\external\plantdoc_selected\Corn rust leaf\train__rust-3_e8aa4e87.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.5047,0
+ml_backend\data\external\plantdoc_selected\Corn rust leaf\train__rust1_600px-2emtnhc_07572f9e.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9969,0
+ml_backend\data\external\plantdoc_selected\Corn rust leaf\train__rust_7cd9899f.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Common_rust_,1.0000,1
+ml_backend\data\external\plantdoc_selected\Corn rust leaf\train__SCR-2015_f394dffd.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.7237,0
+ml_backend\data\external\plantdoc_selected\Corn rust leaf\train__SCR_6d1ad47a.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Common_rust_,0.9443,1
+ml_backend\data\external\plantdoc_selected\Corn rust leaf\train__sevc_ccf7ee30.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9181,0
+ml_backend\data\external\plantdoc_selected\Corn rust leaf\train__So-Corn-Rust_faa66529.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9970,0
+ml_backend\data\external\plantdoc_selected\Corn rust leaf\train__Southern-Corn-Rust.ashx_w=770_f5261723.jpg,Corn_(maize)___Common_rust_,Tomato___Early_blight,0.3337,0
+ml_backend\data\external\plantdoc_selected\Corn rust leaf\train__Southern-Corn-Rust1_6ea6ec97.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9994,0
+ml_backend\data\external\plantdoc_selected\Corn rust leaf\train__southern-rust-2_c5de90ce.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9994,0
+ml_backend\data\external\plantdoc_selected\Corn rust leaf\train__Southern-rust-2_Wise_32c25ccb.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9024,0
+ml_backend\data\external\plantdoc_selected\Corn rust leaf\train__southern-rust-als_44c7adab.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Common_rust_,0.9576,1
+ml_backend\data\external\plantdoc_selected\Corn rust leaf\train__southern-rust-close_9977ee86.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Common_rust_,0.5762,1
+ml_backend\data\external\plantdoc_selected\Corn rust leaf\train__southern-rust-lower-side_3d39b4a5.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.5214,0
+ml_backend\data\external\plantdoc_selected\Corn rust leaf\train__Southern-rust-underside-of-leaf-1_2babe424.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.4301,0
+ml_backend\data\external\plantdoc_selected\Corn rust leaf\train__southern-rust-upper-side-576x1024_a69e2789.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.5508,0
+ml_backend\data\external\plantdoc_selected\Corn rust leaf\train__Southern-rust-upper-side-of-leaf-with-pustules-1_61508484.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.8349,0
+ml_backend\data\external\plantdoc_selected\Corn rust leaf\train__Southern-Rust4-300x200_27422e80.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9970,0
+ml_backend\data\external\plantdoc_selected\Corn rust leaf\train__Southern_20corn_20rust.ashx_w=600_387f4eb2.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9979,0
+ml_backend\data\external\plantdoc_selected\Corn rust leaf\train__Southern_20rust_2ed8d926.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.7814,0
+ml_backend\data\external\plantdoc_selected\Corn rust leaf\train__southernrust-seminole-june1_deea4f03.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.8701,0
+ml_backend\data\external\plantdoc_selected\Corn rust leaf\train__southernrust1.png_d2a21383.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9988,0
+ml_backend\data\external\plantdoc_selected\Corn rust leaf\train__southernrust_1f9451d7.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9994,0
+ml_backend\data\external\plantdoc_selected\Corn rust leaf\train__SouthernRustLeaf.png_24ddfd79.jpg,Corn_(maize)___Common_rust_,Tomato___Early_blight,0.5963,0
+ml_backend\data\external\plantdoc_selected\Corn rust leaf\train__STANDALONE_Southern-corn-rust_01-WEB_77a4e244.jpg,Corn_(maize)___Common_rust_,Tomato___Late_blight,0.8707,0
+ml_backend\data\external\plantdoc_selected\Corn rust leaf\train__stock-photo-rust-disease-in-corn-field-119923045_f8a1964c.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9996,0
+ml_backend\data\external\plantdoc_selected\Corn rust leaf\train__swcdg3_3a4dd321.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Common_rust_,0.9651,1
+ml_backend\data\external\plantdoc_selected\Corn rust leaf\train__swcdg4_eeac0964.jpg,Corn_(maize)___Common_rust_,Tomato___Early_blight,0.9162,0
+ml_backend\data\external\plantdoc_selected\Corn rust leaf\train__sweetcorn_Rust-2_zoom_a25e7c9e.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Common_rust_,0.3807,1
+ml_backend\data\external\plantdoc_selected\Corn rust leaf\train__sweetcorn_Rust-3_zoom_da89c3bf.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9350,0
+ml_backend\data\external\plantdoc_selected\Corn rust leaf\train__uuid_3Db547b743-d1a1-4788-86dc-8e90ad17e170_26groupId_3D1841_ebf6bd14.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9930,0
+ml_backend\data\external\plantdoc_selected\Corn rust leaf\train__web1_cusoutherncornrust_f93fab91.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9789,0
+ml_backend\data\external\plantdoc_selected\Corn Gray leaf spot\test__IMG_42231_89d72230.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___healthy,0.8142,0
+ml_backend\data\external\plantdoc_selected\Corn Gray leaf spot\test__rsz0803Figure6_a9992faa.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9661,1
+ml_backend\data\external\plantdoc_selected\Corn Gray leaf spot\test__show_picture.asp_id=aaaaaaaaaaogcqq&w2=420&h2=378&clip=cente_bf7ff362.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9874,1
+ml_backend\data\external\plantdoc_selected\Corn Gray leaf spot\test__strom5_36542e8e.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,1.0000,1
+ml_backend\data\external\plantdoc_selected\Corn Gray leaf spot\train__0796.16graylspot_4d27b0e1.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.6748,1
+ml_backend\data\external\plantdoc_selected\Corn Gray leaf spot\train__1192_876a65d8.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___healthy,0.6586,0
+ml_backend\data\external\plantdoc_selected\Corn Gray leaf spot\train__1193_bd2dd58a.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___healthy,0.9392,0
+ml_backend\data\external\plantdoc_selected\Corn Gray leaf spot\train__1355.51grayleafspot_bc97e902.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Common_rust_,0.6433,0
+ml_backend\data\external\plantdoc_selected\Corn Gray leaf spot\train__18largegls0732_copy-143B1EC97E96BA58322_79d936cd.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,1.0000,1
+ml_backend\data\external\plantdoc_selected\Corn Gray leaf spot\train__2013Corn_GrayLeaf_0820_0003.JPG_a48281d5.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9987,1
+ml_backend\data\external\plantdoc_selected\Corn Gray leaf spot\train__2013Corn_GrayLeafSpot_0815_0003.JPG_a2057aa8.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9831,1
+ml_backend\data\external\plantdoc_selected\Corn Gray leaf spot\train__2015070295153021_1d5a66c2.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9979,1
+ml_backend\data\external\plantdoc_selected\Corn Gray leaf spot\train__2015Corn_Hail_Taylor_PH_2B_25282_2529.JPG_c2557f15.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9958,1
+ml_backend\data\external\plantdoc_selected\Corn Gray leaf spot\train__22-broders-CR-Gray-leaf-spot-corn_bccd6e93.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,1.0000,1
+ml_backend\data\external\plantdoc_selected\Corn Gray leaf spot\train__2f73110f80014a25a53f9551c94bf164.png_5a81e665.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.7533,1
+ml_backend\data\external\plantdoc_selected\Corn Gray leaf spot\train__7176752.jpeg_351_9b35e997.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9984,1
+ml_backend\data\external\plantdoc_selected\Corn Gray leaf spot\train__CGrayLeafSpot_8e503242.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9892,1
+ml_backend\data\external\plantdoc_selected\Corn Gray leaf spot\train__Close-up-of-GLS_776bf9cb.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,1.0000,1
+ml_backend\data\external\plantdoc_selected\Corn Gray leaf spot\train__corn-gls-bls-lesion-comparison_bbd3d227.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,1.0000,1
+ml_backend\data\external\plantdoc_selected\Corn Gray leaf spot\train__Corn-gray-leaf-spot-8-15-F1-660_ae83110f.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9963,1
+ml_backend\data\external\plantdoc_selected\Corn Gray leaf spot\train__corn-gray-leaf-spot-backlit-2_2e6a033f.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,1.0000,1
+ml_backend\data\external\plantdoc_selected\Corn Gray leaf spot\train__corn-gray-leaf-spot-f4_72b825f7.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Potato___Early_blight,0.9491,0
+ml_backend\data\external\plantdoc_selected\Corn Gray leaf spot\train__corn-gray-leaf-spot_5e2ac37e.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.8897,1
+ml_backend\data\external\plantdoc_selected\Corn Gray leaf spot\train__Corn-Gray-leafspot-lesions-300x225_8b7e6084.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,1.0000,1
+ml_backend\data\external\plantdoc_selected\Corn Gray leaf spot\train__cornGLS2_af7f9b80.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___healthy,0.9914,0
+ml_backend\data\external\plantdoc_selected\Corn Gray leaf spot\train__cp_A-325_gray_leaf_spot_article_09e09542.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___healthy,0.7008,0
+ml_backend\data\external\plantdoc_selected\Corn Gray leaf spot\train__Fig_202b._20GLS_20backlit_20copy_de52bf56.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9994,1
+ml_backend\data\external\plantdoc_selected\Corn Gray leaf spot\train__Figure_201_20Gray_20leaf_20spot_20and_20Northern_20corn_20le_336ca068.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9992,1
+ml_backend\data\external\plantdoc_selected\Corn Gray leaf spot\train__Figure_201_cdd27890.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9997,1
+ml_backend\data\external\plantdoc_selected\Corn Gray leaf spot\train__Figure_204_20Grey_20leaf_20spot_13d2b570.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9892,1
+ml_backend\data\external\plantdoc_selected\Corn Gray leaf spot\train__FJ_010_F17220_B00010_82b16d85.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Tomato___Late_blight,0.5969,0
+ml_backend\data\external\plantdoc_selected\Corn Gray leaf spot\train__FJ_018_F16271-3_d14058ae.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,1.0000,1
+ml_backend\data\external\plantdoc_selected\Corn Gray leaf spot\train__g1902-1_0a3ff1b1.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9872,1
+ml_backend\data\external\plantdoc_selected\Corn Gray leaf spot\train__g1902-3b_b8b6eea0.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.8904,1
+ml_backend\data\external\plantdoc_selected\Corn Gray leaf spot\train__GetFile.aspx_guid=fb78e057-33b3-4901-b836-e08e45889f6f_cf770b19.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Tomato___Early_blight,0.7781,0
+ml_backend\data\external\plantdoc_selected\Corn Gray leaf spot\train__glfspot_ac65e611.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,1.0000,1
+ml_backend\data\external\plantdoc_selected\Corn Gray leaf spot\train__GLS-pic-1-1-225x300_2c8391d9.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___healthy,0.3642,0
+ml_backend\data\external\plantdoc_selected\Corn Gray leaf spot\train__gls99-anamosa_6796f209.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9951,1
+ml_backend\data\external\plantdoc_selected\Corn Gray leaf spot\train__Gray-leaf-spot-Adam-Sisson-20_54c8306c.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9779,1
+ml_backend\data\external\plantdoc_selected\Corn Gray leaf spot\train__Gray-Leaf-Spot-on-Corn-um9znc_3282b469.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.6018,1
+ml_backend\data\external\plantdoc_selected\Corn Gray leaf spot\train__Gray-leaf-spot_53811411.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Tomato___Late_blight,0.5429,0
+ml_backend\data\external\plantdoc_selected\Corn Gray leaf spot\train__gray-leafspt-09-227x300_44a54bb7.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9921,1
+ml_backend\data\external\plantdoc_selected\Corn Gray leaf spot\train__Gray_20leaf_20spot-Adam_20Sisson_20_2856_29_20copy-400x267_e1011bfb.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9435,1
+ml_backend\data\external\plantdoc_selected\Corn Gray leaf spot\train__gray_20leaf_20spot_8a205b14.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9929,1
+ml_backend\data\external\plantdoc_selected\Corn Gray leaf spot\train__Gray_20Leaf_20SpotCORN039.JPG_9ef951cb.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9869,1
+ml_backend\data\external\plantdoc_selected\Corn Gray leaf spot\train__GRAY_LE2_85884607.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9774,1
+ml_backend\data\external\plantdoc_selected\Corn Gray leaf spot\train__gray_leaf_spot__1-14B8612C8B60CDBC8E2_c72b85e3.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.6431,1
+ml_backend\data\external\plantdoc_selected\Corn Gray leaf spot\train__gray_leaf_spot_b1141dbb.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9102,1
+ml_backend\data\external\plantdoc_selected\Corn Gray leaf spot\train__gray_leaf_spot_developing_e80f9347.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9995,1
+ml_backend\data\external\plantdoc_selected\Corn Gray leaf spot\train__grayleafspot99a_d46385d4.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9999,1
+ml_backend\data\external\plantdoc_selected\Corn Gray leaf spot\train__GrayLeafSpot_Chilvers_58f5e036.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9837,1
+ml_backend\data\external\plantdoc_selected\Corn Gray leaf spot\train__grayleafspot_earleaf_119b2737.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.6514,1
+ml_backend\data\external\plantdoc_selected\Corn Gray leaf spot\train__grayleafspothybrid_be7ac11d.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Common_rust_,0.6014,0
+ml_backend\data\external\plantdoc_selected\Corn Gray leaf spot\train__grayleafspotinbred_969b25d1.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9861,1
+ml_backend\data\external\plantdoc_selected\Corn Gray leaf spot\train__grayspot_c35bfc3c.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,1.0000,1
+ml_backend\data\external\plantdoc_selected\Corn Gray leaf spot\train__grey_leaf_spot_0d729d4f.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9922,1
+ml_backend\data\external\plantdoc_selected\Corn Gray leaf spot\train__Greyleafspot_58bf5728.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9955,1
+ml_backend\data\external\plantdoc_selected\Corn Gray leaf spot\train__IMG_0004.JPG_itok=tv_vWPMi_373651a9.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,1.0000,1
+ml_backend\data\external\plantdoc_selected\Corn Gray leaf spot\train__IMG_1359.JPG_80124678.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.8994,1
+ml_backend\data\external\plantdoc_selected\Corn Gray leaf spot\train__IMG_5251_eadf80ea.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Common_rust_,0.6726,0
+ml_backend\data\external\plantdoc_selected\Corn Gray leaf spot\train__IMG_6802_2B_25282_2529.JPG_f011ffc3.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___healthy,0.9908,0
+ml_backend\data\external\plantdoc_selected\Corn Gray leaf spot\train__Kelley_20Gray_20leaf_20spot_5f30e636.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9995,1
+ml_backend\data\external\plantdoc_selected\Corn Gray leaf spot\train__lipps-d_7d4cb338.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.8639,1
+ml_backend\data\external\plantdoc_selected\Corn Gray leaf spot\train__lipps-e_d014fc78.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9995,1
+ml_backend\data\external\plantdoc_selected\Corn Gray leaf spot\train__Ontario-Field-Crop-Report_July_27_2017_f3-1024x681_d2a48efe.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,1.0000,1
+ml_backend\data\external\plantdoc_selected\Corn Gray leaf spot\train__rsz0715grayleafspot_8f43ec9b.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9182,1
+ml_backend\data\external\plantdoc_selected\Corn Gray leaf spot\train__rsz0803Figure5_f1571c7a.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9927,1
+ml_backend\data\external\plantdoc_selected\Corn Gray leaf spot\train__uuid_3D23d9bc54-c4a7-4958-890c-0505ac310594_26groupId_3D1841_67df5d30.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Tomato___Early_blight,0.4961,0
+ml_backend\data\external\plantdoc_selected\Potato leaf early blight\test__3023_a48f3b8c.jpg,Potato___Early_blight,Tomato___Early_blight,0.9303,0
+ml_backend\data\external\plantdoc_selected\Potato leaf early blight\test__backus-056-potato-blight_7df18cb4.jpg,Potato___Early_blight,Tomato___Early_blight,0.3336,0
+ml_backend\data\external\plantdoc_selected\Potato leaf early blight\test__early-blight-alternaria-alternata-leaf-spotting-on-potato-le_f89dffbc.jpg,Potato___Early_blight,Potato___Early_blight,0.9920,1
+ml_backend\data\external\plantdoc_selected\Potato leaf early blight\test__early-blight-or-target-spot-alternaria-solani-lesions-on-a-t_c818bd72.jpg,Potato___Early_blight,Corn_(maize)___Common_rust_,0.8434,0
+ml_backend\data\external\plantdoc_selected\Potato leaf early blight\test__earlyblightpotato_a09af661.jpg,Potato___Early_blight,Potato___Late_blight,0.7330,0
+ml_backend\data\external\plantdoc_selected\Potato leaf early blight\test__potato-blight-phytophthora-infestans-close-up-of-upper-surfa_3393ee80.jpg,Potato___Early_blight,Potato___healthy,0.5425,0
+ml_backend\data\external\plantdoc_selected\Potato leaf early blight\test__potato-early-blight-alternaria-alternata-lesion-on-a-potato-_e208c1af.jpg,Potato___Early_blight,Potato___Early_blight,0.9697,1
+ml_backend\data\external\plantdoc_selected\Potato leaf early blight\test__potatobd001_4b3b26c5.jpg,Potato___Early_blight,Tomato___Early_blight,0.7066,0
+ml_backend\data\external\plantdoc_selected\Potato leaf early blight\train__00009_75c95b3e.jpg,Potato___Early_blight,Potato___Early_blight,0.7427,1
+ml_backend\data\external\plantdoc_selected\Potato leaf early blight\train__0042241_b68a7cbd.jpg,Potato___Early_blight,Tomato___healthy,0.6575,0
+ml_backend\data\external\plantdoc_selected\Potato leaf early blight\train__0061_e660007b.jpg,Potato___Early_blight,Tomato___Early_blight,0.9923,0
+ml_backend\data\external\plantdoc_selected\Potato leaf early blight\train__1024_x_576_-_alternaria_early_infection_symptoms_spreading_04b3739c.jpg,Potato___Early_blight,Tomato___Early_blight,0.7207,0
+ml_backend\data\external\plantdoc_selected\Potato leaf early blight\train__1024px-Phytophthora_infestans_potato__27Dor_C3_A9_27_2C_aard_38b7b33f.jpg,Potato___Early_blight,Tomato___Early_blight,0.3557,0
+ml_backend\data\external\plantdoc_selected\Potato leaf early blight\train__1200px-Late_blight_on_potato_leaf_2_1276e9d9.jpg,Potato___Early_blight,Tomato___Early_blight,0.3838,0
+ml_backend\data\external\plantdoc_selected\Potato leaf early blight\train__1421_0.jpeg_itok=FMtmgePj_6e42494d.jpg,Potato___Early_blight,Potato___Late_blight,0.9839,0
+ml_backend\data\external\plantdoc_selected\Potato leaf early blight\train__14321627273_58d893c3e2_potato-plant_28ee9665.jpg,Potato___Early_blight,Corn_(maize)___Common_rust_,0.9611,0
+ml_backend\data\external\plantdoc_selected\Potato leaf early blight\train__1573852-Early-Blight-e1515624612559_225d320a.jpg,Potato___Early_blight,Tomato___Early_blight,0.7315,0
+ml_backend\data\external\plantdoc_selected\Potato leaf early blight\train__15hrt15a1f1_feb5d57d.jpg,Potato___Early_blight,Tomato___Late_blight,0.7028,0
+ml_backend\data\external\plantdoc_selected\Potato leaf early blight\train__18028_1_3d1b19a2.jpg,Potato___Early_blight,Tomato___Late_blight,0.9975,0
+ml_backend\data\external\plantdoc_selected\Potato leaf early blight\train__20080710-early_2Bblight_2Blesions_2Bwith_2Byellow_2Bhaloes_b571e10c.jpg,Potato___Early_blight,Tomato___Early_blight,0.7460,0
+ml_backend\data\external\plantdoc_selected\Potato leaf early blight\train__20100816earlyblight_a84455be.jpg,Potato___Early_blight,Tomato___Early_blight,0.9988,0
+ml_backend\data\external\plantdoc_selected\Potato leaf early blight\train__21-late_20blight-early_20symptoms_20potato_e2c40d45.jpg,Potato___Early_blight,Potato___Early_blight,0.9502,1
+ml_backend\data\external\plantdoc_selected\Potato leaf early blight\train__2643371-version_3D1.0_26t_3D1260361493000_c49879af.jpg,Potato___Early_blight,Tomato___Early_blight,0.8011,0
+ml_backend\data\external\plantdoc_selected\Potato leaf early blight\train__27013702151_95bd415ba9_o_af382910.jpg,Potato___Early_blight,Tomato___Early_blight,0.9167,0
+ml_backend\data\external\plantdoc_selected\Potato leaf early blight\train__2D1A9552_36abbdeb.jpg,Potato___Early_blight,Potato___Early_blight,0.8624,1
+ml_backend\data\external\plantdoc_selected\Potato leaf early blight\train__2OBH_29_Gardening_early_blight_7d991a5b.jpg,Potato___Early_blight,Tomato___Late_blight,0.9646,0
+ml_backend\data\external\plantdoc_selected\Potato leaf early blight\train__36-early-blight-concentric-rings_69dbb2c6.jpg,Potato___Early_blight,Tomato___Early_blight,0.5842,0
+ml_backend\data\external\plantdoc_selected\Potato leaf early blight\train__3785483636_d888419c98_o_13331424.jpg,Potato___Early_blight,Tomato___Early_blight,0.9868,0
+ml_backend\data\external\plantdoc_selected\Potato leaf early blight\train__45035_1_abbc0ee2.jpg,Potato___Early_blight,Tomato___Late_blight,0.5223,0
+ml_backend\data\external\plantdoc_selected\Potato leaf early blight\train__500px-Tomato_Early_Blight_Leaf_9d51be2c.jpg,Potato___Early_blight,Tomato___Late_blight,0.9991,0
+ml_backend\data\external\plantdoc_selected\Potato leaf early blight\train__5688742112_147f33b89d_Phytophthora-Infestans_94ff4c5c.jpg,Potato___Early_blight,Potato___Early_blight,0.8600,1
+ml_backend\data\external\plantdoc_selected\Potato leaf early blight\train__5816740026_d42ef24413_Phytophthora-Infestans_8d474bf6.jpg,Potato___Early_blight,Tomato___Late_blight,0.9908,0
+ml_backend\data\external\plantdoc_selected\Potato leaf early blight\train__80109626_7ea15bbd.jpg,Potato___Early_blight,Tomato___Early_blight,0.6248,0
+ml_backend\data\external\plantdoc_selected\Potato leaf early blight\train__87A_Pot_Early_5fc79664.jpg,Potato___Early_blight,Tomato___Late_blight,0.9789,0
+ml_backend\data\external\plantdoc_selected\Potato leaf early blight\train__a_solani_58b6cc0b.jpg,Potato___Early_blight,Tomato___Early_blight,0.8795,0
+ml_backend\data\external\plantdoc_selected\Potato leaf early blight\train__AF_news_p4_p5_p6_Blight_c791ea5d.jpg,Potato___Early_blight,Tomato___Early_blight,0.6853,0
+ml_backend\data\external\plantdoc_selected\Potato leaf early blight\train__agriculture-potato-early-blight-leaf-symptoms-on-a-potato-le_238e7191.jpg,Potato___Early_blight,Potato___Early_blight,0.9418,1
+ml_backend\data\external\plantdoc_selected\Potato leaf early blight\train__AGS-154646-S-5801_8d7e8b04.jpg,Potato___Early_blight,Potato___Late_blight,0.6383,0
+ml_backend\data\external\plantdoc_selected\Potato leaf early blight\train__alternaria_20_2824_29.JPG_7cc2be34.jpg,Potato___Early_blight,Potato___Early_blight,0.9972,1
+ml_backend\data\external\plantdoc_selected\Potato leaf early blight\train__B2650214-Potato_leaf_blight-SPL_77aa4912.jpg,Potato___Early_blight,Tomato___Early_blight,0.4916,0
+ml_backend\data\external\plantdoc_selected\Potato leaf early blight\train__backus-045-potato-blight_030f4084.jpg,Potato___Early_blight,Tomato___Early_blight,0.8477,0
+ml_backend\data\external\plantdoc_selected\Potato leaf early blight\train__Blght_0fb29791.jpg,Potato___Early_blight,Tomato___Late_blight,0.5618,0
+ml_backend\data\external\plantdoc_selected\Potato leaf early blight\train__blight-2x_4e6a87c0.jpg,Potato___Early_blight,Tomato___Late_blight,0.9394,0
+ml_backend\data\external\plantdoc_selected\Potato leaf early blight\train__Blight-leaf-_c77b84b0.jpg,Potato___Early_blight,Potato___Early_blight,0.9766,1
+ml_backend\data\external\plantdoc_selected\Potato leaf early blight\train__blight-leaf-top_32279d7b.jpg,Potato___Early_blight,Tomato___Late_blight,0.9055,0
+ml_backend\data\external\plantdoc_selected\Potato leaf early blight\train__blighted-potatoe-leave_448db1d8.jpg,Potato___Early_blight,Tomato___Late_blight,0.7356,0
+ml_backend\data\external\plantdoc_selected\Potato leaf early blight\train__Close-up-view-of-blight-lesion-on-leaf-of-potato-c-Blackthor_e9e97bd3.jpg,Potato___Early_blight,Tomato___Late_blight,0.8236,0
+ml_backend\data\external\plantdoc_selected\Potato leaf early blight\train__cq5dam.web.16-9.8_6213ebbb.jpg,Potato___Early_blight,Potato___Early_blight,0.8470,1
+ml_backend\data\external\plantdoc_selected\Potato leaf early blight\train__early-blight-2_fdae846e.jpg,Potato___Early_blight,Potato___Early_blight,0.9984,1
+ml_backend\data\external\plantdoc_selected\Potato leaf early blight\train__early-blight-alternaria-alternata-leaf-spotting-on-potato-le_c9e45b54.jpg,Potato___Early_blight,Potato___Early_blight,0.9841,1
+ml_backend\data\external\plantdoc_selected\Potato leaf early blight\train__early-blight-closeup-NCSU_6edadd48.jpg,Potato___Early_blight,Tomato___Early_blight,0.9987,0
+ml_backend\data\external\plantdoc_selected\Potato leaf early blight\train__early-blight-cmyk-opt.jpeg_c1e62596.jpg,Potato___Early_blight,Potato___Early_blight,0.3980,1
+ml_backend\data\external\plantdoc_selected\Potato leaf early blight\train__early-blight-courtesy-Melanson-MS-State-U-Ext-Bugwood_98b23659.jpg,Potato___Early_blight,Tomato___Late_blight,0.9218,0
+ml_backend\data\external\plantdoc_selected\Potato leaf early blight\train__Early-Blight-Leaves-56a348bf3df78cf7727cb35e_3e98f914.jpg,Potato___Early_blight,Tomato___Late_blight,0.8869,0
+ml_backend\data\external\plantdoc_selected\Potato leaf early blight\train__early-blight-or-target-spot-alternaria-solani-lesions-on-a-t_186c25bf.jpg,Potato___Early_blight,Tomato___Early_blight,0.4995,0
+ml_backend\data\external\plantdoc_selected\Potato leaf early blight\train__early-blight-or-targfet-spot-alternaria-solani-lesions-on-a-_850de256.jpg,Potato___Early_blight,Potato___Late_blight,0.6148,0
+ml_backend\data\external\plantdoc_selected\Potato leaf early blight\train__early-blight-potatoes_dd08127b.jpg,Potato___Early_blight,Potato___Early_blight,0.9826,1
+ml_backend\data\external\plantdoc_selected\Potato leaf early blight\train__early-blight-septoria-ls-fig-1_6602afa1.jpg,Potato___Early_blight,Tomato___Early_blight,0.9983,0
+ml_backend\data\external\plantdoc_selected\Potato leaf early blight\train__Early-Blight-UK-A_0b4fdd6b.jpg,Potato___Early_blight,Corn_(maize)___Common_rust_,0.9603,0
+ml_backend\data\external\plantdoc_selected\Potato leaf early blight\train__early_20blight.tom_b465b674.jpg,Potato___Early_blight,Tomato___Early_blight,0.9566,0
+ml_backend\data\external\plantdoc_selected\Potato leaf early blight\train__Early_20Blight_20-_20Potatoes.ashx_w=350_073fb638.jpg,Potato___Early_blight,Tomato___Early_blight,0.7087,0
+ml_backend\data\external\plantdoc_selected\Potato leaf early blight\train__early_blight1_112f5f92.jpg,Potato___Early_blight,Tomato___Early_blight,0.5225,0
+ml_backend\data\external\plantdoc_selected\Potato leaf early blight\train__Early_Blight_of_Tomato177_f4f152ed.jpg,Potato___Early_blight,Corn_(maize)___Common_rust_,0.5134,0
+ml_backend\data\external\plantdoc_selected\Potato leaf early blight\train__Early_blight_on_tomato_leaves_7871930010-Fairfax_1d8c0b47.jpg,Potato___Early_blight,Tomato___Early_blight,0.9931,0
+ml_backend\data\external\plantdoc_selected\Potato leaf early blight\train__earlyblight21_50ec83a5.jpg,Potato___Early_blight,Tomato___Early_blight,0.8651,0
+ml_backend\data\external\plantdoc_selected\Potato leaf early blight\train__eb2_054ceca8.jpg,Potato___Early_blight,Tomato___Early_blight,0.8243,0
+ml_backend\data\external\plantdoc_selected\Potato leaf early blight\train__EB_20lesions1_opt.jpeg_869c3b9f.jpg,Potato___Early_blight,Potato___Early_blight,0.9951,1
+ml_backend\data\external\plantdoc_selected\Potato leaf early blight\train__f1078eef6945e3430829706f84bf70c0_3d7d8de9.jpg,Potato___Early_blight,Potato___Late_blight,0.9990,0
+ml_backend\data\external\plantdoc_selected\Potato leaf early blight\train__f204d9b6516c961f48502e0b7ae3f746_2b0b6d8d.jpg,Potato___Early_blight,Tomato___Early_blight,0.9981,0
+ml_backend\data\external\plantdoc_selected\Potato leaf early blight\train__fac66s01a_b716528f.jpg,Potato___Early_blight,Tomato___Late_blight,0.9846,0
+ml_backend\data\external\plantdoc_selected\Potato leaf early blight\train__fac66s01h_792bcadf.jpg,Potato___Early_blight,Tomato___Late_blight,0.7914,0
+ml_backend\data\external\plantdoc_selected\Potato leaf early blight\train__fi000294_e96f193b.jpg,Potato___Early_blight,Tomato___Late_blight,0.7858,0
+ml_backend\data\external\plantdoc_selected\Potato leaf early blight\train__home-design_a96d3963.jpg,Potato___Early_blight,Potato___Early_blight,0.9994,1
+ml_backend\data\external\plantdoc_selected\Potato leaf early blight\train__IMG_0014_037bbbe9.jpg,Potato___Early_blight,Tomato___Late_blight,0.7271,0
+ml_backend\data\external\plantdoc_selected\Potato leaf early blight\train__IMG_0020_6f55012b.jpg,Potato___Early_blight,Tomato___Late_blight,0.9954,0
+ml_backend\data\external\plantdoc_selected\Potato leaf early blight\train__IMG_0022_be62a565.jpg,Potato___Early_blight,Tomato___Late_blight,0.6101,0
+ml_backend\data\external\plantdoc_selected\Potato leaf early blight\train__IMG_9055.JPG_a949fc27.jpg,Potato___Early_blight,Tomato___Early_blight,0.9692,0
+ml_backend\data\external\plantdoc_selected\Potato leaf early blight\train__irish-blight-symptoms-on-potato-leaves-atmf8b_4d979f83.jpg,Potato___Early_blight,Tomato___Late_blight,0.7142,0
+ml_backend\data\external\plantdoc_selected\Potato leaf early blight\train__Leaves-with-early-blight-need-to-be-removed-225x300_b5564749.jpg,Potato___Early_blight,Tomato___Early_blight,0.5050,0
+ml_backend\data\external\plantdoc_selected\Potato leaf early blight\train__maxresdefault_faae4d8c.jpg,Potato___Early_blight,Tomato___Late_blight,0.8287,0
+ml_backend\data\external\plantdoc_selected\Potato leaf early blight\train__pe-mi-lateblightleaf_83d898fe.jpg,Potato___Early_blight,Tomato___Early_blight,0.9095,0
+ml_backend\data\external\plantdoc_selected\Potato leaf early blight\train__PHYTIN23.img_230eb24c.jpg,Potato___Early_blight,Potato___Early_blight,0.9242,1
+ml_backend\data\external\plantdoc_selected\Potato leaf early blight\train__potato-blight-damage-on-leaves-caused-by-fungus-phytophthora_acd99648.jpg,Potato___Early_blight,Potato___Early_blight,0.3763,1
+ml_backend\data\external\plantdoc_selected\Potato leaf early blight\train__Potato-Blight-Infecting-Leaves_1249796b.jpg,Potato___Early_blight,Tomato___Late_blight,0.9172,0
+ml_backend\data\external\plantdoc_selected\Potato leaf early blight\train__potato-blight-leaf_23c03777.jpg,Potato___Early_blight,Tomato___Late_blight,0.9162,0
+ml_backend\data\external\plantdoc_selected\Potato leaf early blight\train__Potato-blight-leaves-B_1f67bda0.jpg,Potato___Early_blight,Tomato___Late_blight,0.6445,0
+ml_backend\data\external\plantdoc_selected\Potato leaf early blight\train__Potato-blight-on-leaf_20216ddf.jpg,Potato___Early_blight,Potato___Late_blight,0.9942,0
+ml_backend\data\external\plantdoc_selected\Potato leaf early blight\train__Potato-Blight-on-Leaves_29d69913.jpg,Potato___Early_blight,Tomato___Late_blight,0.9713,0
+ml_backend\data\external\plantdoc_selected\Potato leaf early blight\train__potato-blight-phytophora-infestans-close-up-of-infected-leaf_190ba230.jpg,Potato___Early_blight,Tomato___Early_blight,0.3877,0
+ml_backend\data\external\plantdoc_selected\Potato leaf early blight\train__potato-blight-phytophora-infestans-close-up-of-infected-leaf_7eb43ef2.jpg,Potato___Early_blight,Potato___Early_blight,0.3369,1
+ml_backend\data\external\plantdoc_selected\Potato leaf early blight\train__potato-blight-phytophora-infestans-close-up-of-infected-leaf_d9a29a26.jpg,Potato___Early_blight,Potato___Early_blight,0.7359,1
+ml_backend\data\external\plantdoc_selected\Potato leaf early blight\train__potato-blight-phytophthora-infestans-close-up-of-upper-surfa_cc9b95f1.jpg,Potato___Early_blight,Tomato___Late_blight,0.7857,0
+ml_backend\data\external\plantdoc_selected\Potato leaf early blight\train__potato-blight-phytophthora-infestans-showing-infected-leaf-t_65c0abc5.jpg,Potato___Early_blight,Tomato___Late_blight,0.9982,0
+ml_backend\data\external\plantdoc_selected\Potato leaf early blight\train__potato-blight-showing-on-potato-plant-leaves-KJ70DB_1df692eb.jpg,Potato___Early_blight,Tomato___Late_blight,0.8545,0
+ml_backend\data\external\plantdoc_selected\Potato leaf early blight\train__potato-early-blight-alternaria-alternata-discreet-lesions-on_39d7faea.jpg,Potato___Early_blight,Potato___Early_blight,0.4177,1
+ml_backend\data\external\plantdoc_selected\Potato leaf early blight\train__potato-early-blight-alternaria-alternata-lesion-on-a-potato-_0a44eec2.jpg,Potato___Early_blight,Potato___Early_blight,0.9975,1
+ml_backend\data\external\plantdoc_selected\Potato leaf early blight\train__potato-early-blight-alternaria-alternata-lesions-on-a-potato_f5a043ca.jpg,Potato___Early_blight,Tomato___Late_blight,0.9180,0
+ml_backend\data\external\plantdoc_selected\Potato leaf early blight\train__potato-early-blight-alternaria-alternata-lesions-on-potato-l_c3d8a8ab.jpg,Potato___Early_blight,Tomato___Early_blight,0.4025,0
+ml_backend\data\external\plantdoc_selected\Potato leaf early blight\train__potato-early-blight-alternaria-alternata-target-spot-lesion-_c68d8481.jpg,Potato___Early_blight,Potato___Late_blight,0.8248,0
+ml_backend\data\external\plantdoc_selected\Potato leaf early blight\train__potato-early-blight-alternaria-alternata-target-spot-lesions_93fc72a2.jpg,Potato___Early_blight,Potato___Early_blight,0.6336,1
+ml_backend\data\external\plantdoc_selected\Potato leaf early blight\train__potato-early-blight-lesion-on-a-potato-leaf-picture-id817812_eea79d1d.jpg,Potato___Early_blight,Corn_(maize)___Common_rust_,0.9784,0
+ml_backend\data\external\plantdoc_selected\Potato leaf early blight\train__Potato-earlyblight2_4ee13444.jpg,Potato___Early_blight,Potato___Late_blight,0.9851,0
+ml_backend\data\external\plantdoc_selected\Potato leaf early blight\train__potato_alternaria_03_zoom_7418852f.jpg,Potato___Early_blight,Tomato___Early_blight,0.4966,0
+ml_backend\data\external\plantdoc_selected\Potato leaf early blight\train__potato_alternaria_04_zoom_5c6181e2.jpg,Potato___Early_blight,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.4896,0
+ml_backend\data\external\plantdoc_selected\Potato leaf early blight\train__Potato_Blight_Leaf_db41b625.jpg,Potato___Early_blight,Tomato___Late_blight,0.8537,0
+ml_backend\data\external\plantdoc_selected\Potato leaf early blight\train__potato_early-blight_01_zoom_42b4e9ed.jpg,Potato___Early_blight,Potato___Late_blight,0.3639,0
+ml_backend\data\external\plantdoc_selected\Potato leaf early blight\train__potato_early-blight_02_zoom_c527c379.jpg,Potato___Early_blight,Corn_(maize)___Common_rust_,0.4103,0
+ml_backend\data\external\plantdoc_selected\Potato leaf early blight\train__potato_early-blight_03_zoom_0c11895e.jpg,Potato___Early_blight,Potato___Late_blight,0.6347,0
+ml_backend\data\external\plantdoc_selected\Potato leaf early blight\train__potato_early-blight_04_zoom_e3f36ba0.jpg,Potato___Early_blight,Corn_(maize)___Common_rust_,0.6689,0
+ml_backend\data\external\plantdoc_selected\Potato leaf early blight\train__potato_early-blight_05_zoom_216229b1.jpg,Potato___Early_blight,Potato___Early_blight,0.3443,1
+ml_backend\data\external\plantdoc_selected\Potato leaf early blight\train__potato_early-blight_06_zoom_6729a3e8.jpg,Potato___Early_blight,Tomato___Early_blight,0.8536,0
+ml_backend\data\external\plantdoc_selected\Potato leaf early blight\train__Potato_Early_Blight__26_Late_Blight_e069900f.jpg,Potato___Early_blight,Tomato___Early_blight,0.6223,0
+ml_backend\data\external\plantdoc_selected\Potato leaf early blight\train__potatoaltkc_481b1c71.jpg,Potato___Early_blight,Tomato___Early_blight,0.8673,0
+ml_backend\data\external\plantdoc_selected\Potato leaf early blight\train__potatoearlyblight_671cf2b8.jpg,Potato___Early_blight,Potato___Early_blight,0.6436,1
+ml_backend\data\external\plantdoc_selected\Potato leaf early blight\train__potatoearlyblightcloseup_pdc_69a4b15a.jpg,Potato___Early_blight,Potato___Early_blight,0.8456,1
+ml_backend\data\external\plantdoc_selected\Potato leaf early blight\train__potatolb_full_leafx1200_0da0b9e5.jpg,Potato___Early_blight,Tomato___Early_blight,0.9486,0
+ml_backend\data\external\plantdoc_selected\Potato leaf early blight\train__potatolb_small_leaf_lesionx1200_506f92dd.jpg,Potato___Early_blight,Potato___Late_blight,0.8408,0
+ml_backend\data\external\plantdoc_selected\Potato leaf late blight\test__1421_0.jpeg_itok=FMtmgePj_b49f4037.jpg,Potato___Late_blight,Potato___Late_blight,0.9839,1
+ml_backend\data\external\plantdoc_selected\Potato leaf late blight\test__20090710-lateblight_0c75a8cb.jpg,Potato___Late_blight,Tomato___Late_blight,0.9638,0
+ml_backend\data\external\plantdoc_selected\Potato leaf late blight\test__2540_600_d4325f55.jpg,Potato___Late_blight,Tomato___Late_blight,0.7622,0
+ml_backend\data\external\plantdoc_selected\Potato leaf late blight\test__5816740026_d42ef24413_Phytophthora-Infestans_99b3d62b.jpg,Potato___Late_blight,Tomato___Late_blight,0.9908,0
+ml_backend\data\external\plantdoc_selected\Potato leaf late blight\test__B2750109-Late_blight_on_a_potato_plant-SPL_86d3fb47.jpg,Potato___Late_blight,Tomato___Late_blight,0.6851,0
+ml_backend\data\external\plantdoc_selected\Potato leaf late blight\test__irish-blight-symptoms-on-potato-leaves-atmf8b_6da8f097.jpg,Potato___Late_blight,Tomato___Late_blight,0.7142,0
+ml_backend\data\external\plantdoc_selected\Potato leaf late blight\test__LateBlight04_1eeaa61f.jpg,Potato___Late_blight,Tomato___Late_blight,0.7597,0
+ml_backend\data\external\plantdoc_selected\Potato leaf late blight\test__potato-late-blight_9915b427.jpg,Potato___Late_blight,Tomato___Late_blight,0.9968,0
+ml_backend\data\external\plantdoc_selected\Potato leaf late blight\train__14321627273_58d893c3e2_b_03d5b11a.jpg,Potato___Late_blight,Corn_(maize)___Common_rust_,0.9473,0
+ml_backend\data\external\plantdoc_selected\Potato leaf late blight\train__22-late_20blight-advanced_20symptoms_20potato_eca9a0bb.jpg,Potato___Late_blight,Tomato___Early_blight,0.6944,0
+ml_backend\data\external\plantdoc_selected\Potato leaf late blight\train__24064_1_a34180be.jpg,Potato___Late_blight,Tomato___Late_blight,0.9975,0
+ml_backend\data\external\plantdoc_selected\Potato leaf late blight\train__24847793510_7859b46a3d_faea0421.jpg,Potato___Late_blight,Tomato___Early_blight,0.5036,0
+ml_backend\data\external\plantdoc_selected\Potato leaf late blight\train__2619_600_ca421b6d.jpg,Potato___Late_blight,Tomato___Late_blight,0.9977,0
+ml_backend\data\external\plantdoc_selected\Potato leaf late blight\train__286_1600_691b55f9.jpg,Potato___Late_blight,Potato___Early_blight,0.5761,0
+ml_backend\data\external\plantdoc_selected\Potato leaf late blight\train__2976_1600_f06fe544.jpg,Potato___Late_blight,Tomato___Late_blight,0.5668,0
+ml_backend\data\external\plantdoc_selected\Potato leaf late blight\train__3720946948_339251cc94_z_dc8d7301.jpg,Potato___Late_blight,Tomato___Late_blight,0.9467,0
+ml_backend\data\external\plantdoc_selected\Potato leaf late blight\train__3782849713_398f3a1086_b_54c54da2.jpg,Potato___Late_blight,Tomato___Early_blight,0.7464,0
+ml_backend\data\external\plantdoc_selected\Potato leaf late blight\train__39-late-blight-mold_2977b4dd.jpg,Potato___Late_blight,Tomato___Late_blight,0.9789,0
+ml_backend\data\external\plantdoc_selected\Potato leaf late blight\train__4-late-blight-cmyk-opt.jpeg_5556a187.jpg,Potato___Late_blight,Tomato___Late_blight,0.5208,0
+ml_backend\data\external\plantdoc_selected\Potato leaf late blight\train__4442_1600_3b2a4bf6.jpg,Potato___Late_blight,Potato___Late_blight,0.7305,1
+ml_backend\data\external\plantdoc_selected\Potato leaf late blight\train__460_1600_bab96564.jpg,Potato___Late_blight,Potato___Late_blight,0.8787,1
+ml_backend\data\external\plantdoc_selected\Potato leaf late blight\train__6-13lateblightleavesMARY_9eadafaa.jpg,Potato___Late_blight,Tomato___Early_blight,0.7582,0
+ml_backend\data\external\plantdoc_selected\Potato leaf late blight\train__6a00d8341c4fe353ef011571354632970c-800wi_966a812b.jpg,Potato___Late_blight,Tomato___Early_blight,0.6516,0
+ml_backend\data\external\plantdoc_selected\Potato leaf late blight\train__B2650062-Potato_late_blight-SPL_25e3ac3a.jpg,Potato___Late_blight,Tomato___Late_blight,0.9860,0
+ml_backend\data\external\plantdoc_selected\Potato leaf late blight\train__B2750121-Potato_late_blight-SPL_772e130d.jpg,Potato___Late_blight,Tomato___Late_blight,0.9484,0
+ml_backend\data\external\plantdoc_selected\Potato leaf late blight\train__b3a52d4eda0deedc34260c4dee847a5b_8a8b23ac.jpg,Potato___Late_blight,Tomato___Early_blight,0.9510,0
+ml_backend\data\external\plantdoc_selected\Potato leaf late blight\train__backus-056-potato-blight_bb8becc9.jpg,Potato___Late_blight,Tomato___Early_blight,0.3336,0
+ml_backend\data\external\plantdoc_selected\Potato leaf late blight\train__blight-on-potato-leaves_3f58bd74.jpg,Potato___Late_blight,Tomato___Early_blight,0.8892,0
+ml_backend\data\external\plantdoc_selected\Potato leaf late blight\train__Blog-3_7133a38c.jpg,Potato___Late_blight,Tomato___Late_blight,0.6996,0
+ml_backend\data\external\plantdoc_selected\Potato leaf late blight\train__cropped-symptom_potato_late_blight_6f3e3b68.jpg,Potato___Late_blight,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.4147,0
+ml_backend\data\external\plantdoc_selected\Potato leaf late blight\train__CzFxqKtWEAA4U3g_f53d7df2.jpg,Potato___Late_blight,Tomato___Late_blight,0.9625,0
+ml_backend\data\external\plantdoc_selected\Potato leaf late blight\train__d4fc0f56-da2e-4d7e-9a22-2430b562eeee.jpeg_cb93568d.jpg,Potato___Late_blight,Tomato___Early_blight,0.6374,0
+ml_backend\data\external\plantdoc_selected\Potato leaf late blight\train__dsc_8151s_41abc1da.jpg,Potato___Late_blight,Tomato___Late_blight,0.8466,0
+ml_backend\data\external\plantdoc_selected\Potato leaf late blight\train__early_blight_c18e5fdf.jpg,Potato___Late_blight,Tomato___Early_blight,0.9663,0
+ml_backend\data\external\plantdoc_selected\Potato leaf late blight\train__fi000293_39aaf115.jpg,Potato___Late_blight,Tomato___Late_blight,0.9654,0
+ml_backend\data\external\plantdoc_selected\Potato leaf late blight\train__fig1a_500_405a9afd.jpg,Potato___Late_blight,Tomato___Late_blight,0.6855,0
+ml_backend\data\external\plantdoc_selected\Potato leaf late blight\train__figure-7-gudmestad-opt.jpeg_8105aa66.jpg,Potato___Late_blight,Potato___Early_blight,0.6459,0
+ml_backend\data\external\plantdoc_selected\Potato leaf late blight\train__foliar_late_blight_4404b0d2.jpg,Potato___Late_blight,Tomato___Early_blight,0.2237,0
+ml_backend\data\external\plantdoc_selected\Potato leaf late blight\train__gcp_A-2_Late_Blight_of_potatoes_callout1_00dc301e.jpg,Potato___Late_blight,Tomato___Late_blight,0.6469,0
+ml_backend\data\external\plantdoc_selected\Potato leaf late blight\train__IMG_0019_8c06e84f.jpg,Potato___Late_blight,Tomato___Late_blight,0.9900,0
+ml_backend\data\external\plantdoc_selected\Potato leaf late blight\train__IMG_5358_e30d098d.jpg,Potato___Late_blight,Tomato___Late_blight,0.8874,0
+ml_backend\data\external\plantdoc_selected\Potato leaf late blight\train__IMG_5390_d4b298cd.jpg,Potato___Late_blight,Corn_(maize)___Common_rust_,0.9669,0
+ml_backend\data\external\plantdoc_selected\Potato leaf late blight\train__IMG_5813-1024x768_f4f9b86c.jpg,Potato___Late_blight,Tomato___Late_blight,0.9951,0
+ml_backend\data\external\plantdoc_selected\Potato leaf late blight\train__Jessore-potato-late-blight-8-2h2fdkl_775f48c7.jpg,Potato___Late_blight,Tomato___Early_blight,0.4916,0
+ml_backend\data\external\plantdoc_selected\Potato leaf late blight\train__Late+Blight+of+Potato+and+Tomato_a91d6273.jpg,Potato___Late_blight,Tomato___Early_blight,0.4928,0
+ml_backend\data\external\plantdoc_selected\Potato leaf late blight\train__Late+blight+on+potato_d9326883.jpg,Potato___Late_blight,Tomato___Early_blight,0.6942,0
+ml_backend\data\external\plantdoc_selected\Potato leaf late blight\train__Late-Blight-336x437_0e8add1d.jpg,Potato___Late_blight,Tomato___Early_blight,0.8313,0
+ml_backend\data\external\plantdoc_selected\Potato leaf late blight\train__Late-Blight-56a34bc55f9b58b7d0d15210_c6567a4c.jpg,Potato___Late_blight,Tomato___Late_blight,0.9044,0
+ml_backend\data\external\plantdoc_selected\Potato leaf late blight\train__Late-blight-infected-potato-plants_2_5112fcd7.jpg,Potato___Late_blight,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.7601,0
+ml_backend\data\external\plantdoc_selected\Potato leaf late blight\train__late-blight-leaf-figure1_0537ade5.jpg,Potato___Late_blight,Tomato___Late_blight,0.9991,0
+ml_backend\data\external\plantdoc_selected\Potato leaf late blight\train__late-blight-leaf_516a5998.jpg,Potato___Late_blight,Tomato___Early_blight,0.9558,0
+ml_backend\data\external\plantdoc_selected\Potato leaf late blight\train__Late-blight-leaves_261x240_8f215752.jpg,Potato___Late_blight,Tomato___Early_blight,0.7993,0
+ml_backend\data\external\plantdoc_selected\Potato leaf late blight\train__late-blight-leaves_62a63248.jpg,Potato___Late_blight,Tomato___Early_blight,0.8523,0
+ml_backend\data\external\plantdoc_selected\Potato leaf late blight\train__late-blight-lesions-potato-leaf-miller-research-809_cec3f2c1.jpg,Potato___Late_blight,Potato___Early_blight,0.9488,0
+ml_backend\data\external\plantdoc_selected\Potato leaf late blight\train__late-blight-midwest_twitter_4142f295.jpg,Potato___Late_blight,Tomato___Late_blight,0.4222,0
+ml_backend\data\external\plantdoc_selected\Potato leaf late blight\train__Late-blight-on-leaf-email_145f525f.jpg,Potato___Late_blight,Potato___Early_blight,0.9866,0
+ml_backend\data\external\plantdoc_selected\Potato leaf late blight\train__late-blight-on-potato-leaf-550_946508ab.jpg,Potato___Late_blight,Tomato___Late_blight,0.6469,0
+ml_backend\data\external\plantdoc_selected\Potato leaf late blight\train__late-blight-potato_b929edf8.jpg,Potato___Late_blight,Tomato___Early_blight,0.5318,0
+ml_backend\data\external\plantdoc_selected\Potato leaf late blight\train__Late-blight_de6bfb89.jpg,Potato___Late_blight,Tomato___Late_blight,0.6468,0
+ml_backend\data\external\plantdoc_selected\Potato leaf late blight\train__late_146abf4b.jpg,Potato___Late_blight,Tomato___Late_blight,0.9329,0
+ml_backend\data\external\plantdoc_selected\Potato leaf late blight\train__late_blight_f24c7606.jpg,Potato___Late_blight,Tomato___Late_blight,0.6715,0
+ml_backend\data\external\plantdoc_selected\Potato leaf late blight\train__Late_blight_on_potato_leaf_3-58bcf5055f9b58af5c27bf74_a766fd38.jpg,Potato___Late_blight,Potato___Early_blight,0.7917,0
+ml_backend\data\external\plantdoc_selected\Potato leaf late blight\train__Late_blight_on_potato_leaf_3ad44c12.jpg,Potato___Late_blight,Tomato___Late_blight,0.7138,0
+ml_backend\data\external\plantdoc_selected\Potato leaf late blight\train__late_blight_potato_leaf_500_86f3a907.jpg,Potato___Late_blight,Tomato___Late_blight,0.5766,0
+ml_backend\data\external\plantdoc_selected\Potato leaf late blight\train__LateBlight02_cf4ffcd2.jpg,Potato___Late_blight,Tomato___Late_blight,0.8158,0
+ml_backend\data\external\plantdoc_selected\Potato leaf late blight\train__LateBlight03_0a48cc44.jpg,Potato___Late_blight,Tomato___Early_blight,0.7534,0
+ml_backend\data\external\plantdoc_selected\Potato leaf late blight\train__lateblight1.JPG_d3f960eb.jpg,Potato___Late_blight,Tomato___Late_blight,0.9479,0
+ml_backend\data\external\plantdoc_selected\Potato leaf late blight\train__LateBlight13_02ea4956.jpg,Potato___Late_blight,Tomato___Late_blight,0.9998,0
+ml_backend\data\external\plantdoc_selected\Potato leaf late blight\train__lateblight2.JPG_cd2a8f47.jpg,Potato___Late_blight,Tomato___Late_blight,0.6696,0
+ml_backend\data\external\plantdoc_selected\Potato leaf late blight\train__lateblight8_f401c7bb.jpg,Potato___Late_blight,Tomato___Late_blight,0.9772,0
+ml_backend\data\external\plantdoc_selected\Potato leaf late blight\train__Lateblight_3c386a60.jpg,Potato___Late_blight,Tomato___Early_blight,0.8232,0
+ml_backend\data\external\plantdoc_selected\Potato leaf late blight\train__LateBlightFig3new_de2056b8.jpg,Potato___Late_blight,Tomato___Early_blight,0.5096,0
+ml_backend\data\external\plantdoc_selected\Potato leaf late blight\train__lateblightleaf_18517682.jpg,Potato___Late_blight,Tomato___Late_blight,0.9802,0
+ml_backend\data\external\plantdoc_selected\Potato leaf late blight\train__lateblightlesions_1_f98ceae1.jpg,Potato___Late_blight,Tomato___Late_blight,0.7405,0
+ml_backend\data\external\plantdoc_selected\Potato leaf late blight\train__lb4_l_8d2f537b.jpg,Potato___Late_blight,Potato___Late_blight,0.9840,1
+ml_backend\data\external\plantdoc_selected\Potato leaf late blight\train__lb7_l_1de81e8d.jpg,Potato___Late_blight,Tomato___Late_blight,0.9161,0
+ml_backend\data\external\plantdoc_selected\Potato leaf late blight\train__LB_potato_leaf_topside_cf514bda.jpg,Potato___Late_blight,Potato___Early_blight,0.7851,0
+ml_backend\data\external\plantdoc_selected\Potato leaf late blight\train__phytophthora-infestans-late-blight-or-potato-blight-on-the-h_60521274.jpg,Potato___Late_blight,Tomato___Late_blight,0.8991,0
+ml_backend\data\external\plantdoc_selected\Potato leaf late blight\train__phytophthora-infestans-late-blight-or-potato-blight-on-the-h_b7709585.jpg,Potato___Late_blight,Tomato___Late_blight,0.9295,0
+ml_backend\data\external\plantdoc_selected\Potato leaf late blight\train__phytophthora-infestans-potato-blight-first-foliar-symptoms-o_20bd961a.jpg,Potato___Late_blight,Tomato___Early_blight,0.7170,0
+ml_backend\data\external\plantdoc_selected\Potato leaf late blight\train__potato-blight-phytophora-infestans-close-up-of-infected-leaf_37cff8e9.jpg,Potato___Late_blight,Potato___Early_blight,0.8978,0
+ml_backend\data\external\plantdoc_selected\Potato leaf late blight\train__Potato-late-blight-008_b9a0d785.jpg,Potato___Late_blight,Tomato___Late_blight,0.9851,0
+ml_backend\data\external\plantdoc_selected\Potato leaf late blight\train__Potato-Late-Blight-3-06202014.jpeg_5147dea2.jpg,Potato___Late_blight,Tomato___Late_blight,0.4464,0
+ml_backend\data\external\plantdoc_selected\Potato leaf late blight\train__Potato-late-blight-caused-by-Phytophthora-infestans_Q320_deccf69e.jpg,Potato___Late_blight,Tomato___Late_blight,0.7077,0
+ml_backend\data\external\plantdoc_selected\Potato leaf late blight\train__Potato-late-blight-in-field-trial-1_5e951cc7.jpg,Potato___Late_blight,Potato___Early_blight,0.5599,0
+ml_backend\data\external\plantdoc_selected\Potato leaf late blight\train__potato-late-blight-phytophthora-infestans-lesions-on-potato-_95c1d190.jpg,Potato___Late_blight,Tomato___Late_blight,0.5204,0
+ml_backend\data\external\plantdoc_selected\Potato leaf late blight\train__potato-late-blight-phytophthora-infestans-lesions-on-potato-_c59c57d4.jpg,Potato___Late_blight,Tomato___Early_blight,0.9180,0
+ml_backend\data\external\plantdoc_selected\Potato leaf late blight\train__potato-late-blight-phytophthora-infestans-necrotic-disease-l_47dace17.jpg,Potato___Late_blight,Corn_(maize)___Common_rust_,0.7203,0
+ml_backend\data\external\plantdoc_selected\Potato leaf late blight\train__potato-late-blight-phytophthora-infestans-necrotic-disease-l_653b8295.jpg,Potato___Late_blight,Tomato___Early_blight,0.7743,0
+ml_backend\data\external\plantdoc_selected\Potato leaf late blight\train__potato-late-blight-symptom-on-leaves-PGB5H9_7cd81bea.jpg,Potato___Late_blight,Tomato___Late_blight,0.8674,0
+ml_backend\data\external\plantdoc_selected\Potato leaf late blight\train__potato-late-blight-symptom-on-leaves-PGB5NJ_0404c532.jpg,Potato___Late_blight,Tomato___Early_blight,0.5712,0
+ml_backend\data\external\plantdoc_selected\Potato leaf late blight\train__potato-solanum-tuberosum-late-blight_58b39629.jpg,Potato___Late_blight,Tomato___Early_blight,0.4971,0
+ml_backend\data\external\plantdoc_selected\Potato leaf late blight\train__potato_late-blight_02_zoom_d315e6c0.jpg,Potato___Late_blight,Potato___Early_blight,0.7411,0
+ml_backend\data\external\plantdoc_selected\Potato leaf late blight\train__potato_late-blight_05_zoom_68b2a102.jpg,Potato___Late_blight,Tomato___Early_blight,0.6151,0
+ml_backend\data\external\plantdoc_selected\Potato leaf late blight\train__potato_late-blight_07_zoom_a2985775.jpg,Potato___Late_blight,Potato___Late_blight,0.8322,1
+ml_backend\data\external\plantdoc_selected\Potato leaf late blight\train__potato_late-blight_08_zoom_a2e14f00.jpg,Potato___Late_blight,Tomato___Late_blight,0.9491,0
+ml_backend\data\external\plantdoc_selected\Potato leaf late blight\train__potato_ocw_botrytis-lateblight_c68c4fb1.jpg,Potato___Late_blight,Tomato___Late_blight,0.9760,0
+ml_backend\data\external\plantdoc_selected\Potato leaf late blight\train__potato_ocw_lateblight-earlyblight_59d68523.jpg,Potato___Late_blight,Potato___Early_blight,0.7802,0
+ml_backend\data\external\plantdoc_selected\Potato leaf late blight\train__PotatoLateBlight2_87a6435a.jpg,Potato___Late_blight,Tomato___Early_blight,0.6862,0
+ml_backend\data\external\plantdoc_selected\Potato leaf late blight\train__potatolb_branchx500_a9785575.jpg,Potato___Late_blight,Tomato___healthy,0.5180,0
+ml_backend\data\external\plantdoc_selected\Potato leaf late blight\train__potatolb_symptoms_meg-cornell_300x225_34998922.jpg,Potato___Late_blight,Tomato___Early_blight,0.3946,0
+ml_backend\data\external\plantdoc_selected\Potato leaf late blight\train__potatolb_upper_leafcux1200_0a5152f8.jpg,Potato___Late_blight,Potato___Late_blight,0.7898,1
+ml_backend\data\external\plantdoc_selected\Potato leaf late blight\train__Symptom_potato_late_blight_7a032619.jpg,Potato___Late_blight,Potato___Early_blight,0.8167,0
+ml_backend\data\external\plantdoc_selected\Potato leaf late blight\train__White-mould-potato-blight_a6340e59.jpg,Potato___Late_blight,Tomato___Late_blight,0.8132,0
+ml_backend\data\external\plantdoc_selected\Potato leaf late blight\train__wur-late-blight-in-potato-809_7fd4b223.jpg,Potato___Late_blight,Tomato___Early_blight,0.5298,0

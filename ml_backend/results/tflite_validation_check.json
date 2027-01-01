@@ -1,0 +1,18 @@
+{
+  "keras_accuracy": 0.952247191011236,
+  "mobilenet_frozen_dynamic.tflite": {
+    "accuracy": 0.9452247191011236,
+    "same_as_keras": 0.9796348314606742,
+    "size_mb": 2.549048
+  },
+  "mobilenet_frozen_float16.tflite": {
+    "accuracy": 0.9543539325842697,
+    "same_as_keras": 0.9978932584269663,
+    "size_mb": 4.544632
+  },
+  "mobilenet_frozen_float32.tflite": {
+    "accuracy": 0.952247191011236,
+    "same_as_keras": 1.0,
+    "size_mb": 8.941384
+  }
+}
