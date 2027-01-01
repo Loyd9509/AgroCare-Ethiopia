@@ -1,4 +1,6 @@
 import 'package:flutter/material.dart';
+import 'package:supabase_flutter/supabase_flutter.dart';
+
 import 'home_screen.dart';
 
 class LoginScreen extends StatefulWidget {
@@ -13,6 +15,9 @@ class _LoginScreenState extends State<LoginScreen> {
   final _passwordController = TextEditingController();
 
   bool _isPasswordVisible = false;
+  bool _isLoading = false;
+
+  final supabase = Supabase.instance.client;
 
   @override
   void dispose() {
@@ -21,12 +26,91 @@ class _LoginScreenState extends State<LoginScreen> {
     super.dispose();
   }
 
+  void _showMessage(String message) {
+    ScaffoldMessenger.of(context)
+        .showSnackBar(SnackBar(content: Text(message)));
+  }
+
+  Future<void> _login() async {
+    final email = _emailController.text.trim();
+    final password = _passwordController.text;
+
+    if (email.isEmpty || password.isEmpty) {
+      _showMessage('Please enter your email and password.');
+      return;
+    }
+
+    setState(() => _isLoading = true);
+
+    try {
+      await supabase.auth.signInWithPassword(email: email, password: password);
+
+      if (!mounted) return;
+
+      Navigator.pushReplacement(
+        context,
+        MaterialPageRoute(builder: (_) => const HomeScreen()),
+      );
+    } on AuthException catch (error) {
+      _showMessage(error.message);
+    } catch (error) {
+      _showMessage('Login failed. Please try again.');
+    } finally {
+      if (mounted) {
+        setState(() => _isLoading = false);
+      }
+    }
+  }
+
+  Future<void> _register() async {
+    final email = _emailController.text.trim();
+    final password = _passwordController.text;
+
+    if (email.isEmpty || password.isEmpty) {
+      _showMessage('Please enter your email and password.');
+      return;
+    }
+
+    if (password.length < 6) {
+      _showMessage('Password must contain at least 6 characters.');
+      return;
+    }
+
+    setState(() => _isLoading = true);
+
+    try {
+      final response = await supabase.auth.signUp(
+        email: email,
+        password: password,
+      );
+
+      if (!mounted) return;
+
+      if (response.session != null) {
+        Navigator.pushReplacement(
+          context,
+          MaterialPageRoute(builder: (_) => const HomeScreen()),
+        );
+      } else {
+        _showMessage(
+          'Account created! Check your email to confirm your account, then log in.',
+        );
+      }
+    } on AuthException catch (error) {
+      _showMessage(error.message);
+    } catch (error) {
+      _showMessage('Registration failed. Please try again.');
+    } finally {
+      if (mounted) {
+        setState(() => _isLoading = false);
+      }
+    }
+  }
+
   void _continueAsGuest() {
     Navigator.pushReplacement(
       context,
-      MaterialPageRoute(
-        builder: (context) => const HomeScreen(),
-      ),
+      MaterialPageRoute(builder: (_) => const HomeScreen()),
     );
   }
 
@@ -34,31 +118,20 @@ class _LoginScreenState extends State<LoginScreen> {
   Widget build(BuildContext context) {
     return Scaffold(
       backgroundColor: const Color(0xFFF5F8F2),
-
       appBar: AppBar(
         backgroundColor: const Color(0xFF287A3D),
         foregroundColor: Colors.white,
         title: const Text('AgroCare'),
         centerTitle: true,
       ),
-
       body: SingleChildScrollView(
         padding: const EdgeInsets.all(24),
-
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
-
             const SizedBox(height: 25),
-
-            const Icon(
-              Icons.agriculture,
-              size: 75,
-              color: Color(0xFF287A3D),
-            ),
-
+            const Icon(Icons.agriculture, size: 75, color: Color(0xFF287A3D)),
             const SizedBox(height: 15),
-
             const Text(
               'Welcome to AgroCare!',
               textAlign: TextAlign.center,
@@ -68,30 +141,18 @@ class _LoginScreenState extends State<LoginScreen> {
                 color: Color(0xFF287A3D),
               ),
             ),
-
             const SizedBox(height: 8),
-
             const Text(
               'Your crops deserve the best care.',
               textAlign: TextAlign.center,
-              style: TextStyle(
-                fontSize: 15,
-                color: Colors.black54,
-              ),
+              style: TextStyle(fontSize: 15, color: Colors.black54),
             ),
-
             const SizedBox(height: 35),
-
             const Text(
               'Login to your account',
-              style: TextStyle(
-                fontSize: 20,
-                fontWeight: FontWeight.bold,
-              ),
+              style: TextStyle(fontSize: 20, fontWeight: FontWeight.bold),
             ),
-
             const SizedBox(height: 20),
-
             TextField(
               controller: _emailController,
               keyboardType: TextInputType.emailAddress,
@@ -105,9 +166,7 @@ class _LoginScreenState extends State<LoginScreen> {
                 fillColor: Colors.white,
               ),
             ),
-
             const SizedBox(height: 18),
-
             TextField(
               controller: _passwordController,
               obscureText: !_isPasswordVisible,
@@ -133,19 +192,9 @@ class _LoginScreenState extends State<LoginScreen> {
                 fillColor: Colors.white,
               ),
             ),
-
             const SizedBox(height: 25),
-
             ElevatedButton(
-              onPressed: () {
-                ScaffoldMessenger.of(context).showSnackBar(
-                  const SnackBar(
-                    content: Text(
-                      'Login will be connected to the backend later.',
-                    ),
-                  ),
-                );
-              },
+              onPressed: _isLoading ? null : _login,
               style: ElevatedButton.styleFrom(
                 backgroundColor: const Color(0xFF287A3D),
                 foregroundColor: Colors.white,
@@ -154,30 +203,17 @@ class _LoginScreenState extends State<LoginScreen> {
                   borderRadius: BorderRadius.circular(12),
                 ),
               ),
-              child: const Text(
-                'Login',
-                style: TextStyle(fontSize: 17),
-              ),
+              child: _isLoading
+                  ? const CircularProgressIndicator(color: Colors.white)
+                  : const Text('Login', style: TextStyle(fontSize: 17)),
             ),
-
             const SizedBox(height: 15),
-
             OutlinedButton(
-              onPressed: () {
-                ScaffoldMessenger.of(context).showSnackBar(
-                  const SnackBar(
-                    content: Text(
-                      'Account registration will be added next.',
-                    ),
-                  ),
-                );
-              },
+              onPressed: _isLoading ? null : _register,
               style: OutlinedButton.styleFrom(
                 foregroundColor: const Color(0xFF287A3D),
                 padding: const EdgeInsets.symmetric(vertical: 16),
-                side: const BorderSide(
-                  color: Color(0xFF287A3D),
-                ),
+                side: const BorderSide(color: Color(0xFF287A3D)),
                 shape: RoundedRectangleBorder(
                   borderRadius: BorderRadius.circular(12),
                 ),
@@ -187,9 +223,7 @@ class _LoginScreenState extends State<LoginScreen> {
                 style: TextStyle(fontSize: 17),
               ),
             ),
-
             const SizedBox(height: 20),
-
             const Row(
               children: [
                 Expanded(child: Divider()),
@@ -200,9 +234,7 @@ class _LoginScreenState extends State<LoginScreen> {
                 Expanded(child: Divider()),
               ],
             ),
-
             const SizedBox(height: 20),
-
             TextButton(
               onPressed: _continueAsGuest,
               child: const Text(
