@@ -1,62 +1,86 @@
+
 import 'package:flutter/services.dart';
 import 'package:flutter_litert/flutter_litert.dart';
 import 'package:image/image.dart' as img;
 
-/// The three crops. The values match the start of the names in labels.txt.
 enum Crop {
   tomato('Tomato___'),
   maize('Corn_(maize)___'),
   potato('Potato___');
 
   const Crop(this.labelPrefix);
+
   final String labelPrefix;
+
+  String get displayName {
+    switch (this) {
+      case Crop.tomato:
+        return 'Tomato';
+      case Crop.maize:
+        return 'Maize';
+      case Crop.potato:
+        return 'Potato';
+    }
+  }
 }
 
-/// The answer that goes back to the diagnosis screen.
 class Diagnosis {
-  const Diagnosis(this.label, this.confidence);
+  const Diagnosis({
+    required this.label,
+    required this.confidence,
+    required this.predictedCrop,
+    required this.isCropMismatch,
+  });
 
   final String label;
-  final double confidence; // from 0.0 to 1.0
+  final double confidence;
+  final String predictedCrop;
+  final bool isCropMismatch;
 
-  /// Below this, the app should ask for a new photo.
   bool get isConfident => confidence >= 0.7;
 }
 
 class DiseaseClassifier {
   static const String _modelPath =
       'assets/models/mobilenet_frozen_float16.tflite';
+
   static const String _labelsPath = 'assets/models/labels.txt';
+
   static const int _size = 224;
 
   Interpreter? _interpreter;
   List<String> _labels = [];
 
-  /// Call this once before classify().
   Future<void> load() async {
     final text = await rootBundle.loadString(_labelsPath);
+
     _labels = text
         .split('\n')
         .map((line) => line.trim())
         .where((line) => line.isNotEmpty)
         .toList();
+
     _interpreter = await Interpreter.fromAsset(_modelPath);
   }
 
-  /// Takes the bytes of a photo and the crop that the farmer selected.
-  Diagnosis classify(Uint8List photoBytes, Crop crop) {
+  Diagnosis classify(
+    Uint8List photoBytes,
+    Crop selectedCrop,
+  ) {
     final interpreter = _interpreter;
+
     if (interpreter == null) {
       throw StateError('Call load() before classify().');
     }
 
-    // 1. Read the photo
     final decoded = img.decodeImage(photoBytes);
+
     if (decoded == null) {
-      throw const FormatException('This file is not a readable image.');
+      throw const FormatException(
+        'This file is not a readable image.',
+      );
     }
 
-    // 2. Turn it the right way up, then resize to 224 x 224
     final resized = img.copyResize(
       img
           .bakeOrientation(decoded)
@@ -66,31 +90,64 @@ class DiseaseClassifier {
       interpolation: img.Interpolation.linear,
     );
 
-    // 3. Make the input: 1 image, 224 rows, 224 columns, 3 colours.
-    // Values stay from 0 to 255 because the model rescales them itself.
     final input = [
       List.generate(
         _size,
         (y) => List.generate(_size, (x) {
           final pixel = resized.getPixel(x, y);
-          return [pixel.r.toDouble(), pixel.g.toDouble(), pixel.b.toDouble()];
+
+          return [
+            pixel.r.toDouble(),
+            pixel.g.toDouble(),
+            pixel.b.toDouble(),
+          ];
         }),
       ),
     ];
 
-    // 4. Run the model. It fills in one score for each class.
-    final output = [List<double>.filled(_labels.length, 0)];
+    final output = [
+      List<double>.filled(_labels.length, 0),
+    ];
+
     interpreter.run(input, output);
+
     final scores = output.first;
 
-    // 5. Keep the highest score among the selected crop's classes
+    // Find the highest prediction across all crops.
     var best = -1;
+
     for (var i = 0; i < _labels.length; i++) {
-      if (!_labels[i].startsWith(crop.labelPrefix)) continue;
-      if (best == -1 || scores[i] > scores[best]) best = i;
+      if (best == -1 || scores[i] > scores[best]) {
+        best = i;
+      }
     }
 
-    return Diagnosis(_labels[best], scores[best]);
+    if (best == -1) {
+      throw StateError('No disease labels were found.');
+    }
+
+    final predictedLabel = _labels[best];
+
+    String? predictedCrop;
+
+    for (final crop in Crop.values) {
+      if (predictedLabel.startsWith(crop.labelPrefix)) {
+        predictedCrop = crop.displayName;
+        break;
+      }
+    }
+
+    if (predictedCrop == null) {
+      throw StateError('Could not identify the predicted crop.');
+    }
+
+    return Diagnosis(
+      label: predictedLabel,
+      confidence: scores[best],
+      predictedCrop: predictedCrop,
+      isCropMismatch:
+          predictedCrop != selectedCrop.displayName,
+    );
   }
 
   void close() {
