@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
+import '../l10n/app_localizations.dart';
 import 'home_screen.dart';
+import 'admin_reports_screen.dart';
 
 class LoginScreen extends StatefulWidget {
   const LoginScreen({super.key});
@@ -21,6 +23,39 @@ class _LoginScreenState extends State<LoginScreen> {
     super.dispose();
   }
 
+  void _login() {
+    final l10n = AppLocalizations.of(context)!;
+    final email = _emailController.text.trim();
+    final password = _passwordController.text.trim();
+
+    if (email.isEmpty || password.isEmpty) {
+      ScaffoldMessenger.of(context).showSnackBar(
+        SnackBar(
+          content: Text(l10n.enterCredentials),
+        ),
+      );
+      return;
+    }
+
+    // Temporary demonstration credentials.
+    if (email == 'admin@agrocare.com' &&
+        password == 'Admin123') {
+      Navigator.pushReplacement(
+        context,
+        MaterialPageRoute(
+          builder: (context) => const AdminReportsScreen(),
+        ),
+      );
+    } else {
+      Navigator.pushReplacement(
+        context,
+        MaterialPageRoute(
+          builder: (context) => const HomeScreen(),
+        ),
+      );
+    }
+  }
+
   void _continueAsGuest() {
     Navigator.pushReplacement(
       context,
@@ -32,49 +67,48 @@ class _LoginScreenState extends State<LoginScreen> {
 
   @override
   Widget build(BuildContext context) {
+    const green = Color(0xFF287A3D);
+    final l10n = AppLocalizations.of(context)!;
+
     return Scaffold(
       backgroundColor: const Color(0xFFF5F8F2),
-
       appBar: AppBar(
-        backgroundColor: const Color(0xFF287A3D),
+        backgroundColor: green,
         foregroundColor: Colors.white,
         title: const Text('AgroCare'),
         centerTitle: true,
       ),
-
       body: SingleChildScrollView(
         padding: const EdgeInsets.all(24),
-
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
-
             const SizedBox(height: 25),
 
             const Icon(
               Icons.agriculture,
               size: 75,
-              color: Color(0xFF287A3D),
+              color: green,
             ),
 
             const SizedBox(height: 15),
 
-            const Text(
-              'Welcome to AgroCare!',
+            Text(
+              l10n.welcomeLogin,
               textAlign: TextAlign.center,
-              style: TextStyle(
+              style: const TextStyle(
                 fontSize: 25,
                 fontWeight: FontWeight.bold,
-                color: Color(0xFF287A3D),
+                color: green,
               ),
             ),
 
             const SizedBox(height: 8),
 
-            const Text(
-              'Your crops deserve the best care.',
+            Text(
+              l10n.loginTagline,
               textAlign: TextAlign.center,
-              style: TextStyle(
+              style: const TextStyle(
                 fontSize: 15,
                 color: Colors.black54,
               ),
@@ -82,9 +116,9 @@ class _LoginScreenState extends State<LoginScreen> {
 
             const SizedBox(height: 35),
 
-            const Text(
-              'Login to your account',
-              style: TextStyle(
+            Text(
+              l10n.loginTitle,
+              style: const TextStyle(
                 fontSize: 20,
                 fontWeight: FontWeight.bold,
               ),
@@ -96,7 +130,7 @@ class _LoginScreenState extends State<LoginScreen> {
               controller: _emailController,
               keyboardType: TextInputType.emailAddress,
               decoration: InputDecoration(
-                labelText: 'Email address',
+                labelText: l10n.emailAddress,
                 prefixIcon: const Icon(Icons.email_outlined),
                 border: OutlineInputBorder(
                   borderRadius: BorderRadius.circular(12),
@@ -112,7 +146,7 @@ class _LoginScreenState extends State<LoginScreen> {
               controller: _passwordController,
               obscureText: !_isPasswordVisible,
               decoration: InputDecoration(
-                labelText: 'Password',
+                labelText: l10n.password,
                 prefixIcon: const Icon(Icons.lock_outline),
                 suffixIcon: IconButton(
                   icon: Icon(
@@ -137,67 +171,31 @@ class _LoginScreenState extends State<LoginScreen> {
             const SizedBox(height: 25),
 
             ElevatedButton(
-              onPressed: () {
-                ScaffoldMessenger.of(context).showSnackBar(
-                  const SnackBar(
-                    content: Text(
-                      'Login will be connected to the backend later.',
-                    ),
-                  ),
-                );
-              },
+              onPressed: _login,
               style: ElevatedButton.styleFrom(
-                backgroundColor: const Color(0xFF287A3D),
+                backgroundColor: green,
                 foregroundColor: Colors.white,
                 padding: const EdgeInsets.symmetric(vertical: 16),
                 shape: RoundedRectangleBorder(
                   borderRadius: BorderRadius.circular(12),
                 ),
               ),
-              child: const Text(
-                'Login',
-                style: TextStyle(fontSize: 17),
-              ),
-            ),
-
-            const SizedBox(height: 15),
-
-            OutlinedButton(
-              onPressed: () {
-                ScaffoldMessenger.of(context).showSnackBar(
-                  const SnackBar(
-                    content: Text(
-                      'Account registration will be added next.',
-                    ),
-                  ),
-                );
-              },
-              style: OutlinedButton.styleFrom(
-                foregroundColor: const Color(0xFF287A3D),
-                padding: const EdgeInsets.symmetric(vertical: 16),
-                side: const BorderSide(
-                  color: Color(0xFF287A3D),
-                ),
-                shape: RoundedRectangleBorder(
-                  borderRadius: BorderRadius.circular(12),
-                ),
-              ),
-              child: const Text(
-                'Create Account',
-                style: TextStyle(fontSize: 17),
+              child: Text(
+                l10n.login,
+                style: const TextStyle(fontSize: 17),
               ),
             ),
 
             const SizedBox(height: 20),
 
-            const Row(
+            Row(
               children: [
-                Expanded(child: Divider()),
+                const Expanded(child: Divider()),
                 Padding(
-                  padding: EdgeInsets.symmetric(horizontal: 12),
-                  child: Text('OR'),
+                  padding: const EdgeInsets.symmetric(horizontal: 12),
+                  child: Text(l10n.or),
                 ),
-                Expanded(child: Divider()),
+                const Expanded(child: Divider()),
               ],
             ),
 
@@ -205,10 +203,10 @@ class _LoginScreenState extends State<LoginScreen> {
 
             TextButton(
               onPressed: _continueAsGuest,
-              child: const Text(
-                'Continue as Guest',
-                style: TextStyle(
-                  color: Color(0xFF287A3D),
+              child: Text(
+                l10n.continueAsGuest,
+                style: const TextStyle(
+                  color: green,
                   fontSize: 16,
                   fontWeight: FontWeight.bold,
                 ),
