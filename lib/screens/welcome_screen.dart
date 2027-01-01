@@ -1,11 +1,20 @@
 import 'package:flutter/material.dart';
+import '../l10n/app_localizations.dart';
 import 'login_screen.dart';
 
 class WelcomeScreen extends StatelessWidget {
-  const WelcomeScreen({super.key});
+  final Future<void> Function(Locale) onLanguageChanged;
+
+  const WelcomeScreen({
+    super.key,
+    required this.onLanguageChanged,
+  });
 
   @override
   Widget build(BuildContext context) {
+    final l10n = AppLocalizations.of(context)!;
+    final currentLocale = Localizations.localeOf(context);
+
     return Scaffold(
       backgroundColor: const Color(0xFFF5F8F2),
 
@@ -14,8 +23,31 @@ class WelcomeScreen extends StatelessWidget {
           padding: const EdgeInsets.all(25),
 
           child: Column(
-            mainAxisAlignment: MainAxisAlignment.center,
             children: [
+
+              Align(
+                alignment: Alignment.centerRight,
+                child: DropdownButton<Locale>(
+                  value: currentLocale,
+                  underline: const SizedBox(),
+                  icon: const Icon(Icons.language),
+                  items: [
+                    DropdownMenuItem(
+                      value: const Locale('en'),
+                      child: Text(l10n.english),
+                    ),
+                    DropdownMenuItem(
+                      value: const Locale('am'),
+                      child: Text(l10n.amharic),
+                    ),
+                  ],
+                  onChanged: (locale) {
+                    if (locale != null) {
+                      onLanguageChanged(locale);
+                    }
+                  },
+                ),
+              ),
 
               const Spacer(),
 
@@ -27,9 +59,9 @@ class WelcomeScreen extends StatelessWidget {
 
               const SizedBox(height: 25),
 
-              const Text(
-                'AgroCare',
-                style: TextStyle(
+              Text(
+                l10n.appName,
+                style: const TextStyle(
                   fontSize: 38,
                   fontWeight: FontWeight.bold,
                   color: Color(0xFF287A3D),
@@ -38,10 +70,10 @@ class WelcomeScreen extends StatelessWidget {
 
               const SizedBox(height: 12),
 
-              const Text(
-                'Smart Farming, Healthier Crops!',
+              Text(
+                l10n.tagline,
                 textAlign: TextAlign.center,
-                style: TextStyle(
+                style: const TextStyle(
                   fontSize: 19,
                   fontWeight: FontWeight.w500,
                 ),
@@ -49,11 +81,10 @@ class WelcomeScreen extends StatelessWidget {
 
               const SizedBox(height: 15),
 
-              const Text(
-                'Identify crop diseases, discover treatments, '
-                'and get reliable farming advice — even offline.',
+              Text(
+                l10n.description,
                 textAlign: TextAlign.center,
-                style: TextStyle(
+                style: const TextStyle(
                   fontSize: 16,
                   color: Colors.black54,
                   height: 1.5,
@@ -81,9 +112,9 @@ class WelcomeScreen extends StatelessWidget {
                       borderRadius: BorderRadius.circular(14),
                     ),
                   ),
-                  child: const Text(
-                    'Get Started',
-                    style: TextStyle(
+                  child: Text(
+                    l10n.getStarted,
+                    style: const TextStyle(
                       fontSize: 18,
                       fontWeight: FontWeight.bold,
                     ),
@@ -93,9 +124,9 @@ class WelcomeScreen extends StatelessWidget {
 
               const SizedBox(height: 20),
 
-              const Text(
-                'Growing a healthier future together 🌱',
-                style: TextStyle(
+              Text(
+                l10n.welcomeFooter,
+                style: const TextStyle(
                   color: Colors.black45,
                   fontSize: 13,
                 ),
