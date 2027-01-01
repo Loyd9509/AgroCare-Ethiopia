@@ -1,17 +1,54 @@
-import 'package:flutter/material.dart';
-<<<<<<< HEAD
+﻿import 'package:flutter/material.dart';
 
+import '../l10n/app_localizations.dart';
+import '../services/auth_service.dart';
 import 'crop_selection_screen.dart';
 import 'history_screen.dart';
-=======
-import '../l10n/app_localizations.dart';
-import 'crop_selection_screen.dart';
 import 'report_issue_screen.dart';
 import 'my_reports_screen.dart';
->>>>>>> origin/feature/simera-frontend
+import 'login_screen.dart';
 
-class HomeScreen extends StatelessWidget {
+class HomeScreen extends StatefulWidget {
   const HomeScreen({super.key});
+
+  @override
+  State<HomeScreen> createState() => _HomeScreenState();
+}
+
+class _HomeScreenState extends State<HomeScreen> {
+  final AuthService _authService = AuthService();
+
+  Future<void> _logout() async {
+    final confirm = await showDialog<bool>(
+      context: context,
+      builder: (dialogContext) => AlertDialog(
+        title: const Text('Log out?'),
+        content: const Text('Are you sure you want to log out?'),
+        actions: [
+          TextButton(
+            onPressed: () => Navigator.pop(dialogContext, false),
+            child: const Text('Cancel'),
+          ),
+          ElevatedButton(
+            onPressed: () => Navigator.pop(dialogContext, true),
+            child: const Text('Log out'),
+          ),
+        ],
+      ),
+    );
+
+    if (confirm != true) return;
+
+    await _authService.logout();
+
+    if (!mounted) return;
+
+    Navigator.pushAndRemoveUntil(
+      context,
+      MaterialPageRoute(builder: (_) => const LoginScreen()),
+      (route) => false,
+    );
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -22,43 +59,49 @@ class HomeScreen extends StatelessWidget {
       appBar: AppBar(
         title: const Text(
           'AgroCare',
-          style: TextStyle(fontWeight: FontWeight.bold, color: Colors.white),
+          style: TextStyle(
+            fontWeight: FontWeight.bold,
+            color: Colors.white,
+          ),
         ),
         backgroundColor: const Color(0xFF287A3D),
         centerTitle: false,
+        actions: [
+          IconButton(
+            tooltip: 'Log out',
+            onPressed: _logout,
+            icon: const Icon(Icons.logout, color: Colors.white),
+          ),
+        ],
       ),
       body: SingleChildScrollView(
         padding: const EdgeInsets.all(20),
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-<<<<<<< HEAD
-            const Text(
-              'Welcome, Farmer!',
-              style: TextStyle(fontSize: 26, fontWeight: FontWeight.bold),
-=======
-            Text(
-              l10n.welcomeFarmer,
-              style: const TextStyle(
-                fontSize: 26,
-                fontWeight: FontWeight.bold,
-              ),
->>>>>>> origin/feature/simera-frontend
+            FutureBuilder<Map<String, dynamic>?>(
+              future: _authService.getCurrentUser(),
+              builder: (context, snapshot) {
+                final name = snapshot.data?['name'] as String?;
+
+                return Text(
+                  name == null || name.isEmpty
+                      ? l10n.welcomeFarmer
+                      : 'Welcome, $name!',
+                  style: const TextStyle(
+                    fontSize: 26,
+                    fontWeight: FontWeight.bold,
+                  ),
+                );
+              },
             ),
             const SizedBox(height: 8),
-<<<<<<< HEAD
-            const Text(
-              'Your smart farming companion.',
-              style: TextStyle(fontSize: 16, color: Colors.black54),
-=======
-
             Text(
               l10n.smartFarmingCompanion,
               style: const TextStyle(
                 fontSize: 16,
                 color: Colors.black54,
               ),
->>>>>>> origin/feature/simera-frontend
             ),
             const SizedBox(height: 25),
             Container(
@@ -68,25 +111,11 @@ class HomeScreen extends StatelessWidget {
                 color: const Color(0xFF287A3D),
                 borderRadius: BorderRadius.circular(18),
               ),
-<<<<<<< HEAD
-              child: const Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
-                  Icon(Icons.eco, color: Colors.white, size: 42),
-                  SizedBox(height: 15),
-=======
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  const Icon(
-                    Icons.eco,
-                    color: Colors.white,
-                    size: 42,
-                  ),
-
+                  const Icon(Icons.eco, color: Colors.white, size: 42),
                   const SizedBox(height: 15),
-
->>>>>>> origin/feature/simera-frontend
                   Text(
                     l10n.keepCropsHealthy,
                     style: const TextStyle(
@@ -95,78 +124,52 @@ class HomeScreen extends StatelessWidget {
                       fontWeight: FontWeight.bold,
                     ),
                   ),
-<<<<<<< HEAD
-                  SizedBox(height: 8),
-                  Text(
-                    'Identify crop diseases and get helpful farming advice.',
-                    style: TextStyle(fontSize: 15, color: Colors.white),
-=======
-
                   const SizedBox(height: 8),
-
                   Text(
                     l10n.identifyCropDiseases,
                     style: const TextStyle(
                       fontSize: 15,
                       color: Colors.white,
                     ),
->>>>>>> origin/feature/simera-frontend
                   ),
                 ],
               ),
             ),
             const SizedBox(height: 30),
-<<<<<<< HEAD
-            const Text(
-              'Explore AgroCare',
-              style: TextStyle(fontSize: 21, fontWeight: FontWeight.bold),
-=======
-
             Text(
               l10n.exploreAgroCare,
               style: const TextStyle(
                 fontSize: 21,
                 fontWeight: FontWeight.bold,
               ),
->>>>>>> origin/feature/simera-frontend
             ),
             const SizedBox(height: 15),
             _featureCard(
-<<<<<<< HEAD
-              Icons.history,
-              'Diagnosis History',
-              'See your previous diagnoses.',
+              Icons.grass,
+              l10n.selectYourCrop,
+              l10n.chooseCropToExamine,
               onTap: () {
                 Navigator.push(
                   context,
                   MaterialPageRoute(
-                    builder: (context) => const HistoryScreen(),
+                    builder: (_) => const CropSelectionScreen(),
                   ),
                 );
               },
             ),
             _featureCard(
-              Icons.grass,
-              'Select Your Crop',
-              'Choose the crop you want to examine.',
-=======
-              Icons.grass,
-              l10n.selectYourCrop,
-              l10n.chooseCropToExamine,
->>>>>>> origin/feature/simera-frontend
+              Icons.history,
+              l10n.myReports,
+              l10n.viewSubmittedReports,
               onTap: () {
                 Navigator.push(
                   context,
                   MaterialPageRoute(
-                    builder: (context) => const CropSelectionScreen(),
+                    builder: (_) => const HistoryScreen(),
                   ),
                 );
               },
             ),
-<<<<<<< HEAD
-=======
-
->>>>>>> origin/feature/simera-frontend
             _featureCard(
               Icons.camera_alt,
               l10n.detectCropDisease,
@@ -177,7 +180,6 @@ class HomeScreen extends StatelessWidget {
               l10n.cropHealth,
               l10n.maintainHealthyCrops,
             ),
-
             _featureCard(
               Icons.report_problem,
               l10n.reportNewIssue,
@@ -186,12 +188,11 @@ class HomeScreen extends StatelessWidget {
                 Navigator.push(
                   context,
                   MaterialPageRoute(
-                    builder: (context) => const ReportIssueScreen(),
+                    builder: (_) => const ReportIssueScreen(),
                   ),
                 );
               },
             ),
-
             _featureCard(
               Icons.assignment_outlined,
               l10n.myReports,
@@ -200,7 +201,7 @@ class HomeScreen extends StatelessWidget {
                 Navigator.push(
                   context,
                   MaterialPageRoute(
-                    builder: (context) => const MyReportsScreen(),
+                    builder: (_) => const MyReportsScreen(),
                   ),
                 );
               },
@@ -222,13 +223,17 @@ class HomeScreen extends StatelessWidget {
       elevation: 2,
       child: ListTile(
         onTap: onTap,
-        leading: Icon(icon, color: const Color(0xFF287A3D), size: 32),
-        title: Text(title, style: const TextStyle(fontWeight: FontWeight.bold)),
-        subtitle: Text(subtitle),
-        trailing: const Icon(
-          Icons.arrow_forward_ios,
-          size: 16,
+        leading: Icon(
+          icon,
+          color: const Color(0xFF287A3D),
+          size: 32,
         ),
+        title: Text(
+          title,
+          style: const TextStyle(fontWeight: FontWeight.bold),
+        ),
+        subtitle: Text(subtitle),
+        trailing: const Icon(Icons.arrow_forward_ios, size: 16),
       ),
     );
   }

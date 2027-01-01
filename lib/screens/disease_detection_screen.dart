@@ -1,4 +1,4 @@
-import 'dart:io';
+﻿import 'dart:io';
 
 import 'package:flutter/material.dart';
 import 'package:image_picker/image_picker.dart';
@@ -73,12 +73,12 @@ class _DiseaseDetectionScreenState extends State<DiseaseDetectionScreen> {
     debugPrint('SAVE CHECK: label=${diagnosis.label}, '
         'confidence=${diagnosis.confidence}, '
         'mismatch=${diagnosis.isCropMismatch}, '
-        'loggedIn=${_diagnosisService.isLoggedIn}');
+        'loggedIn=${await _diagnosisService.isLoggedIn}');
 
     // Do not save uncertain results.
     if (!_diagnosisService.canSave(diagnosis)) return;
 
-    if (!_diagnosisService.isLoggedIn) {
+    if (!await _diagnosisService.isLoggedIn) {
       messenger.showSnackBar(
         const SnackBar(content: Text('Log in to save your results.')),
       );
@@ -333,3 +333,4 @@ class _DiseaseDetectionScreenState extends State<DiseaseDetectionScreen> {
     );
   }
 }
+

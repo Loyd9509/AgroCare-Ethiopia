@@ -1,13 +1,69 @@
-import 'dart:math';
+﻿import 'dart:math';
 
-import 'package:supabase_flutter/supabase_flutter.dart';
+import 'package:path/path.dart';
+import 'package:sqflite/sqflite.dart';
+import 'package:shared_preferences/shared_preferences.dart';
 
 import 'disease_classifier.dart';
 
 class DiagnosisService {
-  final SupabaseClient _client = Supabase.instance.client;
+  static Database? _database;
 
-  // Model label -> slug in the diseases table.
+  Future<Database> get database async {
+    if (_database != null) return _database!;
+
+    final dbPath = await getDatabasesPath();
+
+    _database = await openDatabase(
+      join(dbPath, 'agrocare.db'),
+      version: 3,
+      onCreate: (db, version) async {
+        await db.execute('''
+          CREATE TABLE diagnoses (
+            id TEXT PRIMARY KEY,
+            user_id TEXT,
+            crop_name TEXT NOT NULL,
+            disease_name TEXT NOT NULL,
+            predicted_label TEXT NOT NULL,
+            confidence REAL NOT NULL,
+            created_at TEXT NOT NULL
+          )
+        ''');
+
+        await db.execute('''
+          CREATE TABLE users (
+            id TEXT PRIMARY KEY,
+            name TEXT NOT NULL,
+            email TEXT NOT NULL COLLATE NOCASE UNIQUE,
+            password_hash TEXT NOT NULL,
+            password_salt TEXT NOT NULL,
+            created_at TEXT NOT NULL
+          )
+        ''');
+      },
+      onUpgrade: (db, oldVersion, newVersion) async {
+        if (oldVersion < 2) {
+          await db.execute('''
+            CREATE TABLE users (
+              id TEXT PRIMARY KEY,
+              name TEXT NOT NULL,
+              email TEXT NOT NULL COLLATE NOCASE UNIQUE,
+              password_hash TEXT NOT NULL,
+              password_salt TEXT NOT NULL,
+              created_at TEXT NOT NULL
+            )
+          ''');
+        }
+
+        if (oldVersion < 3) {
+          await db.execute('ALTER TABLE diagnoses ADD COLUMN user_id TEXT');
+        }
+      },
+    );
+
+    return _database!;
+  }
+
   static const Map<String, String> _slugs = {
     'Tomato___Early_blight': 'tomato-early-blight',
     'Tomato___Late_blight': 'tomato-late-blight',
@@ -21,57 +77,86 @@ class DiagnosisService {
     'Potato___healthy': 'potato-healthy',
   };
 
-  bool get isLoggedIn => _client.auth.currentUser != null;
+  Future<bool> get isLoggedIn async {
+    final prefs = await SharedPreferences.getInstance();
+    return prefs.containsKey('currentUserId');
+  }
 
   bool canSave(Diagnosis diagnosis) =>
       !diagnosis.isCropMismatch &&
       diagnosis.isConfident &&
       _slugs.containsKey(diagnosis.label);
 
-  // Create one ID per analysis, and reuse it when retrying.
   static String newId() {
     final random = Random.secure();
     final bytes = List<int>.generate(16, (_) => random.nextInt(256));
+
     bytes[6] = (bytes[6] & 0x0f) | 0x40;
     bytes[8] = (bytes[8] & 0x3f) | 0x80;
+
     final hex = bytes.map((b) => b.toRadixString(16).padLeft(2, '0')).join();
+
     return '${hex.substring(0, 8)}-${hex.substring(8, 12)}-'
         '${hex.substring(12, 16)}-${hex.substring(16, 20)}-'
         '${hex.substring(20)}';
   }
 
-  Future<void> save({required String id, required Diagnosis diagnosis}) async {
-    final user = _client.auth.currentUser;
+  String _cropName(String label) {
+    if (label.startsWith('Tomato')) return 'Tomato';
+    if (label.startsWith('Corn')) return 'Maize';
+    if (label.startsWith('Potato')) return 'Potato';
+    return 'Unknown';
+  }
 
-    if (user == null) {
-      throw StateError('Please log in to save your diagnosis.');
-    }
+  String _diseaseName(String label) {
+    return label.split('___').last.replaceAll('_', ' ').trim();
+  }
+
+  Future<void> save({
+    required String id,
+    required Diagnosis diagnosis,
+  }) async {
     if (!canSave(diagnosis)) {
       throw StateError('This result cannot be saved.');
     }
 
-    final disease = await _client
-        .from('diseases')
-        .select('id, crop_id')
-        .eq('slug', _slugs[diagnosis.label]!)
-        .single()
-        .timeout(const Duration(seconds: 15));
+    final prefs = await SharedPreferences.getInstance();
+    final userId = prefs.getString('currentUserId');
 
-    try {
-      await _client
-          .from('diagnoses')
-          .insert({
-            'id': id,
-            'user_id': user.id,
-            'crop_id': disease['crop_id'],
-            'disease_id': disease['id'],
-            'predicted_label': diagnosis.label,
-            'confidence': diagnosis.confidence.clamp(0.0, 1.0),
-          })
-          .timeout(const Duration(seconds: 15));
-    } on PostgrestException catch (error) {
-      // 23505 means this ID was already saved.
-      if (error.code != '23505') rethrow;
+    if (userId == null) {
+      throw StateError('Please log in to save your results.');
     }
+
+    final db = await database;
+
+    await db.insert(
+      'diagnoses',
+      {
+        'id': id,
+        'user_id': userId,
+        'crop_name': _cropName(diagnosis.label),
+        'disease_name': _diseaseName(diagnosis.label),
+        'predicted_label': diagnosis.label,
+        'confidence': diagnosis.confidence.clamp(0.0, 1.0),
+        'created_at': DateTime.now().toIso8601String(),
+      },
+      conflictAlgorithm: ConflictAlgorithm.ignore,
+    );
+  }
+
+  Future<List<Map<String, dynamic>>> getHistory() async {
+    final prefs = await SharedPreferences.getInstance();
+    final userId = prefs.getString('currentUserId');
+
+    if (userId == null) return [];
+
+    final db = await database;
+
+    return db.query(
+      'diagnoses',
+      where: 'user_id = ?',
+      whereArgs: [userId],
+      orderBy: 'created_at DESC',
+    );
   }
 }
