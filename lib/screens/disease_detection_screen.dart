@@ -1,3 +1,6 @@
+import '../services/leaf_gate.dart';
+import 'package:flutter/foundation.dart';
+import '../services/photo_quality.dart';
 import 'dart:io';
 
 import 'package:flutter/material.dart';
@@ -127,6 +130,25 @@ class _DiseaseDetectionScreenState extends State<DiseaseDetectionScreen> {
       }
 
       final imageBytes = await selectedImage!.readAsBytes();
+
+      final problem = await compute(checkPhotoQuality, imageBytes);
+      if (!mounted) return;
+      if (problem != null) {
+        final am = Localizations.localeOf(context).languageCode == 'am';
+        ScaffoldMessenger.of(context).showSnackBar(
+          SnackBar(content: Text(photoProblemMessage(problem, am))),
+        );
+        return;
+      }
+      final isLeaf = await isSupportedLeaf(imageBytes);
+      if (!mounted) return;
+      if (!isLeaf) {
+        final am = Localizations.localeOf(context).languageCode == 'am';
+        ScaffoldMessenger.of(context)
+            .showSnackBar(SnackBar(content: Text(notLeafMessage(am))));
+        return;
+      }
+
       final crop = _getSelectedCrop();
 
       final diagnosis = _classifier.classify(imageBytes, crop);
