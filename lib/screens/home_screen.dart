@@ -1,4 +1,4 @@
-﻿import 'package:flutter/material.dart';
+import 'package:flutter/material.dart';
 
 import '../l10n/app_localizations.dart';
 import '../services/auth_service.dart';
@@ -59,10 +59,7 @@ class _HomeScreenState extends State<HomeScreen> {
       appBar: AppBar(
         title: const Text(
           'AgroCare',
-          style: TextStyle(
-            fontWeight: FontWeight.bold,
-            color: Colors.white,
-          ),
+          style: TextStyle(fontWeight: FontWeight.bold, color: Colors.white),
         ),
         backgroundColor: const Color(0xFF287A3D),
         centerTitle: false,
@@ -98,10 +95,7 @@ class _HomeScreenState extends State<HomeScreen> {
             const SizedBox(height: 8),
             Text(
               l10n.smartFarmingCompanion,
-              style: const TextStyle(
-                fontSize: 16,
-                color: Colors.black54,
-              ),
+              style: const TextStyle(fontSize: 16, color: Colors.black54),
             ),
             const SizedBox(height: 25),
             Container(
@@ -127,10 +121,7 @@ class _HomeScreenState extends State<HomeScreen> {
                   const SizedBox(height: 8),
                   Text(
                     l10n.identifyCropDiseases,
-                    style: const TextStyle(
-                      fontSize: 15,
-                      color: Colors.white,
-                    ),
+                    style: const TextStyle(fontSize: 15, color: Colors.white),
                   ),
                 ],
               ),
@@ -138,10 +129,7 @@ class _HomeScreenState extends State<HomeScreen> {
             const SizedBox(height: 30),
             Text(
               l10n.exploreAgroCare,
-              style: const TextStyle(
-                fontSize: 21,
-                fontWeight: FontWeight.bold,
-              ),
+              style: const TextStyle(fontSize: 21, fontWeight: FontWeight.bold),
             ),
             const SizedBox(height: 15),
             _featureCard(
@@ -164,9 +152,7 @@ class _HomeScreenState extends State<HomeScreen> {
               onTap: () {
                 Navigator.push(
                   context,
-                  MaterialPageRoute(
-                    builder: (_) => const HistoryScreen(),
-                  ),
+                  MaterialPageRoute(builder: (_) => const HistoryScreen()),
                 );
               },
             ),
@@ -174,6 +160,14 @@ class _HomeScreenState extends State<HomeScreen> {
               Icons.camera_alt,
               l10n.detectCropDisease,
               l10n.takeUploadCropImage,
+              onTap: () {
+                Navigator.push(
+                  context,
+                  MaterialPageRoute(
+                    builder: (_) => const CropSelectionScreen(),
+                  ),
+                );
+              },
             ),
             _featureCard(
               Icons.health_and_safety,
@@ -187,9 +181,7 @@ class _HomeScreenState extends State<HomeScreen> {
               onTap: () {
                 Navigator.push(
                   context,
-                  MaterialPageRoute(
-                    builder: (_) => const ReportIssueScreen(),
-                  ),
+                  MaterialPageRoute(builder: (_) => const ReportIssueScreen()),
                 );
               },
             ),
@@ -200,9 +192,7 @@ class _HomeScreenState extends State<HomeScreen> {
               onTap: () {
                 Navigator.push(
                   context,
-                  MaterialPageRoute(
-                    builder: (_) => const MyReportsScreen(),
-                  ),
+                  MaterialPageRoute(builder: (_) => const MyReportsScreen()),
                 );
               },
             ),
@@ -223,15 +213,8 @@ class _HomeScreenState extends State<HomeScreen> {
       elevation: 2,
       child: ListTile(
         onTap: onTap,
-        leading: Icon(
-          icon,
-          color: const Color(0xFF287A3D),
-          size: 32,
-        ),
-        title: Text(
-          title,
-          style: const TextStyle(fontWeight: FontWeight.bold),
-        ),
+        leading: Icon(icon, color: const Color(0xFF287A3D), size: 32),
+        title: Text(title, style: const TextStyle(fontWeight: FontWeight.bold)),
         subtitle: Text(subtitle),
         trailing: const Icon(Icons.arrow_forward_ios, size: 16),
       ),
