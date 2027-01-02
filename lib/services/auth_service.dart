@@ -1,4 +1,4 @@
-﻿import 'dart:convert';
+import 'dart:convert';
 import 'dart:math';
 
 import 'package:cryptography/cryptography.dart';
@@ -7,6 +7,11 @@ import 'package:shared_preferences/shared_preferences.dart';
 import 'diagnosis_service.dart';
 
 class AuthService {
+  static const String adminEmail = 'admin@agrocare.com';
+
+  // Given at run time, so it is never written in the code.
+  static const String _adminPassword = String.fromEnvironment('ADMIN_PASSWORD');
+
   final DiagnosisService _databaseService = DiagnosisService();
 
   final Pbkdf2 _algorithm = Pbkdf2(
@@ -53,7 +58,13 @@ class AuthService {
     final cleanEmail = email.trim().toLowerCase();
 
     if (cleanName.isEmpty || cleanEmail.isEmpty || password.length < 8) {
-      throw ArgumentError('Please enter valid details and a password of at least 8 characters.');
+      throw ArgumentError(
+        'Please enter valid details and a password of at least 8 characters.',
+      );
+    }
+
+    if (cleanEmail == adminEmail) {
+      throw StateError('This email is reserved for the administrator.');
     }
 
     final db = await _databaseService.database;
@@ -87,16 +98,53 @@ class AuthService {
     await prefs.setString('currentUserId', userId);
   }
 
-  Future<void> login({
+  // Creates the admin account, or updates its password.
+  Future<void> _ensureAdminAccount() async {
+    if (_adminPassword.length < 8) return;
+
+    final db = await _databaseService.database;
+    final salt = _randomSalt();
+    final values = {
+      'password_hash': await _hashPassword(_adminPassword, salt),
+      'password_salt': salt,
+      'role': 'admin',
+    };
+
+    final updated = await db.update(
+      'users',
+      values,
+      where: 'email = ?',
+      whereArgs: [adminEmail],
+    );
+
+    if (updated == 0) {
+      await db.insert('users', {
+        'id': DiagnosisService.newId(),
+        'name': 'Administrator',
+        'email': adminEmail,
+        'created_at': DateTime.now().toIso8601String(),
+        ...values,
+      });
+    }
+  }
+
+  /// Logs in and returns the user's role: 'admin' or 'farmer'.
+  Future<String> login({
     required String email,
     required String password,
   }) async {
+    final cleanEmail = email.trim().toLowerCase();
+
+    if (cleanEmail == adminEmail) {
+      await _ensureAdminAccount();
+    }
+
     final db = await _databaseService.database;
 
     final users = await db.query(
       'users',
       where: 'email = ?',
-      whereArgs: [email.trim().toLowerCase()],
+      whereArgs: [cleanEmail],
       limit: 1,
     );
 
@@ -115,6 +163,8 @@ class AuthService {
 
     final prefs = await SharedPreferences.getInstance();
     await prefs.setString('currentUserId', user['id'] as String);
+
+    return user['role'] as String;
   }
 
   Future<void> logout() async {

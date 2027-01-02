@@ -1,4 +1,4 @@
-﻿import 'dart:math';
+import 'dart:math';
 
 import 'package:path/path.dart';
 import 'package:sqflite/sqflite.dart';
@@ -16,7 +16,7 @@ class DiagnosisService {
 
     _database = await openDatabase(
       join(dbPath, 'agrocare.db'),
-      version: 3,
+      version: 4,
       onCreate: (db, version) async {
         await db.execute('''
           CREATE TABLE diagnoses (
@@ -37,7 +37,7 @@ class DiagnosisService {
             email TEXT NOT NULL COLLATE NOCASE UNIQUE,
             password_hash TEXT NOT NULL,
             password_salt TEXT NOT NULL,
-            created_at TEXT NOT NULL
+            created_at TEXT NOT NULL, role TEXT NOT NULL DEFAULT 'farmer'
           )
         ''');
       },
@@ -57,6 +57,11 @@ class DiagnosisService {
 
         if (oldVersion < 3) {
           await db.execute('ALTER TABLE diagnoses ADD COLUMN user_id TEXT');
+        }
+        if (oldVersion < 4) {
+          await db.execute(
+            "ALTER TABLE users ADD COLUMN role TEXT NOT NULL DEFAULT 'farmer'",
+          );
         }
       },
     );
@@ -112,10 +117,7 @@ class DiagnosisService {
     return label.split('___').last.replaceAll('_', ' ').trim();
   }
 
-  Future<void> save({
-    required String id,
-    required Diagnosis diagnosis,
-  }) async {
+  Future<void> save({required String id, required Diagnosis diagnosis}) async {
     if (!canSave(diagnosis)) {
       throw StateError('This result cannot be saved.');
     }
@@ -129,19 +131,15 @@ class DiagnosisService {
 
     final db = await database;
 
-    await db.insert(
-      'diagnoses',
-      {
-        'id': id,
-        'user_id': userId,
-        'crop_name': _cropName(diagnosis.label),
-        'disease_name': _diseaseName(diagnosis.label),
-        'predicted_label': diagnosis.label,
-        'confidence': diagnosis.confidence.clamp(0.0, 1.0),
-        'created_at': DateTime.now().toIso8601String(),
-      },
-      conflictAlgorithm: ConflictAlgorithm.ignore,
-    );
+    await db.insert('diagnoses', {
+      'id': id,
+      'user_id': userId,
+      'crop_name': _cropName(diagnosis.label),
+      'disease_name': _diseaseName(diagnosis.label),
+      'predicted_label': diagnosis.label,
+      'confidence': diagnosis.confidence.clamp(0.0, 1.0),
+      'created_at': DateTime.now().toIso8601String(),
+    }, conflictAlgorithm: ConflictAlgorithm.ignore);
   }
 
   Future<List<Map<String, dynamic>>> getHistory() async {

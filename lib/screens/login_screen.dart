@@ -1,7 +1,8 @@
-﻿import 'package:flutter/material.dart';
+import 'package:flutter/material.dart';
 
 import '../l10n/app_localizations.dart';
 import '../services/auth_service.dart';
+import 'admin_dashboard_screen.dart';
 import 'home_screen.dart';
 
 class LoginScreen extends StatefulWidget {
@@ -36,6 +37,7 @@ class _LoginScreenState extends State<LoginScreen> {
     setState(() => _isLoading = true);
 
     try {
+      var role = 'farmer';
       if (_isRegistering) {
         await _authService.register(
           name: _nameController.text,
@@ -43,7 +45,7 @@ class _LoginScreenState extends State<LoginScreen> {
           password: _passwordController.text,
         );
       } else {
-        await _authService.login(
+        role = await _authService.login(
           email: _emailController.text,
           password: _passwordController.text,
         );
@@ -51,22 +53,25 @@ class _LoginScreenState extends State<LoginScreen> {
 
       if (!mounted) return;
 
-      Navigator.pushReplacement(
+      Navigator.pushAndRemoveUntil(
         context,
-        MaterialPageRoute(builder: (_) => const HomeScreen()),
+        MaterialPageRoute(
+          builder: (_) => role == 'admin'
+              ? const AdminDashboardScreen()
+              : const HomeScreen(),
+        ),
+        (route) => false,
       );
     } catch (e) {
       if (!mounted) return;
 
-      final message = e.toString()
+      final message = e
+          .toString()
           .replaceFirst('Bad state: ', '')
           .replaceFirst('Invalid argument(s): ', '');
 
       ScaffoldMessenger.of(context).showSnackBar(
-        SnackBar(
-          content: Text(message),
-          backgroundColor: Colors.red.shade700,
-        ),
+        SnackBar(content: Text(message), backgroundColor: Colors.red.shade700),
       );
     } finally {
       if (mounted) {
@@ -95,11 +100,7 @@ class _LoginScreenState extends State<LoginScreen> {
             key: _formKey,
             child: Column(
               children: [
-                const Icon(
-                  Icons.agriculture,
-                  size: 80,
-                  color: green,
-                ),
+                const Icon(Icons.agriculture, size: 80, color: green),
                 const SizedBox(height: 18),
                 Text(
                   _isRegistering ? 'Create Your Account' : l10n.loginTitle,
@@ -111,10 +112,7 @@ class _LoginScreenState extends State<LoginScreen> {
                   ),
                 ),
                 const SizedBox(height: 10),
-                Text(
-                  l10n.loginTagline,
-                  textAlign: TextAlign.center,
-                ),
+                Text(l10n.loginTagline, textAlign: TextAlign.center),
                 const SizedBox(height: 30),
 
                 if (_isRegistering) ...[
@@ -146,7 +144,8 @@ class _LoginScreenState extends State<LoginScreen> {
                   ),
                   validator: (value) {
                     final email = value?.trim() ?? '';
-                    if (email.isEmpty || !email.contains('@') ||
+                    if (email.isEmpty ||
+                        !email.contains('@') ||
                         !email.contains('.')) {
                       return 'Enter a valid email address.';
                     }
