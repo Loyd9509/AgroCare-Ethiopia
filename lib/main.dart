@@ -41,6 +41,9 @@ class _AgroCareAppState extends State<AgroCareApp> {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
+      builder: (context, child) {
+        return ScaffoldMessenger(child: child!);
+      },
       debugShowCheckedModeBanner: false,
       title: 'AgroCare',
       locale: _locale,
@@ -52,9 +55,7 @@ class _AgroCareAppState extends State<AgroCareApp> {
       ],
       supportedLocales: AppLocalizations.supportedLocales,
       theme: ThemeData(
-        colorScheme: ColorScheme.fromSeed(
-          seedColor: const Color(0xFF287A3D),
-        ),
+        colorScheme: ColorScheme.fromSeed(seedColor: const Color(0xFF287A3D)),
         useMaterial3: true,
       ),
       home: WelcomeScreen(onLanguageChanged: changeLanguage),

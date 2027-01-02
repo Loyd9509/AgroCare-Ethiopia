@@ -3,6 +3,7 @@ import 'dart:io';
 import 'package:flutter/material.dart';
 import 'package:image_picker/image_picker.dart';
 
+import '../l10n/app_localizations.dart';
 import '../services/issue_report_service.dart';
 
 class ReportIssueScreen extends StatefulWidget {
@@ -33,11 +34,13 @@ class _ReportIssueScreenState extends State<ReportIssueScreen> {
   }
 
   Future<void> _submitReport() async {
+    final l10n = AppLocalizations.of(context)!;
+
     if (!_formKey.currentState!.validate()) return;
 
     if (_selectedImage == null) {
       ScaffoldMessenger.of(context).showSnackBar(
-        const SnackBar(content: Text('Please select an image.')),
+        SnackBar(content: Text(l10n.pleaseSelectImage)),
       );
       return;
     }
@@ -45,18 +48,37 @@ class _ReportIssueScreenState extends State<ReportIssueScreen> {
     setState(() => _isSaving = true);
 
     try {
-      await _reportService.saveReport(
-        crop: _selectedCrop!,
-        description: _descriptionController.text.trim(),
-        image: _selectedImage!,
-      );
+      print('Starting report submission...');
+
+await _reportService.saveReport(
+  crop: _selectedCrop!,
+  description: _descriptionController.text.trim(),
+  image: _selectedImage!,
+);
+
+print('Report saved successfully!');
+
+if (!mounted) return;
+
+print('Showing success message...');
+
+ScaffoldMessenger.of(context).showSnackBar(
+  SnackBar(
+    content: Text(l10n.reportSavedSuccess),
+    backgroundColor: const Color(0xFF287A3D),
+  ),
+);
+
+print('Closing report screen...');
+
+Navigator.pop(context);
 
       if (!mounted) return;
 
       ScaffoldMessenger.of(context).showSnackBar(
-        const SnackBar(
-          content: Text('Your report has been saved successfully!'),
-          backgroundColor: Color(0xFF287A3D),
+        SnackBar(
+          content: Text(l10n.reportSavedSuccess),
+          backgroundColor: const Color(0xFF287A3D),
         ),
       );
 
@@ -65,12 +87,25 @@ class _ReportIssueScreenState extends State<ReportIssueScreen> {
       if (!mounted) return;
 
       ScaffoldMessenger.of(context).showSnackBar(
-        SnackBar(content: Text('Could not save report: $error')),
+        SnackBar(content: Text(l10n.couldNotSaveReport(error.toString()))),
       );
     } finally {
       if (mounted) {
         setState(() => _isSaving = false);
       }
+    }
+  }
+
+  String _localizedCropName(AppLocalizations l10n, String crop) {
+    switch (crop) {
+      case 'Tomato':
+        return l10n.tomato;
+      case 'Potato':
+        return l10n.potato;
+      case 'Maize':
+        return l10n.maize;
+      default:
+        return crop;
     }
   }
 
@@ -83,13 +118,14 @@ class _ReportIssueScreenState extends State<ReportIssueScreen> {
   @override
   Widget build(BuildContext context) {
     const green = Color(0xFF287A3D);
+    final l10n = AppLocalizations.of(context)!;
 
     return Scaffold(
       backgroundColor: const Color(0xFFF5F8F2),
       appBar: AppBar(
-        title: const Text(
-          'Report a New Issue',
-          style: TextStyle(color: Colors.white),
+        title: Text(
+          l10n.reportIssue,
+          style: const TextStyle(color: Colors.white),
         ),
         backgroundColor: green,
         iconTheme: const IconThemeData(color: Colors.white),
@@ -101,24 +137,23 @@ class _ReportIssueScreenState extends State<ReportIssueScreen> {
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              const Text(
-                'Found an unfamiliar crop problem?',
-                style: TextStyle(
+              Text(
+                l10n.reportIssueIntroTitle,
+                style: const TextStyle(
                   fontSize: 22,
                   fontWeight: FontWeight.bold,
                 ),
               ),
               const SizedBox(height: 8),
-              const Text(
-                'Send us a photo and describe the issue. '
-                'Your report will be saved on your device.',
-                style: TextStyle(color: Colors.black54),
+              Text(
+                l10n.reportIssueIntroDescription,
+                style: const TextStyle(color: Colors.black54),
               ),
               const SizedBox(height: 25),
 
-              const Text(
-                'Select Crop',
-                style: TextStyle(fontWeight: FontWeight.bold),
+              Text(
+                l10n.selectCropLabel,
+                style: const TextStyle(fontWeight: FontWeight.bold),
               ),
               const SizedBox(height: 8),
 
@@ -129,12 +164,12 @@ class _ReportIssueScreenState extends State<ReportIssueScreen> {
                   filled: true,
                   fillColor: Colors.white,
                 ),
-                hint: const Text('Choose a crop'),
+                hint: Text(l10n.chooseCropHint),
                 items: ['Tomato', 'Potato', 'Maize']
                     .map(
                       (crop) => DropdownMenuItem(
                         value: crop,
-                        child: Text(crop),
+                        child: Text(_localizedCropName(l10n, crop)),
                       ),
                     )
                     .toList(),
@@ -142,14 +177,14 @@ class _ReportIssueScreenState extends State<ReportIssueScreen> {
                   setState(() => _selectedCrop = value);
                 },
                 validator: (value) =>
-                    value == null ? 'Please select a crop.' : null,
+                    value == null ? l10n.selectCropValidation : null,
               ),
 
               const SizedBox(height: 25),
 
-              const Text(
-                'Upload Crop Image',
-                style: TextStyle(fontWeight: FontWeight.bold),
+              Text(
+                l10n.uploadCropImage,
+                style: const TextStyle(fontWeight: FontWeight.bold),
               ),
               const SizedBox(height: 10),
 
@@ -162,13 +197,16 @@ class _ReportIssueScreenState extends State<ReportIssueScreen> {
                   border: Border.all(color: Colors.grey.shade300),
                 ),
                 child: _selectedImage == null
-                    ? const Column(
+                    ? Column(
                         mainAxisAlignment: MainAxisAlignment.center,
                         children: [
-                          Icon(Icons.image_outlined,
-                              size: 55, color: green),
-                          SizedBox(height: 8),
-                          Text('No image selected'),
+                          const Icon(
+                            Icons.image_outlined,
+                            size: 55,
+                            color: green,
+                          ),
+                          const SizedBox(height: 8),
+                          Text(l10n.noImageSelected),
                         ],
                       )
                     : ClipRRect(
@@ -189,7 +227,7 @@ class _ReportIssueScreenState extends State<ReportIssueScreen> {
                     child: OutlinedButton.icon(
                       onPressed: () => _pickImage(ImageSource.camera),
                       icon: const Icon(Icons.camera_alt),
-                      label: const Text('Camera'),
+                      label: Text(l10n.camera),
                     ),
                   ),
                   const SizedBox(width: 12),
@@ -197,7 +235,7 @@ class _ReportIssueScreenState extends State<ReportIssueScreen> {
                     child: OutlinedButton.icon(
                       onPressed: () => _pickImage(ImageSource.gallery),
                       icon: const Icon(Icons.photo_library),
-                      label: const Text('Gallery'),
+                      label: Text(l10n.gallery),
                     ),
                   ),
                 ],
@@ -205,24 +243,24 @@ class _ReportIssueScreenState extends State<ReportIssueScreen> {
 
               const SizedBox(height: 25),
 
-              const Text(
-                'Describe the Problem',
-                style: TextStyle(fontWeight: FontWeight.bold),
+              Text(
+                l10n.describeProblem,
+                style: const TextStyle(fontWeight: FontWeight.bold),
               ),
               const SizedBox(height: 8),
 
               TextFormField(
                 controller: _descriptionController,
                 maxLines: 4,
-                decoration: const InputDecoration(
-                  hintText: 'Describe the symptoms you noticed...',
-                  border: OutlineInputBorder(),
+                decoration: InputDecoration(
+                  hintText: l10n.describeProblemHint,
+                  border: const OutlineInputBorder(),
                   filled: true,
                   fillColor: Colors.white,
                 ),
                 validator: (value) {
                   if (value == null || value.trim().isEmpty) {
-                    return 'Please describe the problem.';
+                    return l10n.describeProblemValidation;
                   }
                   return null;
                 },
@@ -246,7 +284,7 @@ class _ReportIssueScreenState extends State<ReportIssueScreen> {
                         )
                       : const Icon(Icons.send),
                   label: Text(
-                    _isSaving ? 'Saving...' : 'Submit Report',
+                    _isSaving ? l10n.saving : l10n.submitReport,
                   ),
                   style: ElevatedButton.styleFrom(
                     backgroundColor: green,

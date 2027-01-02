@@ -48,5 +48,88 @@
   "maintainHealthyCrops": "Learn how to maintain healthy crops.",
   "reportNewIssue": "Report a New Issue",
   "reportUnfamiliarCropProblem": "Report an unfamiliar crop disease or problem.",
-  "viewSubmittedReports": "View your submitted crop issue reports."
+  "viewSubmittedReports": "View your submitted crop issue reports.",
+  
+"selectedCrop": "Selected Crop: {cropName}",
+"cropPhotoPlaceholder": "Your crop photo will appear here",
+"analyzeImage": "Analyse Image",
+"analyzingImage": "Analyzing Image...",
+"imageGuidance": "For better results, take a clear photo of the crop leaf in good lighting.",
+"selectImageFirst": "Please select or take a photo first.",
+"couldNotSelectImage": "Could not select image.",
+"cropMismatch": "Crop Mismatch",
+"cropMismatchMessage": "You selected {selectedCrop}, but the AI predicts that this photo may be {predictedCrop}. Please check the photo and select the correct crop.",
+"ok": "OK",
+"unableIdentifyDisease": "Unable to identify disease",
+"analysisFailed": "Analysis failed: {error}",
+"@selectedCrop": {
+  "placeholders": {
+    "cropName": {}
+  }
+},
+"@cropMismatchMessage": {
+  "placeholders": {
+    "selectedCrop": {},
+    "predictedCrop": {}
+  }
+},
+"@analysisFailed": {
+  "placeholders": {
+    "error": {}
+  }
+},
+"diagnosisResult": "Diagnosis Result",
+"analysisComplete": "Analysis Complete",
+"selectedCropLabel": "Selected Crop",
+"detectedCondition": "Detected Condition",
+"modelConfidence": "Model Confidence",
+"aboutCondition": "About the Condition",
+"recommendedAction": "Recommended Action",
+"backToHome": "Back to Home",
+"adminManageReports": "Admin - Manage Reports",
+"noReportsSubmitted": "No reports have been submitted yet.",
+"dateLabel": "Date",
+"reportStatus": "Report Status",
+"pending": "Pending",
+"underReview": "Under Review",
+"reviewed": "Reviewed",
+"statusUpdatedTo": "Report status updated to {status}",
+"@statusUpdatedTo": {
+  "placeholders": {
+    "status": {}
+  }
+},
+"adminDashboardTitle": "Admin Dashboard",
+"welcomeAdministrator": "Welcome, Administrator!",
+"reportsOverview": "Here is an overview of crop issue reports.",
+"reportStatistics": "Report Statistics",
+"totalReports": "Total Reports",
+"couldNotLoadStatistics": "Could not load report statistics.",
+"manageCropReports": "Manage Crop Reports",
+"reportIssueIntroTitle": "Found an unfamiliar crop problem?",
+"reportIssueIntroDescription": "Send us a photo and describe the issue. Your report will be saved on your device.",
+"selectCropLabel": "Select Crop",
+"chooseCropHint": "Choose a crop",
+"selectCropValidation": "Please select a crop.",
+"uploadCropImage": "Upload Crop Image",
+"noImageSelected": "No image selected",
+"camera": "Camera",
+"gallery": "Gallery",
+"describeProblem": "Describe the Problem",
+"describeProblemHint": "Describe the symptoms you noticed...",
+"describeProblemValidation": "Please describe the problem.",
+"pleaseSelectImage": "Please select an image.",
+"reportSavedSuccess": "Your report has been saved successfully!",
+"couldNotSaveReport": "Could not save report: {error}",
+"@couldNotSaveReport": {
+  "placeholders": {
+    "error": {}
+  }
+},
+"saving": "Saving...",
+"submitReport": "Submit Report",
+"myReportsLoadError": "Could not load your reports.",
+"noReportsYet": "No Reports Yet",
+"submittedReportsAppear": "Your submitted reports will appear here.",
+"submittedLabel": "Submitted:"
 }

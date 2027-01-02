@@ -388,6 +388,342 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'View your submitted crop issue reports.'**
   String get viewSubmittedReports;
+
+  /// No description provided for @selectedCrop.
+  ///
+  /// In en, this message translates to:
+  /// **'Selected Crop: {cropName}'**
+  String selectedCrop(Object cropName);
+
+  /// No description provided for @cropPhotoPlaceholder.
+  ///
+  /// In en, this message translates to:
+  /// **'Your crop photo will appear here'**
+  String get cropPhotoPlaceholder;
+
+  /// No description provided for @analyzeImage.
+  ///
+  /// In en, this message translates to:
+  /// **'Analyse Image'**
+  String get analyzeImage;
+
+  /// No description provided for @analyzingImage.
+  ///
+  /// In en, this message translates to:
+  /// **'Analyzing Image...'**
+  String get analyzingImage;
+
+  /// No description provided for @imageGuidance.
+  ///
+  /// In en, this message translates to:
+  /// **'For better results, take a clear photo of the crop leaf in good lighting.'**
+  String get imageGuidance;
+
+  /// No description provided for @selectImageFirst.
+  ///
+  /// In en, this message translates to:
+  /// **'Please select or take a photo first.'**
+  String get selectImageFirst;
+
+  /// No description provided for @couldNotSelectImage.
+  ///
+  /// In en, this message translates to:
+  /// **'Could not select image.'**
+  String get couldNotSelectImage;
+
+  /// No description provided for @cropMismatch.
+  ///
+  /// In en, this message translates to:
+  /// **'Crop Mismatch'**
+  String get cropMismatch;
+
+  /// No description provided for @cropMismatchMessage.
+  ///
+  /// In en, this message translates to:
+  /// **'You selected {selectedCrop}, but the AI predicts that this photo may be {predictedCrop}. Please check the photo and select the correct crop.'**
+  String cropMismatchMessage(Object selectedCrop, Object predictedCrop);
+
+  /// No description provided for @ok.
+  ///
+  /// In en, this message translates to:
+  /// **'OK'**
+  String get ok;
+
+  /// No description provided for @unableIdentifyDisease.
+  ///
+  /// In en, this message translates to:
+  /// **'Unable to identify disease'**
+  String get unableIdentifyDisease;
+
+  /// No description provided for @analysisFailed.
+  ///
+  /// In en, this message translates to:
+  /// **'Analysis failed: {error}'**
+  String analysisFailed(Object error);
+
+  /// No description provided for @diagnosisResult.
+  ///
+  /// In en, this message translates to:
+  /// **'Diagnosis Result'**
+  String get diagnosisResult;
+
+  /// No description provided for @analysisComplete.
+  ///
+  /// In en, this message translates to:
+  /// **'Analysis Complete'**
+  String get analysisComplete;
+
+  /// No description provided for @selectedCropLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Selected Crop'**
+  String get selectedCropLabel;
+
+  /// No description provided for @detectedCondition.
+  ///
+  /// In en, this message translates to:
+  /// **'Detected Condition'**
+  String get detectedCondition;
+
+  /// No description provided for @modelConfidence.
+  ///
+  /// In en, this message translates to:
+  /// **'Model Confidence'**
+  String get modelConfidence;
+
+  /// No description provided for @aboutCondition.
+  ///
+  /// In en, this message translates to:
+  /// **'About the Condition'**
+  String get aboutCondition;
+
+  /// No description provided for @recommendedAction.
+  ///
+  /// In en, this message translates to:
+  /// **'Recommended Action'**
+  String get recommendedAction;
+
+  /// No description provided for @backToHome.
+  ///
+  /// In en, this message translates to:
+  /// **'Back to Home'**
+  String get backToHome;
+
+  /// No description provided for @adminManageReports.
+  ///
+  /// In en, this message translates to:
+  /// **'Admin - Manage Reports'**
+  String get adminManageReports;
+
+  /// No description provided for @noReportsSubmitted.
+  ///
+  /// In en, this message translates to:
+  /// **'No reports have been submitted yet.'**
+  String get noReportsSubmitted;
+
+  /// No description provided for @dateLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Date'**
+  String get dateLabel;
+
+  /// No description provided for @reportStatus.
+  ///
+  /// In en, this message translates to:
+  /// **'Report Status'**
+  String get reportStatus;
+
+  /// No description provided for @pending.
+  ///
+  /// In en, this message translates to:
+  /// **'Pending'**
+  String get pending;
+
+  /// No description provided for @underReview.
+  ///
+  /// In en, this message translates to:
+  /// **'Under Review'**
+  String get underReview;
+
+  /// No description provided for @reviewed.
+  ///
+  /// In en, this message translates to:
+  /// **'Reviewed'**
+  String get reviewed;
+
+  /// No description provided for @statusUpdatedTo.
+  ///
+  /// In en, this message translates to:
+  /// **'Report status updated to {status}'**
+  String statusUpdatedTo(Object status);
+
+  /// No description provided for @adminDashboardTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Admin Dashboard'**
+  String get adminDashboardTitle;
+
+  /// No description provided for @welcomeAdministrator.
+  ///
+  /// In en, this message translates to:
+  /// **'Welcome, Administrator!'**
+  String get welcomeAdministrator;
+
+  /// No description provided for @reportsOverview.
+  ///
+  /// In en, this message translates to:
+  /// **'Here is an overview of crop issue reports.'**
+  String get reportsOverview;
+
+  /// No description provided for @reportStatistics.
+  ///
+  /// In en, this message translates to:
+  /// **'Report Statistics'**
+  String get reportStatistics;
+
+  /// No description provided for @totalReports.
+  ///
+  /// In en, this message translates to:
+  /// **'Total Reports'**
+  String get totalReports;
+
+  /// No description provided for @couldNotLoadStatistics.
+  ///
+  /// In en, this message translates to:
+  /// **'Could not load report statistics.'**
+  String get couldNotLoadStatistics;
+
+  /// No description provided for @manageCropReports.
+  ///
+  /// In en, this message translates to:
+  /// **'Manage Crop Reports'**
+  String get manageCropReports;
+
+  /// No description provided for @reportIssueIntroTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Found an unfamiliar crop problem?'**
+  String get reportIssueIntroTitle;
+
+  /// No description provided for @reportIssueIntroDescription.
+  ///
+  /// In en, this message translates to:
+  /// **'Send us a photo and describe the issue. Your report will be saved on your device.'**
+  String get reportIssueIntroDescription;
+
+  /// No description provided for @selectCropLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Select Crop'**
+  String get selectCropLabel;
+
+  /// No description provided for @chooseCropHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose a crop'**
+  String get chooseCropHint;
+
+  /// No description provided for @selectCropValidation.
+  ///
+  /// In en, this message translates to:
+  /// **'Please select a crop.'**
+  String get selectCropValidation;
+
+  /// No description provided for @uploadCropImage.
+  ///
+  /// In en, this message translates to:
+  /// **'Upload Crop Image'**
+  String get uploadCropImage;
+
+  /// No description provided for @noImageSelected.
+  ///
+  /// In en, this message translates to:
+  /// **'No image selected'**
+  String get noImageSelected;
+
+  /// No description provided for @camera.
+  ///
+  /// In en, this message translates to:
+  /// **'Camera'**
+  String get camera;
+
+  /// No description provided for @gallery.
+  ///
+  /// In en, this message translates to:
+  /// **'Gallery'**
+  String get gallery;
+
+  /// No description provided for @describeProblem.
+  ///
+  /// In en, this message translates to:
+  /// **'Describe the Problem'**
+  String get describeProblem;
+
+  /// No description provided for @describeProblemHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Describe the symptoms you noticed...'**
+  String get describeProblemHint;
+
+  /// No description provided for @describeProblemValidation.
+  ///
+  /// In en, this message translates to:
+  /// **'Please describe the problem.'**
+  String get describeProblemValidation;
+
+  /// No description provided for @pleaseSelectImage.
+  ///
+  /// In en, this message translates to:
+  /// **'Please select an image.'**
+  String get pleaseSelectImage;
+
+  /// No description provided for @reportSavedSuccess.
+  ///
+  /// In en, this message translates to:
+  /// **'Your report has been saved successfully!'**
+  String get reportSavedSuccess;
+
+  /// No description provided for @couldNotSaveReport.
+  ///
+  /// In en, this message translates to:
+  /// **'Could not save report: {error}'**
+  String couldNotSaveReport(Object error);
+
+  /// No description provided for @saving.
+  ///
+  /// In en, this message translates to:
+  /// **'Saving...'**
+  String get saving;
+
+  /// No description provided for @submitReport.
+  ///
+  /// In en, this message translates to:
+  /// **'Submit Report'**
+  String get submitReport;
+
+  /// No description provided for @myReportsLoadError.
+  ///
+  /// In en, this message translates to:
+  /// **'Could not load your reports.'**
+  String get myReportsLoadError;
+
+  /// No description provided for @noReportsYet.
+  ///
+  /// In en, this message translates to:
+  /// **'No Reports Yet'**
+  String get noReportsYet;
+
+  /// No description provided for @submittedReportsAppear.
+  ///
+  /// In en, this message translates to:
+  /// **'Your submitted reports will appear here.'**
+  String get submittedReportsAppear;
+
+  /// No description provided for @submittedLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Submitted:'**
+  String get submittedLabel;
 }
 
 class _AppLocalizationsDelegate

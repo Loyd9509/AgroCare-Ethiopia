@@ -1,35 +1,48 @@
 import 'package:flutter/material.dart';
+import '../l10n/app_localizations.dart';
 import 'disease_detection_screen.dart';
 
 class CropSelectionScreen extends StatelessWidget {
   const CropSelectionScreen({super.key});
 
-  static const List<Map<String, dynamic>> crops = [
+  static const List<Map<String, String>> crops = [
     {
       'name': 'Potato',
       'image': 'assets/images/potato.png',
-      'description': 'Check potato crop health.',
     },
     {
       'name': 'Tomato',
       'image': 'assets/images/tomato.png',
-      'description': 'Check tomato crop health.',
     },
     {
       'name': 'Maize',
       'image': 'assets/images/maize.png',
-      'description': 'Check maize crop health.',
     },
   ];
 
+  String localizedCropName(AppLocalizations l10n, String cropName) {
+    switch (cropName) {
+      case 'Potato':
+        return l10n.potato;
+      case 'Tomato':
+        return l10n.tomato;
+      case 'Maize':
+        return l10n.maize;
+      default:
+        return cropName;
+    }
+  }
+
   @override
   Widget build(BuildContext context) {
+    final l10n = AppLocalizations.of(context)!;
+
     return Scaffold(
       backgroundColor: const Color(0xFFF5F8F2),
       appBar: AppBar(
-        title: const Text(
-          'Select Your Crop',
-          style: TextStyle(
+        title: Text(
+          l10n.selectYourCrop,
+          style: const TextStyle(
             color: Colors.white,
             fontWeight: FontWeight.bold,
           ),
@@ -42,17 +55,17 @@ class CropSelectionScreen extends StatelessWidget {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            const Text(
-              'Which crop do you want to examine?',
-              style: TextStyle(
+            Text(
+              l10n.chooseCropToExamine,
+              style: const TextStyle(
                 fontSize: 21,
                 fontWeight: FontWeight.bold,
               ),
             ),
             const SizedBox(height: 8),
-            const Text(
-              'Choose a crop to continue with disease detection.',
-              style: TextStyle(
+            Text(
+              l10n.maintainHealthyCrops,
+              style: const TextStyle(
                 fontSize: 15,
                 color: Colors.black54,
               ),
@@ -70,6 +83,7 @@ class CropSelectionScreen extends StatelessWidget {
                 ),
                 itemBuilder: (context, index) {
                   final crop = crops[index];
+                  final cropName = crop['name']!;
 
                   return GestureDetector(
                     onTap: () {
@@ -77,7 +91,7 @@ class CropSelectionScreen extends StatelessWidget {
                         context,
                         MaterialPageRoute(
                           builder: (context) => DiseaseDetectionScreen(
-                            cropName: crop['name'],
+                            cropName: cropName,
                           ),
                         ),
                       );
@@ -102,14 +116,14 @@ class CropSelectionScreen extends StatelessWidget {
                         mainAxisAlignment: MainAxisAlignment.center,
                         children: [
                           Image.asset(
-                            crop['image'],
+                            crop['image']!,
                             height: 85,
                             width: 85,
                             fit: BoxFit.contain,
                           ),
                           const SizedBox(height: 12),
                           Text(
-                            crop['name'],
+                            localizedCropName(l10n, cropName),
                             style: const TextStyle(
                               fontSize: 19,
                               fontWeight: FontWeight.bold,
@@ -117,7 +131,7 @@ class CropSelectionScreen extends StatelessWidget {
                           ),
                           const SizedBox(height: 6),
                           Text(
-                            crop['description'],
+                            l10n.maintainHealthyCrops,
                             textAlign: TextAlign.center,
                             style: const TextStyle(
                               fontSize: 12,

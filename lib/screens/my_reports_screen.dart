@@ -2,6 +2,7 @@ import 'dart:io';
 
 import 'package:flutter/material.dart';
 
+import '../l10n/app_localizations.dart';
 import '../services/issue_report_service.dart';
 
 class MyReportsScreen extends StatefulWidget {
@@ -26,16 +27,43 @@ class _MyReportsScreenState extends State<MyReportsScreen> {
     _reportsFuture = _reportService.getReports();
   }
 
+  String _localizedCropName(AppLocalizations l10n, String crop) {
+    switch (crop.toLowerCase()) {
+      case 'tomato':
+        return l10n.tomato;
+      case 'potato':
+        return l10n.potato;
+      case 'maize':
+        return l10n.maize;
+      default:
+        return crop;
+    }
+  }
+
+  String _localizedStatus(AppLocalizations l10n, String status) {
+    switch (status.toLowerCase()) {
+      case 'pending':
+        return l10n.pending;
+      case 'under review':
+        return l10n.underReview;
+      case 'reviewed':
+        return l10n.reviewed;
+      default:
+        return status;
+    }
+  }
+
   @override
   Widget build(BuildContext context) {
     const green = Color(0xFF287A3D);
+    final l10n = AppLocalizations.of(context)!;
 
     return Scaffold(
       backgroundColor: const Color(0xFFF5F8F2),
       appBar: AppBar(
-        title: const Text(
-          'My Reports',
-          style: TextStyle(color: Colors.white),
+        title: Text(
+          l10n.myReports,
+          style: const TextStyle(color: Colors.white),
         ),
         backgroundColor: green,
         iconTheme: const IconThemeData(color: Colors.white),
@@ -50,35 +78,36 @@ class _MyReportsScreenState extends State<MyReportsScreen> {
           }
 
           if (snapshot.hasError) {
-            return const Center(
-              child: Text('Could not load your reports.'),
+            return Center(
+              child: Text(l10n.myReportsLoadError),
             );
           }
 
           final reports = snapshot.data ?? [];
 
           if (reports.isEmpty) {
-            return const Center(
+            return Center(
               child: Column(
                 mainAxisAlignment: MainAxisAlignment.center,
                 children: [
-                  Icon(
+                  const Icon(
                     Icons.assignment_outlined,
                     size: 75,
                     color: Colors.grey,
                   ),
-                  SizedBox(height: 15),
+                  const SizedBox(height: 15),
                   Text(
-                    'No Reports Yet',
-                    style: TextStyle(
+                    l10n.noReportsYet,
+                    style: const TextStyle(
                       fontSize: 20,
                       fontWeight: FontWeight.bold,
                     ),
                   ),
-                  SizedBox(height: 8),
+                  const SizedBox(height: 8),
                   Text(
-                    'Your submitted reports will appear here.',
-                    style: TextStyle(color: Colors.black54),
+                    l10n.submittedReportsAppear,
+                    style: const TextStyle(color: Colors.black54),
+                    textAlign: TextAlign.center,
                   ),
                 ],
               ),
@@ -117,7 +146,7 @@ class _MyReportsScreenState extends State<MyReportsScreen> {
                       const SizedBox(height: 12),
 
                       Text(
-                        report.crop,
+                        _localizedCropName(l10n, report.crop),
                         style: const TextStyle(
                           fontSize: 19,
                           fontWeight: FontWeight.bold,
@@ -132,7 +161,7 @@ class _MyReportsScreenState extends State<MyReportsScreen> {
                       const SizedBox(height: 12),
 
                       Text(
-                        'Submitted: ${report.createdAt.substring(0, 10)}',
+                        '${l10n.submittedLabel} ${report.createdAt.substring(0, 10)}',
                         style: const TextStyle(
                           color: Colors.black54,
                           fontSize: 12,
@@ -151,7 +180,7 @@ class _MyReportsScreenState extends State<MyReportsScreen> {
                           borderRadius: BorderRadius.circular(20),
                         ),
                         child: Text(
-                          report.status,
+                          _localizedStatus(l10n, report.status),
                           style: TextStyle(
                             color: Colors.orange.shade900,
                             fontWeight: FontWeight.bold,
