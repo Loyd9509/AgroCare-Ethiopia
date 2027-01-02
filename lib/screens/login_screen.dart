@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
 
+import 'package:shared_preferences/shared_preferences.dart';
+
 import '../l10n/app_localizations.dart';
 import '../services/auth_service.dart';
 import 'admin_dashboard_screen.dart';
@@ -22,6 +24,14 @@ class _LoginScreenState extends State<LoginScreen> {
   bool _isRegistering = false;
   bool _isLoading = false;
   bool _obscurePassword = true;
+
+  @override
+  void initState() {
+    super.initState();
+    SharedPreferences.getInstance().then((prefs) {
+      if (mounted) _emailController.text = prefs.getString('lastEmail') ?? '';
+    });
+  }
 
   @override
   void dispose() {
@@ -53,6 +63,12 @@ class _LoginScreenState extends State<LoginScreen> {
 
       if (!mounted) return;
 
+      final prefs = await SharedPreferences.getInstance();
+      await prefs.setString(
+        'lastEmail',
+        _emailController.text.trim().toLowerCase(),
+      );
+      if (!mounted) return;
       Navigator.pushAndRemoveUntil(
         context,
         MaterialPageRoute(
