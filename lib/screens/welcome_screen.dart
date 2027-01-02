@@ -1,3 +1,4 @@
+
 import 'package:flutter/material.dart';
 import '../l10n/app_localizations.dart';
 import 'login_screen.dart';
@@ -17,126 +18,186 @@ class WelcomeScreen extends StatelessWidget {
 
     return Scaffold(
       backgroundColor: const Color(0xFFF5F8F2),
-
       body: SafeArea(
-        child: Padding(
-          padding: const EdgeInsets.all(25),
-
-          child: Column(
-            children: [
-
-              Align(
-                alignment: Alignment.centerRight,
-                child: DropdownButton<Locale>(
-                  value: currentLocale,
-                  underline: const SizedBox(),
-                  icon: const Icon(Icons.language),
-                  items: [
-                    DropdownMenuItem(
-                      value: const Locale('en'),
-                      child: Text(l10n.english),
+        child: SingleChildScrollView(
+          child: Padding(
+            padding: const EdgeInsets.symmetric(
+              horizontal: 24,
+              vertical: 12,
+            ),
+            child: Column(
+              children: [
+                // Language selector
+                Align(
+                  alignment: Alignment.centerRight,
+                  child: DropdownButton<Locale>(
+                    value: currentLocale,
+                    underline: const SizedBox(),
+                    icon: const Icon(
+                      Icons.language,
+                      color: Color(0xFF287A3D),
                     ),
-                    DropdownMenuItem(
-                      value: const Locale('am'),
-                      child: Text(l10n.amharic),
+                    items: const [
+                      DropdownMenuItem(
+                        value: Locale('en'),
+                        child: Text('ENG'),
+                      ),
+                      DropdownMenuItem(
+                        value: Locale('am'),
+                        child: Text('አማ'),
+                      ),
+                    ],
+                    onChanged: (locale) {
+                      if (locale != null) {
+                        onLanguageChanged(locale);
+                      }
+                    },
+                  ),
+                ),
+
+                const SizedBox(height: 25),
+
+                // AgroCare logo
+                Container(
+                  width: double.infinity,
+                  padding: const EdgeInsets.all(12),
+                  decoration: BoxDecoration(
+                    color: Colors.white,
+                    borderRadius: BorderRadius.circular(24),
+                    boxShadow: [
+                      BoxShadow(
+                        color: Colors.green.withOpacity(0.08),
+                        blurRadius: 20,
+                        offset: const Offset(0, 8),
+                      ),
+                    ],
+                  ),
+                  child: Image.asset(
+  'assets/images/AgroCare Smart Farming Diagnostics Logo.png',
+                    height: 240,
+                    fit: BoxFit.contain,
+                  ),
+                ),
+
+                const SizedBox(height: 25),
+
+                Text(
+                  l10n.description,
+                  textAlign: TextAlign.center,
+                  style: const TextStyle(
+                    fontSize: 16,
+                    color: Colors.black54,
+                    height: 1.7,
+                  ),
+                ),
+
+                const SizedBox(height: 25),
+
+                // App features
+                Row(
+                  mainAxisAlignment: MainAxisAlignment.spaceEvenly,
+                  children: [
+                    _buildFeature(
+                      Icons.eco_outlined,
+                      'Crop Health',
+                    ),
+                    _buildFeature(
+                      Icons.document_scanner_outlined,
+                      'AI Diagnosis',
+                    ),
+                    _buildFeature(
+                      Icons.lightbulb_outline,
+                      'Expert Advice',
                     ),
                   ],
-                  onChanged: (locale) {
-                    if (locale != null) {
-                      onLanguageChanged(locale);
-                    }
-                  },
                 ),
-              ),
 
-              const Spacer(),
+                const SizedBox(height: 35),
 
-              const Icon(
-                Icons.agriculture,
-                size: 110,
-                color: Color(0xFF287A3D),
-              ),
-
-              const SizedBox(height: 25),
-
-              Text(
-                l10n.appName,
-                style: const TextStyle(
-                  fontSize: 38,
-                  fontWeight: FontWeight.bold,
-                  color: Color(0xFF287A3D),
-                ),
-              ),
-
-              const SizedBox(height: 12),
-
-              Text(
-                l10n.tagline,
-                textAlign: TextAlign.center,
-                style: const TextStyle(
-                  fontSize: 19,
-                  fontWeight: FontWeight.w500,
-                ),
-              ),
-
-              const SizedBox(height: 15),
-
-              Text(
-                l10n.description,
-                textAlign: TextAlign.center,
-                style: const TextStyle(
-                  fontSize: 16,
-                  color: Colors.black54,
-                  height: 1.5,
-                ),
-              ),
-
-              const Spacer(),
-
-              SizedBox(
-                width: double.infinity,
-                height: 55,
-                child: ElevatedButton(
-                  onPressed: () {
-                    Navigator.push(
-                      context,
-                      MaterialPageRoute(
-                        builder: (context) => const LoginScreen(),
+                // Get started button
+                SizedBox(
+                  width: double.infinity,
+                  height: 58,
+                  child: ElevatedButton(
+                    onPressed: () {
+                      Navigator.push(
+                        context,
+                        MaterialPageRoute(
+                          builder: (context) => const LoginScreen(),
+                        ),
+                      );
+                    },
+                    style: ElevatedButton.styleFrom(
+                      backgroundColor: const Color(0xFF287A3D),
+                      foregroundColor: Colors.white,
+                      elevation: 3,
+                      shape: RoundedRectangleBorder(
+                        borderRadius: BorderRadius.circular(16),
                       ),
-                    );
-                  },
-                  style: ElevatedButton.styleFrom(
-                    backgroundColor: const Color(0xFF287A3D),
-                    foregroundColor: Colors.white,
-                    shape: RoundedRectangleBorder(
-                      borderRadius: BorderRadius.circular(14),
                     ),
-                  ),
-                  child: Text(
-                    l10n.getStarted,
-                    style: const TextStyle(
-                      fontSize: 18,
-                      fontWeight: FontWeight.bold,
+                    child: Row(
+                      mainAxisAlignment: MainAxisAlignment.center,
+                      children: [
+                        Text(
+                          l10n.getStarted,
+                          style: const TextStyle(
+                            fontSize: 18,
+                            fontWeight: FontWeight.bold,
+                          ),
+                        ),
+                        const SizedBox(width: 10),
+                        const Icon(Icons.arrow_forward),
+                      ],
                     ),
                   ),
                 ),
-              ),
 
-              const SizedBox(height: 20),
+                const SizedBox(height: 22),
 
-              Text(
-                l10n.welcomeFooter,
-                style: const TextStyle(
-                  color: Colors.black45,
-                  fontSize: 13,
+                Text(
+                  l10n.welcomeFooter,
+                  textAlign: TextAlign.center,
+                  style: const TextStyle(
+                    color: Colors.black45,
+                    fontSize: 13,
+                  ),
                 ),
-              ),
 
-              const SizedBox(height: 15),
-            ],
+                const SizedBox(height: 15),
+              ],
+            ),
           ),
         ),
       ),
+    );
+  }
+
+  Widget _buildFeature(IconData icon, String title) {
+    return Column(
+      children: [
+        Container(
+          padding: const EdgeInsets.all(13),
+          decoration: BoxDecoration(
+            color: const Color(0xFFE5F1E5),
+            borderRadius: BorderRadius.circular(15),
+          ),
+          child: Icon(
+            icon,
+            color: const Color(0xFF287A3D),
+            size: 25,
+          ),
+        ),
+        const SizedBox(height: 8),
+        Text(
+          title,
+          textAlign: TextAlign.center,
+          style: const TextStyle(
+            fontSize: 11,
+            fontWeight: FontWeight.w600,
+            color: Color(0xFF315B39),
+          ),
+        ),
+      ],
     );
   }
 }
